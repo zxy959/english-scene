@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">加载中...</title>
+    <link rel="stylesheet" href="../css/scene.css?v=20261219b">
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="sceneTitle"></h1>
+        <p class="tip">✨ 点击白色圆点，学习英语单词 ✨</p>
+
+        <!-- 场景图片外的右上角功能按钮：单词列表 / 收藏（两按钮同尺寸） -->
+        <div class="top-actions">
+            <button class="corner-btn" id="wordListBtn">📋 单词列表</button>
+            <button class="corner-btn" id="favBtn">⭐ 收藏</button>
+        </div>
+
+        <div class="scene-wrapper" id="sceneWrapper">
+            <img id="sceneImage" alt="场景图片">
+        </div>
+
+        <div class="bottom-actions">
+            <button class="back-btn" id="backToSelectBtn">← 返回场景选择</button>
+        </div>
+    </div>
+
+    <!-- 单词详情弹窗：单词左侧星号收藏、右侧朗读；例句旁小喇叭朗读例句 -->
+    <div id="popup" class="popup hidden">
+        <div class="popup-content">
+            <div class="word-line">
+                <button class="fav-star" id="favToggle" aria-label="收藏">☆</button>
+                <h3 id="popupWord"></h3>
+                <button class="speak-btn" id="speakWord" aria-label="朗读单词">🔊</button>
+            </div>
+            <div class="phonetic" id="popupPhonetic"></div>
+            <div class="chinese-meaning" id="popupChinese"></div>
+            <div class="part-of-speech" id="popupPart"></div>
+            <div class="example-label">📖 例句</div>
+            <div class="sentence-line">
+                <span id="popupSentence"></span>
+                <button class="speak-sentence" id="speakSentence" aria-label="朗读例句">🔊</button>
+            </div>
+            <p id="popupSentenceCn" class="sentence-cn"></p>
+            <div class="popup-actions">
+                <button id="closePopup">关闭</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 单词列表弹窗：贴合 Android dialog_word_list -->
+    <div id="wordListPopup" class="popup hidden">
+        <div class="wordlist-content">
+            <h3 id="wordListTitle"></h3>
+            <div class="wordlist-divider"></div>
+            <div class="wordlist-scroll" id="wordListItems"></div>
+            <button id="closeWordList">关闭</button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="../js/core.js?v=20261219b"></script>
+    <script src="../js/scene.js?v=20261219b"></script>
+</body>
+
+</html>

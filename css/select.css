@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-bottom: 28px;
+}
+
+/* 分类标签 */
+.tabs {
+    display: inline-flex;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 6px;
+    border-radius: 40px;
+    margin-bottom: 32px;
+    backdrop-filter: blur(8px);
+}
+
+.tab {
+    background: transparent;
+    border: none;
+    padding: 12px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #666;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab.active {
+    background: white;
+    color: #667eea;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 收藏徽章 */
+.scene-fav-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #e67d22;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.scene-card {
+    position: relative;
+}
+
+/* 底部按钮行 */
+.bottom-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.fav-btn {
+    background: rgba(255, 255, 255, 0.85);
+    border: none;
+    padding: 12px 32px;
+    font-size: 16px;
+    color: #e67d22;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.2s;
+    backdrop-filter: blur(4px);
+    font-weight: 600;
+}
+
+.fav-btn:hover {
+    background: white;
+    transform: scale(1.02);
+}
+
+/* 网格布局 */
+.scene-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+/* 场景卡片 */
+/* 场景卡片 - 微质感纸张效果 */
+/* 场景卡片 - 微质感纸张效果 */
+/* 场景卡片 - 毛玻璃 + 细边框 + 投影 */
+.scene-card {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(12px);
+    border-radius: 28px;
+    padding: 32px 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* 已解锁卡片悬停效果 */
+.scene-card:not(.locked):hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.7);
+}
+
+/* 锁定的卡片 - 半透明灰色毛玻璃 */
+.scene-card.locked {
+    background: rgba(200, 200, 200, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.scene-card.locked:hover {
+    transform: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 图标 */
+.scene-icon {
+    font-size: 56px;
+    margin-bottom: 16px;
+}
+
+/* 标题 */
+.scene-card h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/* 状态文字 */
+.scene-status {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.scene-status.unlocked {
+    color: #4caf50;
+    font-weight: 500;
+}
+
+.scene-status.locked {
+    color: #999;
+}
+
+/* 进度 */
+.scene-progress {
+    font-size: 13px;
+    color: #667eea;
+    margin-top: 8px;
+}
+
+/* 返回按钮 */
+.back-btn {
+    background: rgba(204, 99, 99, 0.3);
+    border: none;
+    padding: 12px 32px;
+    font-size: 16px;
+    color: white;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.2s;
+    backdrop-filter: blur(4px);
+}
+
+.back-btn:hover {
+    background: rgba(204, 99, 99, 0.6);
+    transform: scale(1.02);
+}
+
+/* 手机响应式：变成2列 */
+@media (max-width: 600px) {
+    .scene-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .scene-icon {
+        font-size: 40px;
+    }
+
+    .scene-card h2 {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,7081 @@
+[
+
+  {
+    "id": "kitchen",
+    "name": "厨房",
+    "icon": "🍳",
+    "type": "scene",
+    "imageName": "kitchen",
+    "hotspots": [
+      {
+        "x": 0.492,
+        "y": 0.583,
+        "radius": 0.035,
+        "word": "sink",
+        "phonetic": "/sɪŋk/",
+        "chinese": "水槽",
+        "sentence": "I wash the vegetables in the sink.",
+        "sentenceCn": "我在水槽里洗蔬菜。"
+      },
+      {
+        "x": 0.079,
+        "y": 0.581,
+        "radius": 0.035,
+        "word": "stove",
+        "phonetic": "/stoʊv/",
+        "chinese": "炉灶",
+        "sentence": "I'm cooking soup on the stove.",
+        "sentenceCn": "我正在炉灶上煮汤。"
+      },
+      {
+        "x": 0.885,
+        "y": 0.315,
+        "radius": 0.035,
+        "word": "cabinet",
+        "phonetic": "/ˈkæbɪnət/",
+        "chinese": "橱柜",
+        "sentence": "We store plates in the cabinet.",
+        "sentenceCn": "我们把盘子存放在橱柜里。"
+      },
+      {
+        "x": 0.498,
+        "y": 0.527,
+        "radius": 0.035,
+        "word": "faucet",
+        "phonetic": "/ˈfɔːsɪt/",
+        "chinese": "水龙头",
+        "sentence": "Turn on the faucet to get water.",
+        "sentenceCn": "打开水龙头接水。"
+      },
+      {
+        "x": 0.31,
+        "y": 0.576,
+        "radius": 0.035,
+        "word": "cutting board",
+        "phonetic": "/ˈkʌtɪŋ bɔːrd/",
+        "chinese": "砧板",
+        "sentence": "Use the cutting board to chop onions.",
+        "sentenceCn": "用砧板切洋葱。"
+      },
+      {
+        "x": 0.689,
+        "y": 0.564,
+        "radius": 0.035,
+        "word": "kettle",
+        "phonetic": "/ˈketl/",
+        "chinese": "水壶",
+        "sentence": "I boil water in the kettle for tea.",
+        "sentenceCn": "我用水壶烧水泡茶。"
+      },
+      {
+        "x": 0.084,
+        "y": 0.421,
+        "radius": 0.035,
+        "word": "range hood",
+        "phonetic": "/reɪndʒ hʊd/",
+        "chinese": "油烟机",
+        "sentence": "Turn on the range hood when cooking.",
+        "sentenceCn": "做饭时打开油烟机。"
+      },
+      {
+        "x": 0.65,
+        "y": 0.648,
+        "radius": 0.035,
+        "word": "drawer",
+        "phonetic": "/drɔːr/",
+        "chinese": "抽屉",
+        "sentence": "The spoons are in the drawer.",
+        "sentenceCn": "勺子放在抽屉里。"
+      },
+      {
+        "x": 0.359,
+        "y": 0.796,
+        "radius": 0.035,
+        "word": "rug",
+        "phonetic": "/rʌɡ/",
+        "chinese": "地毯",
+        "sentence": "The rug is soft under my feet.",
+        "sentenceCn": "地毯踩上去很软。"
+      }
+    ]
+  },
+  {
+    "id": "livingroom",
+    "name": "客厅",
+    "icon": "🛋️",
+    "type": "scene",
+    "imageName": "livingroom",
+    "hotspots": [
+      {
+        "x": 0.239,
+        "y": 0.603,
+        "radius": 0.035,
+        "word": "sofa",
+        "phonetic": "/ˈsoʊfə/",
+        "chinese": "沙发",
+        "sentence": "I like to relax on the sofa after work.",
+        "sentenceCn": "我喜欢下班后在沙发上放松。"
+      },
+      {
+        "x": 0.262,
+        "y": 0.56,
+        "radius": 0.035,
+        "word": "cushion",
+        "phonetic": "/ˈkʊʃn/",
+        "chinese": "抱枕",
+        "sentence": "The cushion is soft and comfortable.",
+        "sentenceCn": "这个抱枕又软又舒服。"
+      },
+      {
+        "x": 0.488,
+        "y": 0.42,
+        "radius": 0.035,
+        "word": "television",
+        "phonetic": "/ˈtelɪvɪʒn/",
+        "chinese": "电视机",
+        "sentence": "We watch movies on the television.",
+        "sentenceCn": "我们在电视上看电影。"
+      },
+      {
+        "x": 0.506,
+        "y": 0.628,
+        "radius": 0.035,
+        "word": "coffee table",
+        "phonetic": "/ˈkɔːfi ˈteɪbl/",
+        "chinese": "茶几",
+        "sentence": "I put my coffee cup on the coffee table.",
+        "sentenceCn": "我把咖啡杯放在茶几上。"
+      },
+      {
+        "x": 0.094,
+        "y": 0.508,
+        "radius": 0.035,
+        "word": "lamp",
+        "phonetic": "/læmp/",
+        "chinese": "灯",
+        "sentence": "I turn on the lamp to read at night.",
+        "sentenceCn": "我晚上开灯看书。"
+      },
+      {
+        "x": 0.79,
+        "y": 0.635,
+        "radius": 0.035,
+        "word": "armchair",
+        "phonetic": "/ˈɑːrmtʃer/",
+        "chinese": "单人沙发",
+        "sentence": "I like to relax in the armchair by the window.",
+        "sentenceCn": "我喜欢在窗边的单人沙发上放松。"
+      },
+      {
+        "x": 0.154,
+        "y": 0.425,
+        "radius": 0.035,
+        "word": "painting",
+        "phonetic": "/ˈpeɪntɪŋ/",
+        "chinese": "挂画",
+        "sentence": "There is a beautiful painting on the wall.",
+        "sentenceCn": "墙上有一幅漂亮的挂画。"
+      },
+      {
+        "x": 0.658,
+        "y": 0.593,
+        "radius": 0.035,
+        "word": "floor cushion",
+        "phonetic": "/flɔːr ˈkʊʃn/",
+        "chinese": "坐垫",
+        "sentence": "The kids sit on the floor cushion to play.",
+        "sentenceCn": "孩子们坐在地垫上玩。"
+      },
+      {
+        "x": 0.498,
+        "y": 0.908,
+        "radius": 0.035,
+        "word": "floor",
+        "phonetic": "/flɔːr/",
+        "chinese": "地板",
+        "sentence": "The wooden floor is clean and shiny.",
+        "sentenceCn": "木地板干净又光亮。"
+      },
+      {
+        "x": 0.644,
+        "y": 0.418,
+        "radius": 0.035,
+        "word": "display shelf",
+        "phonetic": "/dɪˈspleɪ ʃelf/",
+        "chinese": "展示架",
+        "sentence": "We put decorations on the display shelf.",
+        "sentenceCn": "我们把装饰品放在展示架上。"
+      },
+      {
+        "x": 0.97,
+        "y": 0.435,
+        "radius": 0.035,
+        "word": "floor-to-ceiling window",
+        "phonetic": "/flɔːr tu ˈsiːlɪŋ ˈwɪndoʊ/",
+        "chinese": "落地窗",
+        "sentence": "The floor-to-ceiling window lets in a lot of light.",
+        "sentenceCn": "落地窗让大量光线照进来。"
+      }
+    ]
+  },
+  {
+    "id": "bedroom",
+    "name": "卧室",
+    "icon": "🛏️",
+    "type": "scene",
+    "imageName": "bedroom",
+    "hotspots": [
+      {
+        "x": 0.494,
+        "y": 0.69,
+        "radius": 0.035,
+        "word": "bed",
+        "phonetic": "/bed/",
+        "chinese": "床",
+        "sentence": "I sleep on the bed every night.",
+        "sentenceCn": "我每晚都睡在这张床上。"
+      },
+      {
+        "x": 0.419,
+        "y": 0.533,
+        "radius": 0.035,
+        "word": "pillow",
+        "phonetic": "/ˈpɪloʊ/",
+        "chinese": "枕头",
+        "sentence": "I rest my head on the pillow.",
+        "sentenceCn": "我把头靠在枕头上。"
+      },
+      {
+        "x": 0.291,
+        "y": 0.494,
+        "radius": 0.035,
+        "word": "cushion",
+        "phonetic": "/ˈkʊʃn/",
+        "chinese": "靠垫",
+        "sentence": "I lean against the cushion while reading.",
+        "sentenceCn": "我看书时靠在靠垫上。"
+      },
+      {
+        "x": 0.829,
+        "y": 0.416,
+        "radius": 0.035,
+        "word": "curtain",
+        "phonetic": "/ˈkɜːrtn/",
+        "chinese": "窗帘",
+        "sentence": "Close the curtain to block the sunlight.",
+        "sentenceCn": "拉上窗帘挡住阳光。"
+      },
+      {
+        "x": 0.08,
+        "y": 0.483,
+        "radius": 0.035,
+        "word": "lamp",
+        "phonetic": "/læmp/",
+        "chinese": "台灯",
+        "sentence": "I turn on the lamp to read before sleep.",
+        "sentenceCn": "我睡前开台灯看书。"
+      },
+      {
+        "x": 0.071,
+        "y": 0.652,
+        "radius": 0.035,
+        "word": "nightstand",
+        "phonetic": "/ˈnaɪtstænd/",
+        "chinese": "床头柜",
+        "sentence": "I put my phone on the nightstand.",
+        "sentenceCn": "我把手机放在床头柜上。"
+      },
+      {
+        "x": 0.913,
+        "y": 0.442,
+        "radius": 0.035,
+        "word": "floor-to-ceiling window",
+        "phonetic": "/flɔːr tu ˈsiːlɪŋ ˈwɪndoʊ/",
+        "chinese": "落地窗",
+        "sentence": "Sunlight comes in through the floor-to-ceiling window.",
+        "sentenceCn": "阳光透过落地窗照进来。"
+      },
+      {
+        "x": 0.806,
+        "y": 0.697,
+        "radius": 0.035,
+        "word": "stool",
+        "phonetic": "/stuːl/",
+        "chinese": "凳子",
+        "sentence": "I sit on the stool to put on my shoes.",
+        "sentenceCn": "我坐在凳子上穿鞋。"
+      },
+      {
+        "x": 0.499,
+        "y": 0.597,
+        "radius": 0.035,
+        "word": "blanket",
+        "phonetic": "/ˈblæŋkɪt/",
+        "chinese": "被子",
+        "sentence": "I pull the blanket over myself when it's cold.",
+        "sentenceCn": "天冷时我拉过被子盖上。"
+      },
+      {
+        "x": 0.771,
+        "y": 0.908,
+        "radius": 0.035,
+        "word": "rug",
+        "phonetic": "/rʌɡ/",
+        "chinese": "地毯",
+        "sentence": "The rug feels soft under my feet.",
+        "sentenceCn": "地毯踩上去很软。"
+      },
+      {
+        "x": 0.527,
+        "y": 0.262,
+        "radius": 0.035,
+        "word": "chandelier",
+        "phonetic": "/ˌʃændəˈlɪr/",
+        "chinese": "吊灯",
+        "sentence": "The chandelier hangs from the ceiling.",
+        "sentenceCn": "吊灯悬挂在天花板上。"
+      }
+    ]
+  },
+  {
+    "id": "bathroom",
+    "name": "浴室",
+    "icon": "🚿",
+    "type": "scene",
+    "imageName": "bathroom",
+    "hotspots": [
+      {
+        "x": 0.569,
+        "y": 0.765,
+        "radius": 0.035,
+        "word": "toilet",
+        "phonetic": "/ˈtɔɪlət/",
+        "chinese": "马桶",
+        "sentence": "Please flush the toilet after using it.",
+        "sentenceCn": "用完马桶后请冲水。"
+      },
+      {
+        "x": 0.478,
+        "y": 0.585,
+        "radius": 0.035,
+        "word": "towel",
+        "phonetic": "/ˈtaʊəl/",
+        "chinese": "毛巾",
+        "sentence": "I dry my hands with a towel.",
+        "sentenceCn": "我用毛巾擦手。"
+      },
+      {
+        "x": 0.679,
+        "y": 0.397,
+        "radius": 0.035,
+        "word": "shelf",
+        "phonetic": "/ʃelf/",
+        "chinese": "架子",
+        "sentence": "I put the shampoo on the shelf.",
+        "sentenceCn": "我把洗发水放在架子上。"
+      },
+      {
+        "x": 0.174,
+        "y": 0.222,
+        "radius": 0.035,
+        "word": "shower head",
+        "phonetic": "/ˈʃaʊər hed/",
+        "chinese": "花洒",
+        "sentence": "The shower head is easy to adjust.",
+        "sentenceCn": "这个花洒很容易调节。"
+      },
+      {
+        "x": 0.545,
+        "y": 0.663,
+        "radius": 0.035,
+        "word": "toilet paper",
+        "phonetic": "/ˈtɔɪlət ˈpeɪpər/",
+        "chinese": "卫生纸",
+        "sentence": "We need to buy more toilet paper.",
+        "sentenceCn": "我们需要再买些卫生纸。"
+      },
+      {
+        "x": 0.879,
+        "y": 0.242,
+        "radius": 0.035,
+        "word": "mirror",
+        "phonetic": "/ˈmɪrər/",
+        "chinese": "镜子",
+        "sentence": "I look at myself in the mirror.",
+        "sentenceCn": "我照镜子看自己。"
+      },
+      {
+        "x": 0.08,
+        "y": 0.882,
+        "radius": 0.035,
+        "word": "bathtub",
+        "phonetic": "/ˈbæθtʌb/",
+        "chinese": "浴缸",
+        "sentence": "I like to relax in the bathtub.",
+        "sentenceCn": "我喜欢在浴缸里放松。"
+      },
+      {
+        "x": 0.802,
+        "y": 0.747,
+        "radius": 0.035,
+        "word": "vanity",
+        "phonetic": "/ˈvænəti/",
+        "chinese": "洗手台",
+        "sentence": "The vanity has a marble top.",
+        "sentenceCn": "洗手台是大理石台面。"
+      },
+      {
+        "x": 0.701,
+        "y": 0.657,
+        "radius": 0.035,
+        "word": "sink",
+        "phonetic": "/sɪŋk/",
+        "chinese": "洗手池",
+        "sentence": "I wash my face in the sink.",
+        "sentenceCn": "我在洗手池里洗脸。"
+      },
+      {
+        "x": 0.762,
+        "y": 0.59,
+        "radius": 0.035,
+        "word": "faucet",
+        "phonetic": "/ˈfɔːsɪt/",
+        "chinese": "水龙头",
+        "sentence": "Turn on the faucet to wash your hands.",
+        "sentenceCn": "打开水龙头洗手。"
+      },
+      {
+        "x": 0.488,
+        "y": 0.842,
+        "radius": 0.035,
+        "word": "drain",
+        "phonetic": "/dreɪn/",
+        "chinese": "排水口",
+        "sentence": "The drain is clogged with hair.",
+        "sentenceCn": "排水口被头发堵住了。"
+      },
+      {
+        "x": 0.352,
+        "y": 0.457,
+        "radius": 0.035,
+        "word": "sliding door",
+        "phonetic": "/ˈslaɪdɪŋ dɔːr/",
+        "chinese": "推拉门",
+        "sentence": "Slide the sliding door to close it.",
+        "sentenceCn": "滑动推拉门把它关上。"
+      },
+      {
+        "x": 0.498,
+        "y": 0.085,
+        "radius": 0.035,
+        "word": "exhaust fan",
+        "phonetic": "/ɪɡˈzɔːst fæn/",
+        "chinese": "排风扇",
+        "sentence": "Turn on the exhaust fan after showering.",
+        "sentenceCn": "洗完澡后打开排风扇。"
+      },
+      {
+        "x": 0.244,
+        "y": 0.492,
+        "radius": 0.035,
+        "word": "tile",
+        "phonetic": "/taɪl/",
+        "chinese": "瓷砖",
+        "sentence": "The bathroom floor is made of white tile.",
+        "sentenceCn": "浴室地板是白色瓷砖铺的。"
+      },
+      {
+        "x": 0.113,
+        "y": 0.437,
+        "radius": 0.035,
+        "word": "window",
+        "phonetic": "/ˈwɪndoʊ/",
+        "chinese": "窗户",
+        "sentence": "Please open the window for fresh air.",
+        "sentenceCn": "请打开窗户透透气。"
+      }
+    ]
+  },
+  {
+    "id": "supermarket",
+    "name": "超市",
+    "icon": "🛒",
+    "type": "scene",
+    "imageName": "supermarket",
+    "hotspots": [
+      {
+        "x": 0.03,
+        "y": 0.417,
+        "radius": 0.035,
+        "word": "shelf",
+        "phonetic": "/ʃelf/",
+        "chinese": "货架",
+        "sentence": "The products are displayed on the shelf.",
+        "sentenceCn": "商品陈列在货架上。"
+      },
+      {
+        "x": 0.321,
+        "y": 0.587,
+        "radius": 0.035,
+        "word": "shopping cart",
+        "phonetic": "/ˈʃɑːpɪŋ kɑːrt/",
+        "chinese": "购物车",
+        "sentence": "I put my groceries in the shopping cart.",
+        "sentenceCn": "我把杂货放进购物车。"
+      },
+      {
+        "x": 0.232,
+        "y": 0.608,
+        "radius": 0.035,
+        "word": "aisle",
+        "phonetic": "/aɪl/",
+        "chinese": "过道",
+        "sentence": "The aisle is clear, so you can walk through easily.",
+        "sentenceCn": "过道很通畅，你可以轻松走过。"
+      },
+      {
+        "x": 0.581,
+        "y": 0.504,
+        "radius": 0.035,
+        "word": "customer",
+        "phonetic": "/ˈkʌstəmər/",
+        "chinese": "顾客",
+        "sentence": "The customer is paying at the checkout.",
+        "sentenceCn": "顾客正在收银台付款。"
+      },
+      {
+        "x": 0.131,
+        "y": 0.573,
+        "radius": 0.035,
+        "word": "snack",
+        "phonetic": "/snæk/",
+        "chinese": "零食",
+        "sentence": "I buy some snacks for the movie night.",
+        "sentenceCn": "我为电影之夜买些零食。"
+      },
+      {
+        "x": 0.893,
+        "y": 0.507,
+        "radius": 0.035,
+        "word": "checkout",
+        "phonetic": "/ˈtʃekaʊt/",
+        "chinese": "收银台",
+        "sentence": "Please go to the checkout to pay.",
+        "sentenceCn": "请到收银台付款。"
+      },
+      {
+        "x": 0.971,
+        "y": 0.437,
+        "radius": 0.035,
+        "word": "self-checkout machine",
+        "phonetic": "/self ˈtʃekaʊt məˈʃiːn/",
+        "chinese": "自助结账机",
+        "sentence": "Scan your items at the self-checkout machine.",
+        "sentenceCn": "在自助结账机上扫描商品。"
+      },
+      {
+        "x": 0.53,
+        "y": 0.63,
+        "radius": 0.035,
+        "word": "shopping basket",
+        "phonetic": "/ˈʃɑːpɪŋ ˈbæskɪt/",
+        "chinese": "购物篮",
+        "sentence": "I carry a shopping basket for a few items.",
+        "sentenceCn": "我拿购物篮装几件东西。"
+      },
+      {
+        "x": 0.643,
+        "y": 0.207,
+        "radius": 0.035,
+        "word": "sign",
+        "phonetic": "/saɪn/",
+        "chinese": "指示牌",
+        "sentence": "The sign helps people find the ramp.",
+        "sentenceCn": "指示牌帮助人们找到坡道。"
+      }
+    ]
+  },
+  {
+    "id": "subway",
+    "name": "地铁",
+    "icon": "🚇",
+    "type": "scene",
+    "imageName": "subway",
+    "hotspots": [
+      {
+        "x": 0.355,
+        "y": 0.319,
+        "radius": 0.035,
+        "word": "display screen",
+        "phonetic": "/dɪˈspleɪ skriːn/",
+        "chinese": "显示屏",
+        "sentence": "The display screen shows the next station.",
+        "sentenceCn": "显示屏显示下一站。"
+      },
+      {
+        "x": 0.194,
+        "y": 0.12,
+        "radius": 0.035,
+        "word": "route map",
+        "phonetic": "/ruːt mæp/",
+        "chinese": "路线图",
+        "sentence": "Check the route map to plan your trip.",
+        "sentenceCn": "查看路线图规划行程。"
+      },
+      {
+        "x": 0.06,
+        "y": 0.542,
+        "radius": 0.035,
+        "word": "automatic door",
+        "phonetic": "/ˌɔːtəˈmætɪk dɔːr/",
+        "chinese": "自动门",
+        "sentence": "The automatic door opens when the train arrives.",
+        "sentenceCn": "列车到站时自动门打开。"
+      },
+      {
+        "x": 0.535,
+        "y": 0.924,
+        "radius": 0.035,
+        "word": "carriage",
+        "phonetic": "/ˈkærɪdʒ/",
+        "chinese": "车厢",
+        "sentence": "The carriage is crowded during rush hour.",
+        "sentenceCn": "高峰时段车厢很拥挤。"
+      },
+      {
+        "x": 0.499,
+        "y": 0.517,
+        "radius": 0.035,
+        "word": "handrail",
+        "phonetic": "/ˈhændreɪl/",
+        "chinese": "扶杆",
+        "sentence": "Hold the handrail to keep balance on the train.",
+        "sentenceCn": "抓住扶杆保持平衡。"
+      },
+      {
+        "x": 0.658,
+        "y": 0.714,
+        "radius": 0.035,
+        "word": "passenger",
+        "phonetic": "/ˈpæsɪndʒər/",
+        "chinese": "乘客",
+        "sentence": "The passenger is sitting and reading a book.",
+        "sentenceCn": "乘客坐着看书。"
+      },
+      {
+        "x": 0.233,
+        "y": 0.797,
+        "radius": 0.035,
+        "word": "seat",
+        "phonetic": "/siːt/",
+        "chinese": "座位",
+        "sentence": "I find an empty seat near the window.",
+        "sentenceCn": "我在窗边找到一个空座位。"
+      },
+      {
+        "x": 0.484,
+        "y": 0.67,
+        "radius": 0.035,
+        "word": "aisle",
+        "phonetic": "/aɪl/",
+        "chinese": "通道",
+        "sentence": "Please keep the aisle clear for passengers.",
+        "sentenceCn": "请保持通道畅通。"
+      },
+      {
+        "x": 0.107,
+        "y": 0.242,
+        "radius": 0.035,
+        "word": "warning sign",
+        "phonetic": "/ˈwɔːrnɪŋ saɪn/",
+        "chinese": "警告牌",
+        "sentence": "The warning sign says 'Mind the gap'.",
+        "sentenceCn": "警告牌上写着“小心间隙”。"
+      }
+    ]
+  },
+  {
+    "id": "restaurant",
+    "name": "餐厅",
+    "icon": "🍽️",
+    "type": "scene",
+    "imageName": "restaurant",
+    "hotspots": [
+      {
+        "x": 0.489,
+        "y": 0.424,
+        "radius": 0.035,
+        "word": "stairs",
+        "phonetic": "/sterz/",
+        "chinese": "楼梯",
+        "sentence": "The stairs lead up to the second floor.",
+        "sentenceCn": "楼梯通向二楼。"
+      },
+      {
+        "x": 0.329,
+        "y": 0.577,
+        "radius": 0.035,
+        "word": "pick up",
+        "phonetic": "/pɪk ʌp/",
+        "chinese": "取餐",
+        "sentence": "Please wait for your number to pick up the meal.",
+        "sentenceCn": "请等叫号取餐。"
+      },
+      {
+        "x": 0.28,
+        "y": 0.449,
+        "radius": 0.035,
+        "word": "menu",
+        "phonetic": "/ˈmenjuː/",
+        "chinese": "菜单",
+        "sentence": "Let me check the menu before ordering.",
+        "sentenceCn": "点餐前让我看看菜单。"
+      },
+      {
+        "x": 0.169,
+        "y": 0.125,
+        "radius": 0.035,
+        "word": "chandelier",
+        "phonetic": "/ˌʃændəˈlɪr/",
+        "chinese": "吊灯",
+        "sentence": "The chandelier hangs above the dining area.",
+        "sentenceCn": "吊灯悬挂在用餐区上方。"
+      },
+      {
+        "x": 0.532,
+        "y": 0.507,
+        "radius": 0.035,
+        "word": "display cabinet",
+        "phonetic": "/dɪˈspleɪ ˈkæbɪnət/",
+        "chinese": "装饰柜",
+        "sentence": "The display cabinet holds beautiful decorations.",
+        "sentenceCn": "装饰柜里放着漂亮的装饰品。"
+      },
+      {
+        "x": 0.656,
+        "y": 0.859,
+        "radius": 0.035,
+        "word": "aisle",
+        "phonetic": "/aɪl/",
+        "chinese": "过道",
+        "sentence": "Please keep the aisle clear for staff.",
+        "sentenceCn": "请保持过道畅通。"
+      },
+      {
+        "x": 0.905,
+        "y": 0.651,
+        "radius": 0.035,
+        "word": "customer",
+        "phonetic": "/ˈkʌstəmər/",
+        "chinese": "顾客",
+        "sentence": "The customer is waiting for their order.",
+        "sentenceCn": "顾客正在等餐。"
+      },
+      {
+        "x": 0.259,
+        "y": 0.682,
+        "radius": 0.035,
+        "word": "napkin",
+        "phonetic": "/ˈnæpkɪn/",
+        "chinese": "餐巾纸",
+        "sentence": "I need a napkin to clean my hands.",
+        "sentenceCn": "我需要餐巾纸擦手。"
+      },
+      {
+        "x": 0.129,
+        "y": 0.544,
+        "radius": 0.035,
+        "word": "waiter",
+        "phonetic": "/ˈweɪtər/",
+        "chinese": "服务员",
+        "sentence": "The waiter takes our order with a smile.",
+        "sentenceCn": "服务员微笑着为我们点餐。"
+      },
+      {
+        "x": 0.096,
+        "y": 0.586,
+        "radius": 0.035,
+        "word": "cashier",
+        "phonetic": "/kæˈʃɪr/",
+        "chinese": "收银台",
+        "sentence": "Please pay the bill at the cashier.",
+        "sentenceCn": "请到收银台结账。"
+      },
+      {
+        "x": 0.373,
+        "y": 0.861,
+        "radius": 0.035,
+        "word": "tip card",
+        "phonetic": "/tɪp kɑːrd/",
+        "chinese": "小贴士",
+        "sentence": "The tip card suggests a 10% gratuity.",
+        "sentenceCn": "小贴士建议给 10% 小费。"
+      },
+      {
+        "x": 0.627,
+        "y": 0.515,
+        "radius": 0.035,
+        "word": "restroom sign",
+        "phonetic": "/ˈrestruːm saɪn/",
+        "chinese": "厕所指示牌",
+        "sentence": "The restroom sign points to the left.",
+        "sentenceCn": "厕所指示牌指向左边。"
+      },
+      {
+        "x": 0.464,
+        "y": 0.519,
+        "radius": 0.035,
+        "word": "decoration",
+        "phonetic": "/ˌdekəˈreɪʃn/",
+        "chinese": "装饰品",
+        "sentence": "The decoration adds warmth to the restaurant.",
+        "sentenceCn": "装饰品为餐厅增添温馨感。"
+      },
+      {
+        "x": 0.698,
+        "y": 0.579,
+        "radius": 0.035,
+        "word": "food cover",
+        "phonetic": "/fuːd ˈkʌvər/",
+        "chinese": "保温罩",
+        "sentence": "The food cover keeps the dishes warm.",
+        "sentenceCn": "保温罩让菜品保持温热。"
+      },
+      {
+        "x": 0.664,
+        "y": 0.672,
+        "radius": 0.035,
+        "word": "chair",
+        "phonetic": "/tʃer/",
+        "chinese": "椅子",
+        "sentence": "I pull out a chair and sit down.",
+        "sentenceCn": "我拉出椅子坐下。"
+      },
+      {
+        "x": 0.231,
+        "y": 0.909,
+        "radius": 0.035,
+        "word": "table",
+        "phonetic": "/ˈteɪbl/",
+        "chinese": "桌子",
+        "sentence": "We sit at a table by the window.",
+        "sentenceCn": "我们坐在靠窗的桌子旁。"
+      },
+      {
+        "x": 0.57,
+        "y": 0.108,
+        "radius": 0.035,
+        "word": "air conditioner",
+        "phonetic": "/er kənˈdɪʃənər/",
+        "chinese": "空调",
+        "sentence": "The air conditioner keeps the room cool.",
+        "sentenceCn": "空调让房间保持凉爽。"
+      }
+    ]
+  },
+  {
+    "id": "park",
+    "name": "公园",
+    "icon": "🌳",
+    "type": "scene",
+    "imageName": "park",
+    "hotspots": [
+      {
+        "x": 0.435,
+        "y": 0.8245,
+        "radius": 0.035,
+        "word": "walk the dog",
+        "phonetic": "/wɔːk ðə dɔːɡ/",
+        "chinese": "遛狗",
+        "sentence": "I walk the dog in the park every morning.",
+        "sentenceCn": "我每天早上在公园遛狗。"
+      },
+      {
+        "x": 0.5075,
+        "y": 0.4104,
+        "radius": 0.035,
+        "word": "fountain",
+        "phonetic": "/ˈfaʊntn/",
+        "chinese": "喷泉",
+        "sentence": "The fountain looks beautiful at night.",
+        "sentenceCn": "喷泉在晚上很漂亮。"
+      },
+      {
+        "x": 0.4753,
+        "y": 0.2109,
+        "radius": 0.035,
+        "word": "skyscraper",
+        "phonetic": "/ˈskaɪskreɪpər/",
+        "chinese": "高楼大厦",
+        "sentence": "A tall skyscraper stands behind the park.",
+        "sentenceCn": "公园后面矗立着一座高楼。"
+      },
+      {
+        "x": 0.3029,
+        "y": 0.5526,
+        "radius": 0.035,
+        "word": "pond",
+        "phonetic": "/pɑːnd/",
+        "chinese": "池塘",
+        "sentence": "Ducks are swimming in the pond.",
+        "sentenceCn": "鸭子们在池塘里游泳。"
+      },
+      {
+        "x": 0.6412,
+        "y": 0.3677,
+        "radius": 0.035,
+        "word": "skateboard",
+        "phonetic": "/ˈskeɪtbɔːrd/",
+        "chinese": "滑滑板",
+        "sentence": "It's fun to skateboard along the path.",
+        "sentenceCn": "沿着小路滑滑板很有趣。"
+      },
+      {
+        "x": 0.6359,
+        "y": 0.3057,
+        "radius": 0.035,
+        "word": "helmet",
+        "phonetic": "/ˈhelmɪt/",
+        "chinese": "头盔",
+        "sentence": "Always wear a helmet when skating.",
+        "sentenceCn": "滑板时一定要戴头盔。"
+      },
+      {
+        "x": 0.9296,
+        "y": 0.5917,
+        "radius": 0.035,
+        "word": "streetlight",
+        "phonetic": "/ˈstriːtlaɪt/",
+        "chinese": "路灯",
+        "sentence": "The streetlight turns on at dusk.",
+        "sentenceCn": "路灯在黄昏时亮起。"
+      },
+      {
+        "x": 0.3077,
+        "y": 0.7328,
+        "radius": 0.035,
+        "word": "trash can",
+        "phonetic": "/træʃ kæn/",
+        "chinese": "垃圾桶",
+        "sentence": "Please throw the bottle into the trash can.",
+        "sentenceCn": "请把瓶子扔进垃圾桶。"
+      },
+      {
+        "x": 0.2186,
+        "y": 0.3078,
+        "radius": 0.035,
+        "word": "exercise",
+        "phonetic": "/ˈeksərsaɪz/",
+        "chinese": "锻炼",
+        "sentence": "Many people exercise in the park.",
+        "sentenceCn": "很多人在公园里锻炼。"
+      },
+      {
+        "x": 0.8631,
+        "y": 0.65,
+        "radius": 0.035,
+        "word": "stroll",
+        "phonetic": "/stroʊl/",
+        "chinese": "散步",
+        "sentence": "We take a stroll after dinner.",
+        "sentenceCn": "我们晚饭后散步。"
+      },
+      {
+        "x": 0.5494,
+        "y": 0.6297,
+        "radius": 0.035,
+        "word": "picnic",
+        "phonetic": "/ˈpɪknɪk/",
+        "chinese": "野餐",
+        "sentence": "The family is having a picnic on the grass.",
+        "sentenceCn": "一家人正在草地上野餐。"
+      },
+      {
+        "x": 0.5763,
+        "y": 0.5167,
+        "radius": 0.035,
+        "word": "path",
+        "phonetic": "/pæθ/",
+        "chinese": "小径",
+        "sentence": "The path leads to the lake.",
+        "sentenceCn": "这条小径通向湖边。"
+      },
+      {
+        "x": 0.1627,
+        "y": 0.8828,
+        "radius": 0.035,
+        "word": "bushes",
+        "phonetic": "/ˈbʊʃɪz/",
+        "chinese": "树丛",
+        "sentence": "Birds are hiding in the bushes.",
+        "sentenceCn": "鸟儿藏在树丛里。"
+      }
+    ]
+  },
+  {
+    "id": "dorm",
+    "name": "寝室",
+    "icon": "🛏️",
+    "type": "scene",
+    "imageName": "dorm",
+    "hotspots": [
+      {
+        "x": 0.0973,
+        "y": 0.3912,
+        "radius": 0.035,
+        "word": "headphones",
+        "phonetic": "/ˈhedfoʊnz/",
+        "chinese": "头戴式耳机",
+        "sentence": "I wear headphones to listen to music.",
+        "sentenceCn": "我戴头戴式耳机听音乐。"
+      },
+      {
+        "x": 0.123,
+        "y": 0.9109,
+        "radius": 0.035,
+        "word": "pegboard",
+        "phonetic": "/ˈpeɡbɔːrd/",
+        "chinese": "洞洞板",
+        "sentence": "The pegboard holds my tools and pens.",
+        "sentenceCn": "洞洞板放着我的工具和笔。"
+      },
+      {
+        "x": 0.3398,
+        "y": 0.5648,
+        "radius": 0.035,
+        "word": "desk lamp",
+        "phonetic": "/desk læmp/",
+        "chinese": "台灯",
+        "sentence": "I turn on the desk lamp when studying.",
+        "sentenceCn": "我学习时打开台灯。"
+      },
+      {
+        "x": 0.2781,
+        "y": 0.5613,
+        "radius": 0.035,
+        "word": "laptop",
+        "phonetic": "/ˈlæptɑːp/",
+        "chinese": "笔记本电脑",
+        "sentence": "I do my homework on the laptop.",
+        "sentenceCn": "我在笔记本电脑上做作业。"
+      },
+      {
+        "x": 0.2387,
+        "y": 0.5977,
+        "radius": 0.035,
+        "word": "mug",
+        "phonetic": "/mʌɡ/",
+        "chinese": "马克杯",
+        "sentence": "There is hot coffee in the mug.",
+        "sentenceCn": "马克杯里装着热咖啡。"
+      },
+      {
+        "x": 0.2008,
+        "y": 0.5736,
+        "radius": 0.035,
+        "word": "mini fan",
+        "phonetic": "/ˈmɪni fæn/",
+        "chinese": "小风扇",
+        "sentence": "The mini fan keeps me cool in summer.",
+        "sentenceCn": "夏天小风扇让我保持凉爽。"
+      },
+      {
+        "x": 0.757,
+        "y": 0.7138,
+        "radius": 0.035,
+        "word": "desk chair",
+        "phonetic": "/desk tʃer/",
+        "chinese": "靠背椅",
+        "sentence": "The desk chair is comfortable to sit on.",
+        "sentenceCn": "靠背椅坐着很舒服。"
+      },
+      {
+        "x": 0.8711,
+        "y": 0.3331,
+        "radius": 0.035,
+        "word": "keyboard",
+        "phonetic": "/ˈkiːbɔːrd/",
+        "chinese": "键盘",
+        "sentence": "I type quickly on the keyboard.",
+        "sentenceCn": "我在键盘上打字很快。"
+      },
+      {
+        "x": 0.7758,
+        "y": 0.5771,
+        "radius": 0.035,
+        "word": "timer",
+        "phonetic": "/ˈtaɪmər/",
+        "chinese": "计时器",
+        "sentence": "I set the timer for 25 minutes.",
+        "sentenceCn": "我把计时器设为 25 分钟。"
+      },
+      {
+        "x": 0.5258,
+        "y": 0.6733,
+        "radius": 0.035,
+        "word": "rug",
+        "phonetic": "/rʌɡ/",
+        "chinese": "地毯",
+        "sentence": "The rug makes the room feel cozy.",
+        "sentenceCn": "地毯让房间感觉很温馨。"
+      },
+      {
+        "x": 0.4613,
+        "y": 0.6258,
+        "radius": 0.035,
+        "word": "potted plant",
+        "phonetic": "/ˈpɑːtɪd plænt/",
+        "chinese": "盆栽",
+        "sentence": "The potted plant sits by the window.",
+        "sentenceCn": "盆栽放在窗边。"
+      },
+      {
+        "x": 0.4621,
+        "y": 0.4082,
+        "radius": 0.035,
+        "word": "poster",
+        "phonetic": "/ˈpoʊstər/",
+        "chinese": "海报",
+        "sentence": "A movie poster hangs on the wall.",
+        "sentenceCn": "墙上挂着一张电影海报。"
+      },
+      {
+        "x": 0.532,
+        "y": 0.2587,
+        "radius": 0.035,
+        "word": "air conditioner",
+        "phonetic": "/er kənˈdɪʃənər/",
+        "chinese": "空调",
+        "sentence": "The air conditioner cools the room quickly.",
+        "sentenceCn": "空调很快让房间凉下来。"
+      },
+      {
+        "x": 0.9313,
+        "y": 0.6575,
+        "radius": 0.035,
+        "word": "charging cable",
+        "phonetic": "/ˈtʃɑːrdʒɪŋ ˈkeɪbl/",
+        "chinese": "充电线",
+        "sentence": "I need the charging cable for my phone.",
+        "sentenceCn": "我需要手机充电线。"
+      },
+      {
+        "x": 0.525,
+        "y": 0.5208,
+        "radius": 0.035,
+        "word": "balcony",
+        "phonetic": "/ˈbælkəni/",
+        "chinese": "阳台",
+        "sentence": "I dry my clothes on the balcony.",
+        "sentenceCn": "我在阳台上晾衣服。"
+      },
+      {
+        "x": 0.1563,
+        "y": 0.7402,
+        "radius": 0.035,
+        "word": "keychain",
+        "phonetic": "/ˈkiːtʃeɪn/",
+        "chinese": "小挂件",
+        "sentence": "I hang a cute keychain on my bag.",
+        "sentenceCn": "我在包上挂了个可爱的挂件。"
+      },
+      {
+        "x": 0.5984,
+        "y": 0.5238,
+        "radius": 0.035,
+        "word": "water bottle",
+        "phonetic": "/ˈwɔːtər ˈbɑːtl/",
+        "chinese": "水杯",
+        "sentence": "I fill my water bottle before class.",
+        "sentenceCn": "上课前我把水杯装满水。"
+      },
+      {
+        "x": 0.5242,
+        "y": 0.8698,
+        "radius": 0.035,
+        "word": "cozy",
+        "phonetic": "/ˈkoʊzi/",
+        "chinese": "温馨的",
+        "sentence": "The room feels warm and cozy.",
+        "sentenceCn": "这个房间感觉温暖又温馨。"
+      }
+    ]
+  },
+  {
+    "id": "mall",
+    "name": "商场",
+    "icon": "🏬",
+    "type": "scene",
+    "imageName": "mall",
+    "hotspots": [
+      {
+        "x": 0.4523,
+        "y": 0.1911,
+        "radius": 0.035,
+        "word": "shopping mall",
+        "phonetic": "/ˈʃɑːpɪŋ mɔːl/",
+        "chinese": "商场",
+        "sentence": "The shopping mall is crowded on weekends.",
+        "sentenceCn": "周末商场里很拥挤。"
+      },
+      {
+        "x": 0.7551,
+        "y": 0.7365,
+        "radius": 0.035,
+        "word": "escalator",
+        "phonetic": "/ˈeskəleɪtər/",
+        "chinese": "自动扶梯",
+        "sentence": "Take the escalator to the second floor.",
+        "sentenceCn": "乘自动扶梯到二楼。"
+      },
+      {
+        "x": 0.3496,
+        "y": 0.6042,
+        "radius": 0.035,
+        "word": "discount",
+        "phonetic": "/ˈdɪskaʊnt/",
+        "chinese": "打折",
+        "sentence": "This shirt is on discount today.",
+        "sentenceCn": "这件衬衫今天打折。"
+      },
+      {
+        "x": 0.8902,
+        "y": 0.7682,
+        "radius": 0.035,
+        "word": "crowd",
+        "phonetic": "/kraʊd/",
+        "chinese": "人群",
+        "sentence": "A large crowd gathered at the entrance.",
+        "sentenceCn": "入口处聚集了一大群人。"
+      },
+      {
+        "x": 0.5285,
+        "y": 0.4292,
+        "radius": 0.035,
+        "word": "store",
+        "phonetic": "/stɔːr/",
+        "chinese": "店铺",
+        "sentence": "The store sells clothes and shoes.",
+        "sentenceCn": "这家店铺卖衣服和鞋子。"
+      },
+      {
+        "x": 0.4273,
+        "y": 0.6005,
+        "radius": 0.035,
+        "word": "billboard",
+        "phonetic": "/ˈbɪlbɔːrd/",
+        "chinese": "广告牌",
+        "sentence": "A big billboard hangs above the store.",
+        "sentenceCn": "店铺上方挂着一块大广告牌。"
+      },
+      {
+        "x": 0.0934,
+        "y": 0.3568,
+        "radius": 0.035,
+        "word": "railing",
+        "phonetic": "/ˈreɪlɪŋ/",
+        "chinese": "栏杆",
+        "sentence": "Hold the railing when you go downstairs.",
+        "sentenceCn": "下楼时扶好栏杆。"
+      },
+      {
+        "x": 0.7809,
+        "y": 0.4156,
+        "radius": 0.035,
+        "word": "advertisement",
+        "phonetic": "/ˌædvərˈtaɪzmənt/",
+        "chinese": "广告",
+        "sentence": "The advertisement catches people's eyes.",
+        "sentenceCn": "这则广告很吸引眼球。"
+      }
+    ]
+  },
+  {
+    "id": "classroom",
+    "name": "教室",
+    "icon": "🏫",
+    "type": "scene",
+    "imageName": "classroom",
+    "hotspots": [
+      {
+        "x": 0.53,
+        "y": 0.377,
+        "radius": 0.035,
+        "word": "blackboard",
+        "phonetic": "/ˈblækbɔːrd/",
+        "chinese": "黑板",
+        "sentence": "The teacher writes on the blackboard.",
+        "sentenceCn": "老师在黑板上写字。"
+      },
+      {
+        "x": 0.53,
+        "y": 0.205,
+        "radius": 0.035,
+        "word": "projector screen",
+        "phonetic": "/prəˈdʒektər skriːn/",
+        "chinese": "投影幕布",
+        "sentence": "We watch videos on the projector screen.",
+        "sentenceCn": "我们在投影幕布上看视频。"
+      },
+      {
+        "x": 0.316,
+        "y": 0.223,
+        "radius": 0.035,
+        "word": "clock",
+        "phonetic": "/klɑːk/",
+        "chinese": "时钟",
+        "sentence": "The clock on the wall shows ten o'clock.",
+        "sentenceCn": "墙上的时钟显示十点。"
+      },
+      {
+        "x": 0.2,
+        "y": 0.438,
+        "radius": 0.035,
+        "word": "globe",
+        "phonetic": "/ɡloʊb/",
+        "chinese": "地球仪",
+        "sentence": "The globe shows all the continents.",
+        "sentenceCn": "地球仪上显示所有大洲。"
+      },
+      {
+        "x": 0.525,
+        "y": 0.525,
+        "radius": 0.035,
+        "word": "teacher's desk",
+        "phonetic": "/ˈtiːtʃərz desk/",
+        "chinese": "讲台",
+        "sentence": "Some books are on the teacher's desk.",
+        "sentenceCn": "讲台上放着一些书。"
+      },
+      {
+        "x": 0.35,
+        "y": 0.671,
+        "radius": 0.035,
+        "word": "desk",
+        "phonetic": "/desk/",
+        "chinese": "课桌",
+        "sentence": "Each student has a desk.",
+        "sentenceCn": "每个学生都有一张课桌。"
+      },
+      {
+        "x": 0.35,
+        "y": 0.767,
+        "radius": 0.035,
+        "word": "chair",
+        "phonetic": "/tʃer/",
+        "chinese": "椅子",
+        "sentence": "Please sit down on the chair.",
+        "sentenceCn": "请坐在椅子上。"
+      },
+      {
+        "x": 0.735,
+        "y": 0.765,
+        "radius": 0.035,
+        "word": "backpack",
+        "phonetic": "/ˈbækpæk/",
+        "chinese": "书包",
+        "sentence": "I hang my backpack on the chair.",
+        "sentenceCn": "我把书包挂在椅子上。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.877,
+        "radius": 0.035,
+        "word": "pencil case",
+        "phonetic": "/ˈpensl keɪs/",
+        "chinese": "铅笔盒",
+        "sentence": "My pencils are in the pencil case.",
+        "sentenceCn": "我的铅笔在铅笔盒里。"
+      },
+      {
+        "x": 0.28,
+        "y": 0.671,
+        "radius": 0.035,
+        "word": "book",
+        "phonetic": "/bʊk/",
+        "chinese": "书",
+        "sentence": "Open your book to page ten.",
+        "sentenceCn": "把书翻到第十页。"
+      },
+      {
+        "x": 0.43,
+        "y": 0.945,
+        "radius": 0.035,
+        "word": "pencil",
+        "phonetic": "/ˈpensl/",
+        "chinese": "铅笔",
+        "sentence": "I write my notes with a pencil.",
+        "sentenceCn": "我用铅笔做笔记。"
+      },
+      {
+        "x": 0.05,
+        "y": 0.3,
+        "radius": 0.035,
+        "word": "window",
+        "phonetic": "/ˈwɪndoʊ/",
+        "chinese": "窗户",
+        "sentence": "Open the window for some fresh air.",
+        "sentenceCn": "打开窗户透透气。"
+      },
+      {
+        "x": 0.865,
+        "y": 0.534,
+        "radius": 0.035,
+        "word": "bookshelf",
+        "phonetic": "/ˈbʊkʃelf/",
+        "chinese": "书架",
+        "sentence": "The bookshelf is full of books.",
+        "sentenceCn": "书架上摆满了书。"
+      },
+      {
+        "x": 0.808,
+        "y": 0.358,
+        "radius": 0.035,
+        "word": "poster",
+        "phonetic": "/ˈpoʊstər/",
+        "chinese": "海报",
+        "sentence": "A colorful poster is on the wall.",
+        "sentenceCn": "墙上有一张彩色海报。"
+      },
+      {
+        "x": 0.88,
+        "y": 0.438,
+        "radius": 0.035,
+        "word": "potted plant",
+        "phonetic": "/ˈpɑːtɪd plænt/",
+        "chinese": "盆栽",
+        "sentence": "A small potted plant sits on the shelf.",
+        "sentenceCn": "书架上放着一盆小盆栽。"
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "name": "图书馆",
+    "icon": "📚",
+    "type": "scene",
+    "imageName": "library",
+    "hotspots": [
+      {
+        "x": 0.305,
+        "y": 0.425,
+        "radius": 0.035,
+        "word": "bookshelf",
+        "phonetic": "/ˈbʊkʃelf/",
+        "chinese": "书架",
+        "sentence": "The bookshelf is filled with books.",
+        "sentenceCn": "书架上摆满了书。"
+      },
+      {
+        "x": 0.47,
+        "y": 0.695,
+        "radius": 0.035,
+        "word": "reading table",
+        "phonetic": "/ˈriːdɪŋ ˈteɪbl/",
+        "chinese": "阅览桌",
+        "sentence": "People read books at the reading table.",
+        "sentenceCn": "人们在阅览桌旁看书。"
+      },
+      {
+        "x": 0.255,
+        "y": 0.525,
+        "radius": 0.035,
+        "word": "desk lamp",
+        "phonetic": "/desk læmp/",
+        "chinese": "台灯",
+        "sentence": "I turn on the desk lamp to read.",
+        "sentenceCn": "我打开台灯看书。"
+      },
+      {
+        "x": 0.458,
+        "y": 0.7,
+        "radius": 0.035,
+        "word": "open book",
+        "phonetic": "/ˈoʊpən bʊk/",
+        "chinese": "翻开的书",
+        "sentence": "An open book lies on the table.",
+        "sentenceCn": "桌上摊开着一本书。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.665,
+        "radius": 0.035,
+        "word": "stack of books",
+        "phonetic": "/stæk əv bʊks/",
+        "chinese": "一摞书",
+        "sentence": "A stack of books is on the desk.",
+        "sentenceCn": "桌上放着一摞书。"
+      },
+      {
+        "x": 0.54,
+        "y": 0.53,
+        "radius": 0.035,
+        "word": "information desk",
+        "phonetic": "/ˌɪnfərˈmeɪʃn desk/",
+        "chinese": "服务台",
+        "sentence": "Ask the librarian at the information desk.",
+        "sentenceCn": "去服务台问图书管理员。"
+      },
+      {
+        "x": 0.54,
+        "y": 0.477,
+        "radius": 0.035,
+        "word": "laptop",
+        "phonetic": "/ˈlæptɑːp/",
+        "chinese": "笔记本电脑",
+        "sentence": "A laptop sits on the counter.",
+        "sentenceCn": "柜台上放着一台笔记本电脑。"
+      },
+      {
+        "x": 0.72,
+        "y": 0.615,
+        "radius": 0.035,
+        "word": "globe",
+        "phonetic": "/ɡloʊb/",
+        "chinese": "地球仪",
+        "sentence": "The globe shows the whole world.",
+        "sentenceCn": "地球仪展示了整个世界。"
+      },
+      {
+        "x": 0.53,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "clock",
+        "phonetic": "/klɑːk/",
+        "chinese": "时钟",
+        "sentence": "The clock on the wall tells the time.",
+        "sentenceCn": "墙上的时钟显示时间。"
+      },
+      {
+        "x": 0.095,
+        "y": 0.56,
+        "radius": 0.035,
+        "word": "potted plant",
+        "phonetic": "/ˈpɑːtɪd plænt/",
+        "chinese": "盆栽",
+        "sentence": "A potted plant stands near the window.",
+        "sentenceCn": "窗边放着一盆盆栽。"
+      },
+      {
+        "x": 0.347,
+        "y": 0.65,
+        "radius": 0.035,
+        "word": "small pot",
+        "phonetic": "/smɔːl pɑːt/",
+        "chinese": "小盆栽",
+        "sentence": "There is a small pot on the table.",
+        "sentenceCn": "桌上有一个小盆栽。"
+      },
+      {
+        "x": 0.845,
+        "y": 0.59,
+        "radius": 0.035,
+        "word": "lamp",
+        "phonetic": "/læmp/",
+        "chinese": "灯",
+        "sentence": "The lamp gives light for reading.",
+        "sentenceCn": "这盏灯提供阅读用的光。"
+      },
+      {
+        "x": 0.305,
+        "y": 0.87,
+        "radius": 0.035,
+        "word": "chair",
+        "phonetic": "/tʃer/",
+        "chinese": "椅子",
+        "sentence": "Please take a chair and sit down.",
+        "sentenceCn": "请拿把椅子坐下。"
+      },
+      {
+        "x": 0.06,
+        "y": 0.33,
+        "radius": 0.035,
+        "word": "window",
+        "phonetic": "/ˈwɪndoʊ/",
+        "chinese": "窗户",
+        "sentence": "Sunlight comes through the window.",
+        "sentenceCn": "阳光透过窗户照进来。"
+      }
+    ]
+  },
+  {
+    "id": "hospital",
+    "name": "病房",
+    "icon": "🛏️",
+    "type": "scene",
+    "imageName": "hospital",
+    "hotspots": [
+      {
+        "x": 0.47,
+        "y": 0.66,
+        "radius": 0.035,
+        "word": "hospital bed",
+        "phonetic": "/ˈhɒspɪtl bed/",
+        "chinese": "病床",
+        "sentence": "The hospital bed has soft sheets.",
+        "sentenceCn": "病床铺着柔软的床单。"
+      },
+      {
+        "x": 0.47,
+        "y": 0.53,
+        "radius": 0.035,
+        "word": "pillow",
+        "phonetic": "/ˈpɪləʊ/",
+        "chinese": "枕头",
+        "sentence": "I rest my head on the pillow.",
+        "sentenceCn": "我把头靠在枕头上。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.52,
+        "radius": 0.035,
+        "word": "IV stand",
+        "phonetic": "/ˌaɪ ˈviː stænd/",
+        "chinese": "输液架",
+        "sentence": "The IV stand holds the medicine bag.",
+        "sentenceCn": "输液架上挂着药袋。"
+      },
+      {
+        "x": 0.67,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "monitor",
+        "phonetic": "/ˈmɒnɪtə/",
+        "chinese": "监护仪",
+        "sentence": "The monitor shows the heartbeat.",
+        "sentenceCn": "监护仪显示心跳。"
+      },
+      {
+        "x": 0.74,
+        "y": 0.68,
+        "radius": 0.035,
+        "word": "oxygen tank",
+        "phonetic": "/ˈɒksɪdʒən tæŋk/",
+        "chinese": "氧气瓶",
+        "sentence": "A green oxygen tank stands nearby.",
+        "sentenceCn": "旁边立着一个绿色氧气瓶。"
+      },
+      {
+        "x": 0.29,
+        "y": 0.63,
+        "radius": 0.035,
+        "word": "bedside table",
+        "phonetic": "/ˈbedsaɪd ˈteɪbl/",
+        "chinese": "床头柜",
+        "sentence": "I keep water on the bedside table.",
+        "sentenceCn": "我把水放在床头柜上。"
+      },
+      {
+        "x": 0.88,
+        "y": 0.73,
+        "radius": 0.035,
+        "word": "medical cart",
+        "phonetic": "/ˈmedɪkl kɑːt/",
+        "chinese": "医疗推车",
+        "sentence": "The medical cart has clean supplies.",
+        "sentenceCn": "医疗推车上放着干净的用品。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.55,
+        "radius": 0.035,
+        "word": "sink",
+        "phonetic": "/sɪŋk/",
+        "chinese": "洗手池",
+        "sentence": "Please wash your hands at the sink.",
+        "sentenceCn": "请在洗手池洗手。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.36,
+        "radius": 0.035,
+        "word": "medicine cabinet",
+        "phonetic": "/ˈmedsn ˈkæbɪnət/",
+        "chinese": "药柜",
+        "sentence": "The medicines are kept in the cabinet.",
+        "sentenceCn": "药品存放在药柜里。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.68,
+        "radius": 0.035,
+        "word": "visitor chair",
+        "phonetic": "/ˈvɪzɪtə tʃeə/",
+        "chinese": "陪护椅",
+        "sentence": "A friend sits in the visitor chair.",
+        "sentenceCn": "朋友坐在陪护椅上。"
+      },
+      {
+        "x": 0.11,
+        "y": 0.3,
+        "radius": 0.035,
+        "word": "window",
+        "phonetic": "/ˈwɪndəʊ/",
+        "chinese": "窗户",
+        "sentence": "The window brings in fresh air.",
+        "sentenceCn": "窗户带来新鲜空气。"
+      },
+      {
+        "x": 0.06,
+        "y": 0.3,
+        "radius": 0.035,
+        "word": "curtain",
+        "phonetic": "/ˈkɜːtn/",
+        "chinese": "窗帘",
+        "sentence": "I draw the curtain for some privacy.",
+        "sentenceCn": "我拉上窗帘留点隐私。"
+      },
+      {
+        "x": 0.35,
+        "y": 0.42,
+        "radius": 0.035,
+        "word": "call button",
+        "phonetic": "/ˈkɔːl ˈbʌtn/",
+        "chinese": "呼叫按钮",
+        "sentence": "Press the call button if you need help.",
+        "sentenceCn": "需要帮助时按呼叫按钮。"
+      },
+      {
+        "x": 0.33,
+        "y": 0.55,
+        "radius": 0.035,
+        "word": "tissues",
+        "phonetic": "/ˈtɪʃuːz/",
+        "chinese": "纸巾",
+        "sentence": "There are tissues on the table.",
+        "sentenceCn": "桌上放着纸巾。"
+      }
+    ]
+  },
+  {
+    "id": "gym",
+    "name": "健身房",
+    "icon": "🏋️",
+    "type": "scene",
+    "imageName": "gym",
+    "hotspots": [
+      {
+        "x": 0.135,
+        "y": 0.41,
+        "radius": 0.035,
+        "word": "punching bag",
+        "phonetic": "/ˈpʌntʃɪŋ bæɡ/",
+        "chinese": "沙袋",
+        "sentence": "Punching the bag is a great workout.",
+        "sentenceCn": "打沙袋是很棒的锻炼。"
+      },
+      {
+        "x": 0.095,
+        "y": 0.66,
+        "radius": 0.035,
+        "word": "exercise ball",
+        "phonetic": "/ˈeksəsaɪz bɔːl/",
+        "chinese": "健身球",
+        "sentence": "You can sit on the exercise ball.",
+        "sentenceCn": "你可以坐在健身球上。"
+      },
+      {
+        "x": 0.29,
+        "y": 0.55,
+        "radius": 0.035,
+        "word": "treadmill",
+        "phonetic": "/ˈtredmɪl/",
+        "chinese": "跑步机",
+        "sentence": "I run on the treadmill at the gym.",
+        "sentenceCn": "我在健身房跑步机上跑步。"
+      },
+      {
+        "x": 0.42,
+        "y": 0.55,
+        "radius": 0.035,
+        "word": "rowing machine",
+        "phonetic": "/ˈrəʊɪŋ məˈʃiːn/",
+        "chinese": "划船机",
+        "sentence": "The rowing machine works the whole body.",
+        "sentenceCn": "划船机能锻炼全身。"
+      },
+      {
+        "x": 0.56,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "elliptical",
+        "phonetic": "/ɪˈlɪptɪkl/",
+        "chinese": "椭圆机",
+        "sentence": "The elliptical is easy on the knees.",
+        "sentenceCn": "椭圆机对膝盖很友好。"
+      },
+      {
+        "x": 0.73,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "dumbbell",
+        "phonetic": "/ˈdʌmbel/",
+        "chinese": "哑铃",
+        "sentence": "I lift a small dumbbell to start.",
+        "sentenceCn": "我从举起小哑铃开始。"
+      },
+      {
+        "x": 0.71,
+        "y": 0.61,
+        "radius": 0.035,
+        "word": "barbell",
+        "phonetic": "/ˈbɑːbel/",
+        "chinese": "杠铃",
+        "sentence": "She lifts the barbell with good form.",
+        "sentenceCn": "她姿势标准地举起杠铃。"
+      },
+      {
+        "x": 0.78,
+        "y": 0.78,
+        "radius": 0.035,
+        "word": "weight bench",
+        "phonetic": "/weɪt bentʃ/",
+        "chinese": "卧推凳",
+        "sentence": "You can rest on the weight bench.",
+        "sentenceCn": "你可以在卧推凳上休息。"
+      },
+      {
+        "x": 0.92,
+        "y": 0.47,
+        "radius": 0.035,
+        "word": "weight machine",
+        "phonetic": "/weɪt məˈʃiːn/",
+        "chinese": "力量训练器",
+        "sentence": "The weight machine builds muscle.",
+        "sentenceCn": "力量训练器能锻炼肌肉。"
+      },
+      {
+        "x": 0.19,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "yoga mat",
+        "phonetic": "/ˈjəʊɡə mæt/",
+        "chinese": "瑜伽垫",
+        "sentence": "I roll out the yoga mat before class.",
+        "sentenceCn": "上课前我铺开瑜伽垫。"
+      },
+      {
+        "x": 0.29,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "water bottle",
+        "phonetic": "/ˈwɔːtə ˈbɒtl/",
+        "chinese": "水瓶",
+        "sentence": "I drink from my water bottle after exercise.",
+        "sentenceCn": "运动后我用水瓶喝水。"
+      },
+      {
+        "x": 0.35,
+        "y": 0.84,
+        "radius": 0.035,
+        "word": "towel",
+        "phonetic": "/ˈtaʊəl/",
+        "chinese": "毛巾",
+        "sentence": "I wipe sweat with a clean towel.",
+        "sentenceCn": "我用干净的毛巾擦汗。"
+      },
+      {
+        "x": 0.51,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "gym mat",
+        "phonetic": "/dʒɪm mæt/",
+        "chinese": "体操垫",
+        "sentence": "The gym mat is soft.",
+        "sentenceCn": "体操垫很柔软。"
+      }
+    ]
+  },
+  {
+    "id": "classroom2",
+    "name": "教室2",
+    "icon": "🏫",
+    "type": "scene",
+    "imageName": "classroom2",
+    "hotspots": [
+      {
+        "x": 0.14,
+        "y": 0.23,
+        "radius": 0.035,
+        "word": "window",
+        "phonetic": "/ˈwɪndoʊ/",
+        "chinese": "窗户",
+        "sentence": "Sunlight comes through the big window.",
+        "sentenceCn": "阳光透过大窗户照进来。"
+      },
+      {
+        "x": 0.465,
+        "y": 0.205,
+        "radius": 0.035,
+        "word": "clock",
+        "phonetic": "/klɒk/",
+        "chinese": "时钟",
+        "sentence": "The clock on the wall says nine.",
+        "sentenceCn": "墙上的时钟指向九点。"
+      },
+      {
+        "x": 0.75,
+        "y": 0.3,
+        "radius": 0.035,
+        "word": "whiteboard",
+        "phonetic": "/ˈwaɪtbɔːrd/",
+        "chinese": "白板",
+        "sentence": "The teacher writes on the whiteboard.",
+        "sentenceCn": "老师在白板上写字。"
+      },
+      {
+        "x": 0.52,
+        "y": 0.36,
+        "radius": 0.035,
+        "word": "bookshelf",
+        "phonetic": "/ˈbʊkʃelf/",
+        "chinese": "书架",
+        "sentence": "There are many books on the bookshelf.",
+        "sentenceCn": "书架上有很多书。"
+      },
+      {
+        "x": 0.552,
+        "y": 0.27,
+        "radius": 0.035,
+        "word": "book",
+        "phonetic": "/bʊk/",
+        "chinese": "书",
+        "sentence": "She is reading a book at her desk.",
+        "sentenceCn": "她正在书桌旁看书。"
+      },
+      {
+        "x": 0.52,
+        "y": 0.445,
+        "radius": 0.035,
+        "word": "teacher's desk",
+        "phonetic": "/ˈtiːtʃərz desk/",
+        "chinese": "讲台",
+        "sentence": "The teacher's desk is in front of the class.",
+        "sentenceCn": "讲台在教室前面。"
+      },
+      {
+        "x": 0.55,
+        "y": 0.565,
+        "radius": 0.035,
+        "word": "desk",
+        "phonetic": "/desk/",
+        "chinese": "课桌",
+        "sentence": "Every student has their own desk.",
+        "sentenceCn": "每个学生都有自己的课桌。"
+      },
+      {
+        "x": 0.48,
+        "y": 0.61,
+        "radius": 0.035,
+        "word": "chair",
+        "phonetic": "/tʃeə(r)/",
+        "chinese": "椅子",
+        "sentence": "Please sit down on your chair.",
+        "sentenceCn": "请坐在你的椅子上。"
+      },
+      {
+        "x": 0.63,
+        "y": 0.445,
+        "radius": 0.035,
+        "word": "backpack",
+        "phonetic": "/ˈbækpæk/",
+        "chinese": "书包",
+        "sentence": "Her backpack is under the desk.",
+        "sentenceCn": "她的书包在桌子下面。"
+      },
+      {
+        "x": 0.965,
+        "y": 0.075,
+        "radius": 0.035,
+        "word": "projector",
+        "phonetic": "/prəˈdʒektə(r)/",
+        "chinese": "投影仪",
+        "sentence": "The projector is on the ceiling.",
+        "sentenceCn": "投影仪装在天花板上。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.145,
+        "radius": 0.035,
+        "word": "speaker",
+        "phonetic": "/ˈspiːkə(r)/",
+        "chinese": "音箱",
+        "sentence": "The speaker is mounted on the wall.",
+        "sentenceCn": "音箱安装在墙上。"
+      },
+      {
+        "x": 0.3,
+        "y": 0.42,
+        "radius": 0.035,
+        "word": "cabinet",
+        "phonetic": "/ˈkæbɪnət/",
+        "chinese": "储物柜",
+        "sentence": "We keep supplies in the cabinet.",
+        "sentenceCn": "我们把用品放在储物柜里。"
+      }
+    ]
+  },
+
+{
+    "id": "zoo",
+    "name": "动物2",
+    "icon": "🦁",
+    "type": "category",
+    "imageName": "zoo",
+    "hotspots": [
+      {
+        "x": 0.14,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "lion",
+        "phonetic": "/ˈlaɪən/",
+        "chinese": "狮子",
+        "sentence": "The lion has a golden mane.",
+        "sentenceCn": "狮子有金色的鬃毛。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "giraffe",
+        "phonetic": "/dʒəˈrɑːf/",
+        "chinese": "长颈鹿",
+        "sentence": "The giraffe has a very long neck.",
+        "sentenceCn": "长颈鹿的脖子很长。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "elephant",
+        "phonetic": "/ˈelɪfənt/",
+        "chinese": "大象",
+        "sentence": "The elephant has large ears.",
+        "sentenceCn": "大象有大大的耳朵。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "panda",
+        "phonetic": "/ˈpændə/",
+        "chinese": "熊猫",
+        "sentence": "The panda is eating bamboo.",
+        "sentenceCn": "熊猫正在吃竹子。"
+      },
+      {
+        "x": 0.14,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "monkey",
+        "phonetic": "/ˈmʌŋki/",
+        "chinese": "猴子",
+        "sentence": "The monkey holds a banana.",
+        "sentenceCn": "猴子拿着一根香蕉。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "zebra",
+        "phonetic": "/ˈzebrə/",
+        "chinese": "斑马",
+        "sentence": "The zebra has black and white stripes.",
+        "sentenceCn": "斑马有黑白条纹。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "tiger",
+        "phonetic": "/ˈtaɪɡə/",
+        "chinese": "老虎",
+        "sentence": "The tiger has orange fur.",
+        "sentenceCn": "老虎有橙色的毛。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "bear",
+        "phonetic": "/beə/",
+        "chinese": "熊",
+        "sentence": "The brown bear looks friendly.",
+        "sentenceCn": "这只棕熊看起来很友好。"
+      },
+      {
+        "x": 0.14,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "kangaroo",
+        "phonetic": "/ˌkæŋɡəˈruː/",
+        "chinese": "袋鼠",
+        "sentence": "The kangaroo has a big pouch.",
+        "sentenceCn": "袋鼠有一个大育儿袋。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "penguin",
+        "phonetic": "/ˈpenɡwɪn/",
+        "chinese": "企鹅",
+        "sentence": "The penguin stands on the ice.",
+        "sentenceCn": "企鹅站在冰上。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "snake",
+        "phonetic": "/sneɪk/",
+        "chinese": "蛇",
+        "sentence": "The green snake is curved.",
+        "sentenceCn": "这条绿蛇弯弯的。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "turtle",
+        "phonetic": "/ˈtɜːtl/",
+        "chinese": "乌龟",
+        "sentence": "The turtle has a hard shell.",
+        "sentenceCn": "乌龟有坚硬的壳。"
+      }
+    ]
+  },
+  {
+    "id": "fruits",
+    "name": "水果",
+    "icon": "🍉",
+    "type": "category",
+    "imageName": "fruits",
+    "hotspots": [
+      {
+        "x": 0.1816,
+        "y": 0.8951,
+        "radius": 0.035,
+        "word": "watermelon",
+        "phonetic": "/ˈwɔːtərmelən/",
+        "chinese": "西瓜",
+        "sentence": "Watermelon is sweet and juicy in summer.",
+        "sentenceCn": "夏天的西瓜又甜又多汁。"
+      },
+      {
+        "x": 0.4517,
+        "y": 0.8099,
+        "radius": 0.035,
+        "word": "pineapple",
+        "phonetic": "/ˈpaɪnæpl/",
+        "chinese": "菠萝",
+        "sentence": "I like pineapple on my pizza.",
+        "sentenceCn": "我喜欢在披萨上放菠萝。"
+      },
+      {
+        "x": 0.6359,
+        "y": 0.5717,
+        "radius": 0.035,
+        "word": "pomegranate",
+        "phonetic": "/ˈpɑːmɪɡrænɪt/",
+        "chinese": "石榴",
+        "sentence": "The pomegranate has many red seeds.",
+        "sentenceCn": "石榴里有很多红色的籽。"
+      },
+      {
+        "x": 0.311,
+        "y": 0.4471,
+        "radius": 0.035,
+        "word": "avocado",
+        "phonetic": "/ˈævəkɑːdoʊ/",
+        "chinese": "牛油果",
+        "sentence": "I eat avocado toast for breakfast.",
+        "sentenceCn": "我早餐吃牛油果吐司。"
+      },
+      {
+        "x": 0.5102,
+        "y": 0.5755,
+        "radius": 0.035,
+        "word": "kiwi",
+        "phonetic": "/ˈkiːwiː/",
+        "chinese": "猕猴桃",
+        "sentence": "The kiwi is rich in vitamin C.",
+        "sentenceCn": "猕猴桃富含维生素C。"
+      },
+      {
+        "x": 0.2707,
+        "y": 0.0607,
+        "radius": 0.035,
+        "word": "lemon",
+        "phonetic": "/ˈlemən/",
+        "chinese": "柠檬",
+        "sentence": "Add some lemon juice to the tea.",
+        "sentenceCn": "往茶里加些柠檬汁。"
+      },
+      {
+        "x": 0.8578,
+        "y": 0.4274,
+        "radius": 0.035,
+        "word": "strawberry",
+        "phonetic": "/ˈstrɔːberi/",
+        "chinese": "草莓",
+        "sentence": "I love strawberry ice cream.",
+        "sentenceCn": "我很喜欢草莓冰淇淋。"
+      },
+      {
+        "x": 0.1896,
+        "y": 0.4929,
+        "radius": 0.035,
+        "word": "grape",
+        "phonetic": "/ɡreɪp/",
+        "chinese": "葡萄",
+        "sentence": "These grapes are sweet and seedless.",
+        "sentenceCn": "这些葡萄又甜又无籽。"
+      },
+      {
+        "x": 0.6944,
+        "y": 0.1811,
+        "radius": 0.035,
+        "word": "banana",
+        "phonetic": "/bəˈnænə/",
+        "chinese": "香蕉",
+        "sentence": "The monkey is eating a banana.",
+        "sentenceCn": "猴子正在吃香蕉。"
+      },
+      {
+        "x": 0.2724,
+        "y": 0.6449,
+        "radius": 0.035,
+        "word": "pear",
+        "phonetic": "/per/",
+        "chinese": "香梨",
+        "sentence": "The pear is soft and juicy.",
+        "sentenceCn": "这个梨又软又多汁。"
+      },
+      {
+        "x": 0.7136,
+        "y": 0.9241,
+        "radius": 0.035,
+        "word": "mango",
+        "phonetic": "/ˈmæŋɡoʊ/",
+        "chinese": "芒果",
+        "sentence": "Mango is my favorite summer fruit.",
+        "sentenceCn": "芒果是我最喜欢的夏季水果。"
+      }
+    ]
+  },
+  {
+    "id": "animals",
+    "name": "动物",
+    "icon": "🦁",
+    "type": "category",
+    "imageName": "animals",
+    "hotspots": [
+      {
+        "x": 0.3056,
+        "y": 0.1186,
+        "radius": 0.035,
+        "word": "polar bear",
+        "phonetic": "/ˈpoʊlər ber/",
+        "chinese": "北极熊",
+        "sentence": "The polar bear lives in the Arctic.",
+        "sentenceCn": "北极熊生活在北极。"
+      },
+      {
+        "x": 0.5074,
+        "y": 0.088,
+        "radius": 0.035,
+        "word": "wolf",
+        "phonetic": "/wʊlf/",
+        "chinese": "狼",
+        "sentence": "The wolf howls at the moon.",
+        "sentenceCn": "狼对着月亮嚎叫。"
+      },
+      {
+        "x": 0.6759,
+        "y": 0.0929,
+        "radius": 0.035,
+        "word": "butterfly",
+        "phonetic": "/ˈbʌtərflaɪ/",
+        "chinese": "蝴蝶",
+        "sentence": "A butterfly landed on the flower.",
+        "sentenceCn": "一只蝴蝶落在花上。"
+      },
+      {
+        "x": 0.1389,
+        "y": 0.0795,
+        "radius": 0.035,
+        "word": "golden eagle",
+        "phonetic": "/ˈɡoʊldən ˈiːɡl/",
+        "chinese": "金雕",
+        "sentence": "The golden eagle soars high in the sky.",
+        "sentenceCn": "金雕在高空翱翔。"
+      },
+      {
+        "x": 0.0759,
+        "y": 0.3545,
+        "radius": 0.035,
+        "word": "tiger",
+        "phonetic": "/ˈtaɪɡər/",
+        "chinese": "老虎",
+        "sentence": "The tiger is a powerful predator.",
+        "sentenceCn": "老虎是强大的捕食者。"
+      },
+      {
+        "x": 0.0759,
+        "y": 0.9156,
+        "radius": 0.035,
+        "word": "snowy owl",
+        "phonetic": "/ˈsnoʊi aʊl/",
+        "chinese": "雪鸮",
+        "sentence": "The snowy owl has white feathers.",
+        "sentenceCn": "雪鸮有白色的羽毛。"
+      },
+      {
+        "x": 0.7074,
+        "y": 0.3912,
+        "radius": 0.035,
+        "word": "flamingo",
+        "phonetic": "/fləˈmɪŋɡoʊ/",
+        "chinese": "火烈鸟",
+        "sentence": "The flamingo is pink because of its food.",
+        "sentenceCn": "火烈鸟因为食物而呈粉色。"
+      },
+      {
+        "x": 0.95,
+        "y": 0.3912,
+        "radius": 0.035,
+        "word": "owl",
+        "phonetic": "/aʊl/",
+        "chinese": "猫头鹰",
+        "sentence": "The owl hunts at night.",
+        "sentenceCn": "猫头鹰在夜间捕猎。"
+      },
+      {
+        "x": 0.4991,
+        "y": 0.6198,
+        "radius": 0.035,
+        "word": "camel",
+        "phonetic": "/ˈkæml/",
+        "chinese": "骆驼",
+        "sentence": "The camel can survive in the desert.",
+        "sentenceCn": "骆驼能在沙漠中生存。"
+      },
+      {
+        "x": 0.3037,
+        "y": 0.7054,
+        "radius": 0.035,
+        "word": "argali",
+        "phonetic": "/ˈɑːrɡəli/",
+        "chinese": "盘羊",
+        "sentence": "The argali has large curved horns.",
+        "sentenceCn": "盘羊有巨大的弯角。"
+      },
+      {
+        "x": 0.1056,
+        "y": 0.7579,
+        "radius": 0.035,
+        "word": "swan",
+        "phonetic": "/swɑːn/",
+        "chinese": "天鹅",
+        "sentence": "The swan glides across the lake.",
+        "sentenceCn": "天鹅在湖面上滑行。"
+      },
+      {
+        "x": 0.4769,
+        "y": 0.868,
+        "radius": 0.035,
+        "word": "deer",
+        "phonetic": "/dɪr/",
+        "chinese": "鹿",
+        "sentence": "A deer ran across the field.",
+        "sentenceCn": "一只鹿跑过田野。"
+      },
+      {
+        "x": 0.25,
+        "y": 0.9095,
+        "radius": 0.035,
+        "word": "brown bear",
+        "phonetic": "/braʊn ber/",
+        "chinese": "棕熊",
+        "sentence": "The brown bear catches fish in the river.",
+        "sentenceCn": "棕熊在河里捕鱼。"
+      },
+      {
+        "x": 0.3694,
+        "y": 0.9205,
+        "radius": 0.035,
+        "word": "duck",
+        "phonetic": "/dʌk/",
+        "chinese": "鸭",
+        "sentence": "The duck swims in the pond.",
+        "sentenceCn": "鸭子在池塘里游泳。"
+      },
+      {
+        "x": 0.6398,
+        "y": 0.6112,
+        "radius": 0.035,
+        "word": "golden pheasant",
+        "phonetic": "/ˈɡoʊldən ˈfeznt/",
+        "chinese": "红腹锦鸡",
+        "sentence": "The golden pheasant has colorful feathers.",
+        "sentenceCn": "红腹锦鸡有色彩斑斓的羽毛。"
+      },
+      {
+        "x": 0.262,
+        "y": 0.4719,
+        "radius": 0.035,
+        "word": "cow",
+        "phonetic": "/kaʊ/",
+        "chinese": "牛",
+        "sentence": "The cow gives us milk.",
+        "sentenceCn": "奶牛给我们提供牛奶。"
+      }
+    ]
+  },
+  {
+    "id": "stationery",
+    "name": "文具",
+    "icon": "✏️",
+    "type": "category",
+    "imageName": "stationery",
+    "hotspots": [
+      {
+        "x": 0.2939,
+        "y": 0.2474,
+        "radius": 0.035,
+        "word": "pencil",
+        "phonetic": "/ˈpensl/",
+        "chinese": "铅笔",
+        "sentence": "I write my homework with a pencil.",
+        "sentenceCn": "我用铅笔写作业。"
+      },
+      {
+        "x": 0.3818,
+        "y": 0.5871,
+        "radius": 0.035,
+        "word": "pen",
+        "phonetic": "/pen/",
+        "chinese": "钢笔",
+        "sentence": "I signed the letter with a pen.",
+        "sentenceCn": "我用钢笔签了信。"
+      },
+      {
+        "x": 0.8252,
+        "y": 0.7365,
+        "radius": 0.035,
+        "word": "pencil case",
+        "phonetic": "/ˈpensl keɪs/",
+        "chinese": "文具盒",
+        "sentence": "My pencils are in the pencil case.",
+        "sentenceCn": "我的铅笔在文具盒里。"
+      },
+      {
+        "x": 0.2803,
+        "y": 0.5373,
+        "radius": 0.035,
+        "word": "notebook",
+        "phonetic": "/ˈnoʊtbʊk/",
+        "chinese": "笔记本",
+        "sentence": "I take notes in my notebook.",
+        "sentenceCn": "我在笔记本上记笔记。"
+      },
+      {
+        "x": 0.4248,
+        "y": 0.451,
+        "radius": 0.035,
+        "word": "sticky note",
+        "phonetic": "/ˈstɪki noʊt/",
+        "chinese": "便签",
+        "sentence": "I left a sticky note on the desk.",
+        "sentenceCn": "我在桌上留了张便签。"
+      },
+      {
+        "x": 0.1611,
+        "y": 0.7042,
+        "radius": 0.035,
+        "word": "crayon",
+        "phonetic": "/ˈkreɪɑːn/",
+        "chinese": "蜡笔",
+        "sentence": "The child draws with crayons.",
+        "sentenceCn": "孩子用蜡笔画画。"
+      },
+      {
+        "x": 0.8701,
+        "y": 0.4802,
+        "radius": 0.035,
+        "word": "storage box",
+        "phonetic": "/ˈstɔːrɪdʒ bɑːks/",
+        "chinese": "收纳盒",
+        "sentence": "Put the clips in the storage box.",
+        "sentenceCn": "把夹子放进收纳盒里。"
+      },
+      {
+        "x": 0.4766,
+        "y": 0.6266,
+        "radius": 0.035,
+        "word": "rubber band",
+        "phonetic": "/ˈrʌbər bænd/",
+        "chinese": "橡皮筋",
+        "sentence": "Tie the papers with a rubber band.",
+        "sentenceCn": "用橡皮筋把纸张捆起来。"
+      },
+      {
+        "x": 0.2949,
+        "y": 0.3895,
+        "radius": 0.035,
+        "word": "pen holder",
+        "phonetic": "/pen ˈhoʊldər/",
+        "chinese": "笔筒",
+        "sentence": "The pen holder is full of pens.",
+        "sentenceCn": "笔筒里装满了笔。"
+      },
+      {
+        "x": 0.8916,
+        "y": 0.3045,
+        "radius": 0.035,
+        "word": "scissors",
+        "phonetic": "/ˈsɪzərz/",
+        "chinese": "剪刀",
+        "sentence": "Cut the paper with scissors.",
+        "sentenceCn": "用剪刀剪纸。"
+      }
+    ]
+  },
+  {
+    "id": "shape",
+    "name": "形状",
+    "icon": "🔷",
+    "type": "category",
+    "imageName": "shape",
+    "hotspots": [
+      {
+        "x": 0.1231,
+        "y": 0.1209,
+        "radius": 0.035,
+        "word": "rectangle",
+        "phonetic": "/ˈrektæŋɡl/",
+        "chinese": "矩形",
+        "sentence": "The door is a rectangle.",
+        "sentenceCn": "门是矩形。"
+      },
+      {
+        "x": 0.3713,
+        "y": 0.1347,
+        "radius": 0.035,
+        "word": "square",
+        "phonetic": "/skwer/",
+        "chinese": "正方形",
+        "sentence": "A square has four equal sides.",
+        "sentenceCn": "正方形有四条相等的边。"
+      },
+      {
+        "x": 0.6324,
+        "y": 0.1224,
+        "radius": 0.035,
+        "word": "cuboid",
+        "phonetic": "/ˈkjuːbɔɪd/",
+        "chinese": "长方体",
+        "sentence": "A brick is shaped like a cuboid.",
+        "sentenceCn": "砖块的形状像长方体。"
+      },
+      {
+        "x": 0.8667,
+        "y": 0.1457,
+        "radius": 0.035,
+        "word": "cube",
+        "phonetic": "/kjuːb/",
+        "chinese": "正方体",
+        "sentence": "A dice is a cube.",
+        "sentenceCn": "骰子是一个正方体。"
+      },
+      {
+        "x": 0.1148,
+        "y": 0.3911,
+        "radius": 0.035,
+        "word": "triangle",
+        "phonetic": "/ˈtraɪæŋɡl/",
+        "chinese": "三角形",
+        "sentence": "A triangle has three sides.",
+        "sentenceCn": "三角形有三条边。"
+      },
+      {
+        "x": 0.3676,
+        "y": 0.394,
+        "radius": 0.035,
+        "word": "cone",
+        "phonetic": "/koʊn/",
+        "chinese": "圆锥",
+        "sentence": "An ice cream cone is cone-shaped.",
+        "sentenceCn": "冰淇淋蛋筒是圆锥形的。"
+      },
+      {
+        "x": 0.6037,
+        "y": 0.3707,
+        "radius": 0.035,
+        "word": "hexagon",
+        "phonetic": "/ˈheksəɡɑːn/",
+        "chinese": "六边形",
+        "sentence": "A honeycomb is made of hexagons.",
+        "sentenceCn": "蜂巢由六边形组成。"
+      },
+      {
+        "x": 0.1194,
+        "y": 0.646,
+        "radius": 0.035,
+        "word": "semicircle",
+        "phonetic": "/ˈsemisɜːrkl/",
+        "chinese": "半圆",
+        "sentence": "A rainbow looks like a semicircle.",
+        "sentenceCn": "彩虹看起来像半圆。"
+      },
+      {
+        "x": 0.3759,
+        "y": 0.6366,
+        "radius": 0.035,
+        "word": "sector",
+        "phonetic": "/ˈsektər/",
+        "chinese": "扇形",
+        "sentence": "A slice of pizza is a sector.",
+        "sentenceCn": "一片披萨是扇形。"
+      },
+      {
+        "x": 0.6157,
+        "y": 0.6366,
+        "radius": 0.035,
+        "word": "circle",
+        "phonetic": "/ˈsɜːrkl/",
+        "chinese": "圆形",
+        "sentence": "The wheel is a circle.",
+        "sentenceCn": "车轮是圆形。"
+      },
+      {
+        "x": 0.8806,
+        "y": 0.6336,
+        "radius": 0.035,
+        "word": "oval",
+        "phonetic": "/ˈoʊvl/",
+        "chinese": "椭圆",
+        "sentence": "An egg is oval-shaped.",
+        "sentenceCn": "鸡蛋是椭圆形的。"
+      },
+      {
+        "x": 0.1194,
+        "y": 0.8958,
+        "radius": 0.035,
+        "word": "star",
+        "phonetic": "/stɑːr/",
+        "chinese": "五角星",
+        "sentence": "The star has five points.",
+        "sentenceCn": "五角星有五个角。"
+      },
+      {
+        "x": 0.388,
+        "y": 0.9082,
+        "radius": 0.035,
+        "word": "hemisphere",
+        "phonetic": "/ˈhemɪsfɪr/",
+        "chinese": "半球",
+        "sentence": "A hemisphere is half of a sphere.",
+        "sentenceCn": "半球是球体的一半。"
+      },
+      {
+        "x": 0.6241,
+        "y": 0.874,
+        "radius": 0.035,
+        "word": "cylinder",
+        "phonetic": "/ˈsɪlɪndər/",
+        "chinese": "圆柱",
+        "sentence": "A can is shaped like a cylinder.",
+        "sentenceCn": "罐子的形状像圆柱。"
+      },
+      {
+        "x": 0.8704,
+        "y": 0.8806,
+        "radius": 0.035,
+        "word": "petal shape",
+        "phonetic": "/ˈpetl ʃeɪp/",
+        "chinese": "花瓣形",
+        "sentence": "The flower has five petal shapes.",
+        "sentenceCn": "这朵花有五个花瓣形。"
+      }
+    ]
+  },
+  {
+    "id": "instrument",
+    "name": "乐器",
+    "icon": "🎸",
+    "type": "category",
+    "imageName": "instrument",
+    "hotspots": [
+      {
+        "x": 0.185,
+        "y": 0.0959,
+        "radius": 0.035,
+        "word": "French horn",
+        "phonetic": "/frentʃ hɔːrn/",
+        "chinese": "圆号",
+        "sentence": "I play the French horn in the orchestra.",
+        "sentenceCn": "我在管弦乐队里吹圆号。"
+      },
+      {
+        "x": 0.6,
+        "y": 0.1069,
+        "radius": 0.035,
+        "word": "accordion",
+        "phonetic": "/əˈkɔːrdiən/",
+        "chinese": "手风琴",
+        "sentence": "She plays the accordion at the party.",
+        "sentenceCn": "她在派对上拉手风琴。"
+      },
+      {
+        "x": 0.2288,
+        "y": 0.3387,
+        "radius": 0.035,
+        "word": "clarinet",
+        "phonetic": "/ˌklærəˈnet/",
+        "chinese": "单簧管",
+        "sentence": "The clarinet has a warm, soft tone.",
+        "sentenceCn": "单簧管的音色温暖柔和。"
+      },
+      {
+        "x": 0.5587,
+        "y": 0.3277,
+        "radius": 0.035,
+        "word": "guitar",
+        "phonetic": "/ɡɪˈtɑːr/",
+        "chinese": "吉他",
+        "sentence": "I learned to play the guitar last year.",
+        "sentenceCn": "我去年学会了弹吉他。"
+      },
+      {
+        "x": 0.4375,
+        "y": 0.4915,
+        "radius": 0.035,
+        "word": "keyboard",
+        "phonetic": "/ˈkiːbɔːrd/",
+        "chinese": "电子琴",
+        "sentence": "The keyboard can imitate many sounds.",
+        "sentenceCn": "电子琴可以模仿很多声音。"
+      },
+      {
+        "x": 0.7725,
+        "y": 0.5704,
+        "radius": 0.035,
+        "word": "trumpet",
+        "phonetic": "/ˈtrʌmpɪt/",
+        "chinese": "小号",
+        "sentence": "The trumpet sounds bright and loud.",
+        "sentenceCn": "小号的声音明亮响亮。"
+      },
+      {
+        "x": 0.485,
+        "y": 0.8831,
+        "radius": 0.035,
+        "word": "tuba",
+        "phonetic": "/ˈtuːbə/",
+        "chinese": "大号",
+        "sentence": "The tuba produces a deep, low sound.",
+        "sentenceCn": "大号发出深沉低沉的声音。"
+      }
+    ]
+  },
+  {
+    "id": "occupation",
+    "name": "职业",
+    "icon": "👨‍⚕️",
+    "type": "category",
+    "imageName": "occupation",
+    "hotspots": [
+      {
+        "x": 0.1532,
+        "y": 0.2997,
+        "radius": 0.035,
+        "word": "nurse",
+        "phonetic": "/nɜːrs/",
+        "chinese": "护士",
+        "sentence": "The nurse takes care of patients.",
+        "sentenceCn": "护士照顾病人。"
+      },
+      {
+        "x": 0.3766,
+        "y": 0.2198,
+        "radius": 0.035,
+        "word": "firefighter",
+        "phonetic": "/ˈfaɪərfaɪtər/",
+        "chinese": "消防员",
+        "sentence": "The firefighter puts out the fire.",
+        "sentenceCn": "消防员扑灭大火。"
+      },
+      {
+        "x": 0.5988,
+        "y": 0.3028,
+        "radius": 0.035,
+        "word": "teacher",
+        "phonetic": "/ˈtiːtʃər/",
+        "chinese": "教师",
+        "sentence": "The teacher explains the lesson clearly.",
+        "sentenceCn": "老师把课讲得很清楚。"
+      },
+      {
+        "x": 0.793,
+        "y": 0.2671,
+        "radius": 0.035,
+        "word": "police officer",
+        "phonetic": "/pəˈliːs ˈɔːfɪsər/",
+        "chinese": "警察",
+        "sentence": "The police officer directs the traffic.",
+        "sentenceCn": "警察指挥交通。"
+      },
+      {
+        "x": 0.8819,
+        "y": 0.3996,
+        "radius": 0.035,
+        "word": "soldier",
+        "phonetic": "/ˈsoʊldʒər/",
+        "chinese": "军人",
+        "sentence": "The soldier stands guard at the gate.",
+        "sentenceCn": "士兵在门口站岗。"
+      },
+      {
+        "x": 0.2971,
+        "y": 0.5184,
+        "radius": 0.035,
+        "word": "farmer",
+        "phonetic": "/ˈfɑːrmər/",
+        "chinese": "农民",
+        "sentence": "The farmer grows rice in the field.",
+        "sentenceCn": "农民在田里种水稻。"
+      },
+      {
+        "x": 0.0807,
+        "y": 0.489,
+        "radius": 0.035,
+        "word": "student",
+        "phonetic": "/ˈstuːdnt/",
+        "chinese": "学生",
+        "sentence": "The student reads in the library.",
+        "sentenceCn": "学生在图书馆看书。"
+      },
+      {
+        "x": 0.1684,
+        "y": 0.6667,
+        "radius": 0.035,
+        "word": "repairman",
+        "phonetic": "/rɪˈpermæn/",
+        "chinese": "维修工",
+        "sentence": "The repairman fixes the air conditioner.",
+        "sentenceCn": "维修工修好了空调。"
+      },
+      {
+        "x": 0.5216,
+        "y": 0.6109,
+        "radius": 0.035,
+        "word": "chef",
+        "phonetic": "/ʃef/",
+        "chinese": "厨师",
+        "sentence": "The chef cooks a delicious meal.",
+        "sentenceCn": "厨师做了一顿美味的饭。"
+      },
+      {
+        "x": 0.6409,
+        "y": 0.4963,
+        "radius": 0.035,
+        "word": "doctor",
+        "phonetic": "/ˈdɑːktər/",
+        "chinese": "医生",
+        "sentence": "The doctor examines the patient.",
+        "sentenceCn": "医生给病人检查身体。"
+      },
+      {
+        "x": 0.4655,
+        "y": 0.4196,
+        "radius": 0.035,
+        "word": "office worker",
+        "phonetic": "/ˈɔːfɪs ˈwɜːrkər/",
+        "chinese": "白领",
+        "sentence": "The office worker types on the computer.",
+        "sentenceCn": "白领在电脑上打字。"
+      }
+    ]
+  },
+  {
+    "id": "vegetable",
+    "name": "蔬菜",
+    "icon": "🥬",
+    "type": "category",
+    "imageName": "vegetable",
+    "hotspots": [
+      {
+        "x": 0.6991,
+        "y": 0.0804,
+        "radius": 0.035,
+        "word": "cucumber",
+        "phonetic": "/ˈkjuːkʌmbər/",
+        "chinese": "黄瓜",
+        "sentence": "I like cucumber in my salad.",
+        "sentenceCn": "我喜欢在沙拉里放黄瓜。"
+      },
+      {
+        "x": 0.062,
+        "y": 0.2696,
+        "radius": 0.035,
+        "word": "bell pepper",
+        "phonetic": "/bel ˈpepər/",
+        "chinese": "彩椒",
+        "sentence": "The bell pepper is red and sweet.",
+        "sentenceCn": "彩椒又红又甜。"
+      },
+      {
+        "x": 0.3019,
+        "y": 0.2488,
+        "radius": 0.035,
+        "word": "tomato",
+        "phonetic": "/təˈmeɪtoʊ/",
+        "chinese": "番茄",
+        "sentence": "The tomato is ripe and red.",
+        "sentenceCn": "番茄熟了，红红的。"
+      },
+      {
+        "x": 0.4991,
+        "y": 0.2488,
+        "radius": 0.035,
+        "word": "green bean",
+        "phonetic": "/ɡriːn biːn/",
+        "chinese": "四季豆",
+        "sentence": "Mom stir-fries green beans with garlic.",
+        "sentenceCn": "妈妈用蒜炒四季豆。"
+      },
+      {
+        "x": 0.6796,
+        "y": 0.2384,
+        "radius": 0.035,
+        "word": "long bean",
+        "phonetic": "/lɔːŋ biːn/",
+        "chinese": "豆角",
+        "sentence": "The long bean is thin and green.",
+        "sentenceCn": "豆角又细又绿。"
+      },
+      {
+        "x": 0.8907,
+        "y": 0.2516,
+        "radius": 0.035,
+        "word": "green pepper",
+        "phonetic": "/ɡriːn ˈpepər/",
+        "chinese": "青椒",
+        "sentence": "The green pepper adds flavor to the dish.",
+        "sentenceCn": "青椒给菜增添风味。"
+      },
+      {
+        "x": 0.5148,
+        "y": 0.4151,
+        "radius": 0.035,
+        "word": "spinach",
+        "phonetic": "/ˈspɪnɪtʃ/",
+        "chinese": "菠菜",
+        "sentence": "Spinach is rich in iron.",
+        "sentenceCn": "菠菜富含铁。"
+      },
+      {
+        "x": 0.8944,
+        "y": 0.4123,
+        "radius": 0.035,
+        "word": "shiitake",
+        "phonetic": "/ʃiːˈtɑːki/",
+        "chinese": "香菇",
+        "sentence": "Shiitake mushrooms taste very savory.",
+        "sentenceCn": "香菇味道很鲜。"
+      },
+      {
+        "x": 0.1074,
+        "y": 0.5967,
+        "radius": 0.035,
+        "word": "white radish",
+        "phonetic": "/waɪt ˈrædɪʃ/",
+        "chinese": "白萝卜",
+        "sentence": "White radish is often used in soup.",
+        "sentenceCn": "白萝卜常用来煮汤。"
+      },
+      {
+        "x": 0.2926,
+        "y": 0.5877,
+        "radius": 0.035,
+        "word": "cilantro",
+        "phonetic": "/sɪˈlæntroʊ/",
+        "chinese": "香菜",
+        "sentence": "Some people don't like cilantro.",
+        "sentenceCn": "有些人不喜欢香菜。"
+      },
+      {
+        "x": 0.1176,
+        "y": 0.9106,
+        "radius": 0.035,
+        "word": "eggplant",
+        "phonetic": "/ˈeɡplænt/",
+        "chinese": "茄子",
+        "sentence": "The eggplant is purple and shiny.",
+        "sentenceCn": "茄子是紫色的，亮亮的。"
+      },
+      {
+        "x": 0.5009,
+        "y": 0.9106,
+        "radius": 0.035,
+        "word": "cabbage",
+        "phonetic": "/ˈkæbɪdʒ/",
+        "chinese": "卷心菜",
+        "sentence": "The cabbage leaves are tightly packed.",
+        "sentenceCn": "卷心菜的叶子包得很紧。"
+      },
+      {
+        "x": 0.5046,
+        "y": 0.0894,
+        "radius": 0.035,
+        "word": "bok choy",
+        "phonetic": "/bɑːk tʃɔɪ/",
+        "chinese": "青菜",
+        "sentence": "Bok choy is a common green vegetable.",
+        "sentenceCn": "青菜是常见的绿叶蔬菜。"
+      },
+      {
+        "x": 0.7074,
+        "y": 0.7512,
+        "radius": 0.035,
+        "word": "snow pea",
+        "phonetic": "/snoʊ piː/",
+        "chinese": "荷兰豆",
+        "sentence": "Snow peas are crisp and sweet.",
+        "sentenceCn": "荷兰豆又脆又甜。"
+      },
+      {
+        "x": 0.8963,
+        "y": 0.7484,
+        "radius": 0.035,
+        "word": "cauliflower",
+        "phonetic": "/ˈkɔːliflaʊər/",
+        "chinese": "花椰菜",
+        "sentence": "Cauliflower can be roasted or steamed.",
+        "sentenceCn": "花椰菜可以烤也可以蒸。"
+      }
+    ]
+  },
+  {
+    "id": "nuts",
+    "name": "坚果",
+    "icon": "🥜",
+    "type": "category",
+    "imageName": "nuts",
+    "hotspots": [
+      {
+        "x": 0.1758,
+        "y": 0.4014,
+        "radius": 0.035,
+        "word": "peanut",
+        "phonetic": "/ˈpiːnʌt/",
+        "chinese": "花生",
+        "sentence": "Peanuts are often roasted and salted.",
+        "sentenceCn": "花生常被烤制并加盐。"
+      },
+      {
+        "x": 0.2969,
+        "y": 0.2124,
+        "radius": 0.035,
+        "word": "walnut kernel",
+        "phonetic": "/ˈwɔːlnʌt ˈkɜːrnl/",
+        "chinese": "核桃仁",
+        "sentence": "The walnut kernel is rich in healthy fats.",
+        "sentenceCn": "核桃仁富含健康脂肪。"
+      },
+      {
+        "x": 0.501,
+        "y": 0.1421,
+        "radius": 0.035,
+        "word": "walnut",
+        "phonetic": "/ˈwɔːlnʌt/",
+        "chinese": "核桃",
+        "sentence": "Crack the walnut to get the kernel inside.",
+        "sentenceCn": "敲开核桃取出里面的仁。"
+      },
+      {
+        "x": 0.6904,
+        "y": 0.2007,
+        "radius": 0.035,
+        "word": "almond",
+        "phonetic": "/ˈɑːmənd/",
+        "chinese": "杏仁",
+        "sentence": "Almonds are a popular healthy snack.",
+        "sentenceCn": "杏仁是受欢迎的健康零食。"
+      },
+      {
+        "x": 0.7373,
+        "y": 0.248,
+        "radius": 0.035,
+        "word": "cashew",
+        "phonetic": "/ˈkæʃuː/",
+        "chinese": "腰果",
+        "sentence": "Cashews are often used in stir-fry dishes.",
+        "sentenceCn": "腰果常用于炒菜。"
+      },
+      {
+        "x": 0.8413,
+        "y": 0.6094,
+        "radius": 0.035,
+        "word": "pecan",
+        "phonetic": "/pɪˈkɑːn/",
+        "chinese": "碧根果",
+        "sentence": "Pecans are sweet and buttery.",
+        "sentenceCn": "碧根果又甜又香。"
+      },
+      {
+        "x": 0.8379,
+        "y": 0.3882,
+        "radius": 0.035,
+        "word": "pine nut",
+        "phonetic": "/paɪn nʌt/",
+        "chinese": "松子",
+        "sentence": "Pine nuts are small and soft.",
+        "sentenceCn": "松子又小又软。"
+      },
+      {
+        "x": 0.1685,
+        "y": 0.6167,
+        "radius": 0.035,
+        "word": "pistachio",
+        "phonetic": "/pɪˈstæʃioʊ/",
+        "chinese": "开心果",
+        "sentence": "Pistachios have a green nut inside.",
+        "sentenceCn": "开心果里面有绿色的果仁。"
+      },
+      {
+        "x": 0.2876,
+        "y": 0.7739,
+        "radius": 0.035,
+        "word": "pumpkin seed",
+        "phonetic": "/ˈpʌmpkɪn siːd/",
+        "chinese": "南瓜子",
+        "sentence": "Pumpkin seeds are a good source of zinc.",
+        "sentenceCn": "南瓜子是锌的良好来源。"
+      },
+      {
+        "x": 0.4634,
+        "y": 0.8325,
+        "radius": 0.035,
+        "word": "almond (badam)",
+        "phonetic": "/ˈɑːmənd/",
+        "chinese": "巴旦木",
+        "sentence": "Badam is another name for almond.",
+        "sentenceCn": "巴旦木是杏仁的另一种叫法。"
+      },
+      {
+        "x": 0.6772,
+        "y": 0.7813,
+        "radius": 0.035,
+        "word": "hazelnut",
+        "phonetic": "/ˈheɪzlnʌt/",
+        "chinese": "榛子",
+        "sentence": "Hazelnuts are used in chocolate spreads.",
+        "sentenceCn": "榛子用于制作巧克力酱。"
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "name": "食物",
+    "icon": "🍽️",
+    "type": "category",
+    "imageName": "food",
+    "hotspots": [
+      {
+        "x": 0.0713,
+        "y": 0.0762,
+        "radius": 0.035,
+        "word": "pizza",
+        "phonetic": "/ˈpiːtsə/",
+        "chinese": "披萨",
+        "sentence": "We ordered a large pizza for dinner.",
+        "sentenceCn": "我们晚餐点了一个大披萨。"
+      },
+      {
+        "x": 0.2344,
+        "y": 0.0498,
+        "radius": 0.035,
+        "word": "chicken leg",
+        "phonetic": "/ˈtʃɪkɪn leɡ/",
+        "chinese": "鸡腿",
+        "sentence": "The chicken leg is crispy and juicy.",
+        "sentenceCn": "鸡腿又脆又多汁。"
+      },
+      {
+        "x": 0.4512,
+        "y": 0.0859,
+        "radius": 0.035,
+        "word": "cheese",
+        "phonetic": "/tʃiːz/",
+        "chinese": "奶酪",
+        "sentence": "This cheese melts perfectly on pizza.",
+        "sentenceCn": "这种奶酪在披萨上融化得恰到好处。"
+      },
+      {
+        "x": 0.5957,
+        "y": 0.0615,
+        "radius": 0.035,
+        "word": "sushi",
+        "phonetic": "/ˈsuːʃi/",
+        "chinese": "寿司",
+        "sentence": "Sushi is made with rice and raw fish.",
+        "sentenceCn": "寿司由米饭和生鱼片制成。"
+      },
+      {
+        "x": 0.7393,
+        "y": 0.0684,
+        "radius": 0.035,
+        "word": "mussel",
+        "phonetic": "/ˈmʌsl/",
+        "chinese": "青口",
+        "sentence": "The mussels are cooked with garlic and wine.",
+        "sentenceCn": "青口用蒜和葡萄酒烹制。"
+      },
+      {
+        "x": 0.9063,
+        "y": 0.0615,
+        "radius": 0.035,
+        "word": "raw pork chop",
+        "phonetic": "/rɔː pɔːrk tʃɑːp/",
+        "chinese": "生猪排",
+        "sentence": "Cook the raw pork chop thoroughly before eating.",
+        "sentenceCn": "生猪排要彻底煮熟再吃。"
+      },
+      {
+        "x": 0.0557,
+        "y": 0.2129,
+        "radius": 0.035,
+        "word": "hamburger",
+        "phonetic": "/ˈhæmbɜːrɡər/",
+        "chinese": "汉堡",
+        "sentence": "I ate a hamburger for lunch.",
+        "sentenceCn": "我午餐吃了个汉堡。"
+      },
+      {
+        "x": 0.3057,
+        "y": 0.1514,
+        "radius": 0.035,
+        "word": "cheese slice",
+        "phonetic": "/tʃiːz slaɪs/",
+        "chinese": "芝士",
+        "sentence": "Put a cheese slice on the sandwich.",
+        "sentenceCn": "在三明治上放一片芝士。"
+      },
+      {
+        "x": 0.4668,
+        "y": 0.1729,
+        "radius": 0.035,
+        "word": "croissant",
+        "phonetic": "/krwɑːˈsɑːn/",
+        "chinese": "牛角包",
+        "sentence": "I had a croissant and coffee for breakfast.",
+        "sentenceCn": "我早餐吃了牛角包和咖啡。"
+      },
+      {
+        "x": 0.918,
+        "y": 0.1777,
+        "radius": 0.035,
+        "word": "raw chicken",
+        "phonetic": "/rɔː ˈtʃɪkɪn/",
+        "chinese": "生鸡肉",
+        "sentence": "Wash your hands after touching raw chicken.",
+        "sentenceCn": "接触生鸡肉后要洗手。"
+      },
+      {
+        "x": 0.1133,
+        "y": 0.2861,
+        "radius": 0.035,
+        "word": "carton of eggs",
+        "phonetic": "/ˈkɑːrtn əv eɡz/",
+        "chinese": "盒装鸡蛋",
+        "sentence": "I bought a carton of eggs at the store.",
+        "sentenceCn": "我在商店买了一盒鸡蛋。"
+      },
+      {
+        "x": 0.3301,
+        "y": 0.2803,
+        "radius": 0.035,
+        "word": "french fries",
+        "phonetic": "/frentʃ fraɪz/",
+        "chinese": "薯条",
+        "sentence": "The french fries are hot and crispy.",
+        "sentenceCn": "薯条又热又脆。"
+      },
+      {
+        "x": 0.5088,
+        "y": 0.293,
+        "radius": 0.035,
+        "word": "sandwich",
+        "phonetic": "/ˈsænwɪtʃ/",
+        "chinese": "三明治",
+        "sentence": "I made a sandwich with ham and lettuce.",
+        "sentenceCn": "我用火腿和生菜做了个三明治。"
+      },
+      {
+        "x": 0.8906,
+        "y": 0.3525,
+        "radius": 0.035,
+        "word": "ketchup",
+        "phonetic": "/ˈketʃəp/",
+        "chinese": "番茄酱",
+        "sentence": "Dip the fries in ketchup.",
+        "sentenceCn": "把薯条蘸番茄酱吃。"
+      },
+      {
+        "x": 0.3555,
+        "y": 0.3721,
+        "radius": 0.035,
+        "word": "hot dog",
+        "phonetic": "/hɑːt dɔːɡ/",
+        "chinese": "肉狗",
+        "sentence": "I bought a hot dog at the stand.",
+        "sentenceCn": "我在摊位买了个热狗。"
+      },
+      {
+        "x": 0.4854,
+        "y": 0.4043,
+        "radius": 0.035,
+        "word": "button mushroom",
+        "phonetic": "/ˈbʌtn ˈmʌʃrʊm/",
+        "chinese": "口蘑",
+        "sentence": "Button mushrooms are great in soup.",
+        "sentenceCn": "口蘑煮汤很棒。"
+      },
+      {
+        "x": 0.2842,
+        "y": 0.6572,
+        "radius": 0.035,
+        "word": "pear",
+        "phonetic": "/per/",
+        "chinese": "香梨",
+        "sentence": "The pear is sweet and juicy.",
+        "sentenceCn": "这个梨又甜又多汁。"
+      },
+      {
+        "x": 0.6875,
+        "y": 0.6309,
+        "radius": 0.035,
+        "word": "avocado",
+        "phonetic": "/ˈævəkɑːdoʊ/",
+        "chinese": "牛油果",
+        "sentence": "Avocado is rich in healthy fats.",
+        "sentenceCn": "牛油果富含健康脂肪。"
+      },
+      {
+        "x": 0.8105,
+        "y": 0.6768,
+        "radius": 0.035,
+        "word": "orange",
+        "phonetic": "/ˈɔːrɪndʒ/",
+        "chinese": "橙子",
+        "sentence": "I drink a glass of orange juice every morning.",
+        "sentenceCn": "我每天早上喝一杯橙汁。"
+      },
+      {
+        "x": 0.25,
+        "y": 0.7959,
+        "radius": 0.035,
+        "word": "rambutan",
+        "phonetic": "/ræmˈbuːtn/",
+        "chinese": "红毛丹",
+        "sentence": "Rambutan has a hairy red skin.",
+        "sentenceCn": "红毛丹有毛茸茸的红色外壳。"
+      },
+      {
+        "x": 0.0791,
+        "y": 0.8145,
+        "radius": 0.035,
+        "word": "eggplant",
+        "phonetic": "/ˈeɡplænt/",
+        "chinese": "茄子",
+        "sentence": "The eggplant is purple and glossy.",
+        "sentenceCn": "茄子是紫色的，很有光泽。"
+      },
+      {
+        "x": 0.0879,
+        "y": 0.9414,
+        "radius": 0.035,
+        "word": "potato",
+        "phonetic": "/pəˈteɪtoʊ/",
+        "chinese": "土豆",
+        "sentence": "I boiled a potato for dinner.",
+        "sentenceCn": "我晚餐煮了一个土豆。"
+      },
+      {
+        "x": 0.2842,
+        "y": 0.9277,
+        "radius": 0.035,
+        "word": "tomato",
+        "phonetic": "/təˈmeɪtoʊ/",
+        "chinese": "番茄",
+        "sentence": "The tomato is ripe and red.",
+        "sentenceCn": "番茄熟了，红红的。"
+      },
+      {
+        "x": 0.4229,
+        "y": 0.9492,
+        "radius": 0.035,
+        "word": "fig",
+        "phonetic": "/fɪɡ/",
+        "chinese": "无花果",
+        "sentence": "The fig is sweet and soft inside.",
+        "sentenceCn": "无花果里面又甜又软。"
+      },
+      {
+        "x": 0.5645,
+        "y": 0.9414,
+        "radius": 0.035,
+        "word": "onion",
+        "phonetic": "/ˈʌnjən/",
+        "chinese": "洋葱",
+        "sentence": "Cut the onion into thin slices.",
+        "sentenceCn": "把洋葱切成薄片。"
+      },
+      {
+        "x": 0.7275,
+        "y": 0.9492,
+        "radius": 0.035,
+        "word": "cucumber",
+        "phonetic": "/ˈkjuːkʌmbər/",
+        "chinese": "黄瓜",
+        "sentence": "I like cucumber in my salad.",
+        "sentenceCn": "我喜欢在沙拉里放黄瓜。"
+      },
+      {
+        "x": 0.916,
+        "y": 0.9375,
+        "radius": 0.035,
+        "word": "walnut",
+        "phonetic": "/ˈwɔːlnʌt/",
+        "chinese": "核桃",
+        "sentence": "The walnut is rich in omega-3.",
+        "sentenceCn": "核桃富含欧米伽-3。"
+      },
+      {
+        "x": 0.4453,
+        "y": 0.4766,
+        "radius": 0.035,
+        "word": "baguette",
+        "phonetic": "/bæˈɡet/",
+        "chinese": "法棍面包",
+        "sentence": "The baguette is crusty on the outside.",
+        "sentenceCn": "法棍面包外皮很脆。"
+      },
+      {
+        "x": 0.1074,
+        "y": 0.6943,
+        "radius": 0.035,
+        "word": "chestnut",
+        "phonetic": "/ˈtʃesnʌt/",
+        "chinese": "板栗",
+        "sentence": "Roasted chestnuts smell wonderful in winter.",
+        "sentenceCn": "冬天烤板栗闻起来很香。"
+      },
+      {
+        "x": 0.415,
+        "y": 0.834,
+        "radius": 0.035,
+        "word": "bell pepper",
+        "phonetic": "/bel ˈpepər/",
+        "chinese": "彩椒",
+        "sentence": "The bell pepper is red and sweet.",
+        "sentenceCn": "彩椒又红又甜。"
+      },
+      {
+        "x": 0.5938,
+        "y": 0.835,
+        "radius": 0.035,
+        "word": "scallion",
+        "phonetic": "/ˈskæliən/",
+        "chinese": "葱",
+        "sentence": "Chop the scallion and add it to the soup.",
+        "sentenceCn": "把葱切碎加到汤里。"
+      },
+      {
+        "x": 0.7559,
+        "y": 0.7881,
+        "radius": 0.035,
+        "word": "dragon fruit",
+        "phonetic": "/ˈdræɡən fruːt/",
+        "chinese": "火龙果",
+        "sentence": "Dragon fruit has white flesh and black seeds.",
+        "sentenceCn": "火龙果有白色果肉和黑色籽。"
+      },
+      {
+        "x": 0.9121,
+        "y": 0.8232,
+        "radius": 0.035,
+        "word": "banana",
+        "phonetic": "/bəˈnænə/",
+        "chinese": "香蕉",
+        "sentence": "The monkey is eating a banana.",
+        "sentenceCn": "猴子正在吃香蕉。"
+      },
+      {
+        "x": 0.9346,
+        "y": 0.6973,
+        "radius": 0.035,
+        "word": "kiwi",
+        "phonetic": "/ˈkiːwiː/",
+        "chinese": "猕猴桃",
+        "sentence": "The kiwi is rich in vitamin C.",
+        "sentenceCn": "猕猴桃富含维生素C。"
+      }
+    ]
+  },
+  {
+    "id": "colors",
+    "name": "颜色",
+    "icon": "🎨",
+    "type": "category",
+    "imageName": "colors",
+    "hotspots": [
+      {
+        "x": 0.155,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "red",
+        "phonetic": "/red/",
+        "chinese": "红色",
+        "sentence": "The apple is red.",
+        "sentenceCn": "这个苹果是红色的。"
+      },
+      {
+        "x": 0.385,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "orange",
+        "phonetic": "/ˈɒrɪndʒ/",
+        "chinese": "橙色",
+        "sentence": "The orange is orange.",
+        "sentenceCn": "这个橙子是橙色的。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "yellow",
+        "phonetic": "/ˈjeləʊ/",
+        "chinese": "黄色",
+        "sentence": "The banana is yellow.",
+        "sentenceCn": "这根香蕉是黄色的。"
+      },
+      {
+        "x": 0.84,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "green",
+        "phonetic": "/ɡriːn/",
+        "chinese": "绿色",
+        "sentence": "The leaf is green.",
+        "sentenceCn": "这片叶子是绿色的。"
+      },
+      {
+        "x": 0.155,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "blue",
+        "phonetic": "/bluː/",
+        "chinese": "蓝色",
+        "sentence": "The ball is blue.",
+        "sentenceCn": "这个球是蓝色的。"
+      },
+      {
+        "x": 0.385,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "purple",
+        "phonetic": "/ˈpɜːpl/",
+        "chinese": "紫色",
+        "sentence": "The grapes are purple.",
+        "sentenceCn": "这些葡萄是紫色的。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "pink",
+        "phonetic": "/pɪŋk/",
+        "chinese": "粉色",
+        "sentence": "The flower is pink.",
+        "sentenceCn": "这朵花是粉色的。"
+      },
+      {
+        "x": 0.84,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "brown",
+        "phonetic": "/braʊn/",
+        "chinese": "棕色",
+        "sentence": "The block is brown.",
+        "sentenceCn": "这个木块是棕色的。"
+      },
+      {
+        "x": 0.155,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "black",
+        "phonetic": "/blæk/",
+        "chinese": "黑色",
+        "sentence": "The cube is black.",
+        "sentenceCn": "这个立方体是黑色的。"
+      },
+      {
+        "x": 0.385,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "white",
+        "phonetic": "/waɪt/",
+        "chinese": "白色",
+        "sentence": "The cloud is white.",
+        "sentenceCn": "这朵云是白色的。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "gray",
+        "phonetic": "/ɡreɪ/",
+        "chinese": "灰色",
+        "sentence": "The stone is gray.",
+        "sentenceCn": "这块石头是灰色的。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "rainbow",
+        "phonetic": "/ˈreɪnbəʊ/",
+        "chinese": "彩虹",
+        "sentence": "The rainbow has many colors.",
+        "sentenceCn": "彩虹有许多颜色。"
+      }
+    ]
+  },
+  {
+    "id": "weather",
+    "name": "天气",
+    "icon": "🌦️",
+    "type": "category",
+    "imageName": "weather",
+    "hotspots": [
+      {
+        "x": 0.2,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "sunny",
+        "phonetic": "/ˈsʌni/",
+        "chinese": "晴朗的",
+        "sentence": "It is a sunny day.",
+        "sentenceCn": "这是一个晴天。"
+      },
+      {
+        "x": 0.5,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "cloudy",
+        "phonetic": "/ˈklaʊdi/",
+        "chinese": "多云的",
+        "sentence": "It is cloudy today.",
+        "sentenceCn": "今天多云。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "rainy",
+        "phonetic": "/ˈreɪni/",
+        "chinese": "下雨的",
+        "sentence": "It is a rainy afternoon.",
+        "sentenceCn": "这是一个下雨的下午。"
+      },
+      {
+        "x": 0.2,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "snowy",
+        "phonetic": "/ˈsnəʊi/",
+        "chinese": "下雪的",
+        "sentence": "It is snowy in winter.",
+        "sentenceCn": "冬天会下雪。"
+      },
+      {
+        "x": 0.5,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "thunderstorm",
+        "phonetic": "/ˈθʌndəstɔːm/",
+        "chinese": "雷暴",
+        "sentence": "A thunderstorm is coming.",
+        "sentenceCn": "雷暴要来了。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "rainbow",
+        "phonetic": "/ˈreɪnbəʊ/",
+        "chinese": "彩虹",
+        "sentence": "A rainbow appears after the rain.",
+        "sentenceCn": "雨后出现了彩虹。"
+      },
+      {
+        "x": 0.2,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "windy",
+        "phonetic": "/ˈwɪndi/",
+        "chinese": "有风的",
+        "sentence": "It is windy outside.",
+        "sentenceCn": "外面刮风了。"
+      },
+      {
+        "x": 0.5,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "foggy",
+        "phonetic": "/ˈfɒɡi/",
+        "chinese": "有雾的",
+        "sentence": "It is foggy this morning.",
+        "sentenceCn": "今天早上有雾。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "partly cloudy",
+        "phonetic": "/ˈpɑːtli ˈklaʊdi/",
+        "chinese": "局部多云",
+        "sentence": "It is partly cloudy.",
+        "sentenceCn": "天气局部多云。"
+      }
+    ]
+  },
+  {
+    "id": "transport",
+    "name": "交通工具",
+    "icon": "🚗",
+    "type": "category",
+    "imageName": "transport",
+    "hotspots": [
+      {
+        "x": 0.14,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "car",
+        "phonetic": "/kɑː/",
+        "chinese": "汽车",
+        "sentence": "I drive a red car.",
+        "sentenceCn": "我开一辆红色汽车。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "bus",
+        "phonetic": "/bʌs/",
+        "chinese": "公共汽车",
+        "sentence": "We take the bus to school.",
+        "sentenceCn": "我们坐公交车上学。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "truck",
+        "phonetic": "/trʌk/",
+        "chinese": "卡车",
+        "sentence": "The truck carries goods.",
+        "sentenceCn": "这辆卡车运送货物。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "taxi",
+        "phonetic": "/ˈtæksi/",
+        "chinese": "出租车",
+        "sentence": "She takes a taxi to work.",
+        "sentenceCn": "她坐出租车上班。"
+      },
+      {
+        "x": 0.14,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "bicycle",
+        "phonetic": "/ˈbaɪsɪkl/",
+        "chinese": "自行车",
+        "sentence": "I ride a bicycle to school.",
+        "sentenceCn": "我骑自行车上学。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "motorcycle",
+        "phonetic": "/ˈməʊtəsaɪkl/",
+        "chinese": "摩托车",
+        "sentence": "The motorcycle is fast.",
+        "sentenceCn": "这辆摩托车很快。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "train",
+        "phonetic": "/treɪn/",
+        "chinese": "火车",
+        "sentence": "The train is at the station.",
+        "sentenceCn": "火车在车站。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "airplane",
+        "phonetic": "/ˈeəpleɪn/",
+        "chinese": "飞机",
+        "sentence": "The airplane flies high.",
+        "sentenceCn": "飞机飞得很高。"
+      },
+      {
+        "x": 0.14,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "boat",
+        "phonetic": "/bəʊt/",
+        "chinese": "小船",
+        "sentence": "The boat is on the water.",
+        "sentenceCn": "小船在水面上。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "ship",
+        "phonetic": "/ʃɪp/",
+        "chinese": "轮船",
+        "sentence": "The ship is very large.",
+        "sentenceCn": "这艘轮船很大。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "helicopter",
+        "phonetic": "/ˈhelɪkɒptə/",
+        "chinese": "直升机",
+        "sentence": "The helicopter hovers.",
+        "sentenceCn": "直升机在空中悬停。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "scooter",
+        "phonetic": "/ˈskuːtə/",
+        "chinese": "滑板车",
+        "sentence": "She rides a scooter in the park.",
+        "sentenceCn": "她在公园骑滑板车。"
+      }
+    ]
+  },
+  {
+    "id": "bodyparts",
+    "name": "身体部位",
+    "icon": "🧍",
+    "type": "category",
+    "imageName": "bodyparts",
+    "hotspots": [
+      {
+        "x": 0.235,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "hair",
+        "phonetic": "/heə/",
+        "chinese": "头发",
+        "sentence": "I brush my hair every morning.",
+        "sentenceCn": "我每天早上梳头。"
+      },
+      {
+        "x": 0.235,
+        "y": 0.29,
+        "radius": 0.035,
+        "word": "head",
+        "phonetic": "/hed/",
+        "chinese": "头",
+        "sentence": "The head is round.",
+        "sentenceCn": "头是圆的。"
+      },
+      {
+        "x": 0.235,
+        "y": 0.43,
+        "radius": 0.035,
+        "word": "eye",
+        "phonetic": "/aɪ/",
+        "chinese": "眼睛",
+        "sentence": "I see with my eyes.",
+        "sentenceCn": "我用眼睛看东西。"
+      },
+      {
+        "x": 0.235,
+        "y": 0.57,
+        "radius": 0.035,
+        "word": "ear",
+        "phonetic": "/ɪə/",
+        "chinese": "耳朵",
+        "sentence": "I hear with my ears.",
+        "sentenceCn": "我用耳朵听声音。"
+      },
+      {
+        "x": 0.235,
+        "y": 0.71,
+        "radius": 0.035,
+        "word": "nose",
+        "phonetic": "/nəʊz/",
+        "chinese": "鼻子",
+        "sentence": "The nose smells flowers.",
+        "sentenceCn": "鼻子闻花香。"
+      },
+      {
+        "x": 0.235,
+        "y": 0.84,
+        "radius": 0.035,
+        "word": "mouth",
+        "phonetic": "/maʊθ/",
+        "chinese": "嘴",
+        "sentence": "I smile with my mouth.",
+        "sentenceCn": "我用嘴微笑。"
+      },
+      {
+        "x": 0.765,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "neck",
+        "phonetic": "/nek/",
+        "chinese": "脖子",
+        "sentence": "The neck holds the head.",
+        "sentenceCn": "脖子支撑着头。"
+      },
+      {
+        "x": 0.765,
+        "y": 0.3,
+        "radius": 0.035,
+        "word": "arm",
+        "phonetic": "/ɑːm/",
+        "chinese": "手臂",
+        "sentence": "I raise my arm to ask a question.",
+        "sentenceCn": "我举手提问。"
+      },
+      {
+        "x": 0.765,
+        "y": 0.44,
+        "radius": 0.035,
+        "word": "hand",
+        "phonetic": "/hænd/",
+        "chinese": "手",
+        "sentence": "I wave my hand to say hello.",
+        "sentenceCn": "我挥手打招呼。"
+      },
+      {
+        "x": 0.765,
+        "y": 0.57,
+        "radius": 0.035,
+        "word": "heart",
+        "phonetic": "/hɑːt/",
+        "chinese": "心脏",
+        "sentence": "The heart beats fast.",
+        "sentenceCn": "心脏跳得很快。"
+      },
+      {
+        "x": 0.765,
+        "y": 0.71,
+        "radius": 0.035,
+        "word": "leg",
+        "phonetic": "/leɡ/",
+        "chinese": "腿",
+        "sentence": "The leg is strong.",
+        "sentenceCn": "腿很强壮。"
+      },
+      {
+        "x": 0.765,
+        "y": 0.84,
+        "radius": 0.035,
+        "word": "foot",
+        "phonetic": "/fʊt/",
+        "chinese": "脚",
+        "sentence": "I stand on one foot.",
+        "sentenceCn": "我单脚站立。"
+      }
+    ]
+  },
+  {
+    "id": "emotions",
+    "name": "情绪",
+    "icon": "😊",
+    "type": "category",
+    "imageName": "emotions",
+    "hotspots": [
+      {
+        "x": 0.2,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "happy",
+        "phonetic": "/ˈhæpi/",
+        "chinese": "开心",
+        "sentence": "I feel happy today.",
+        "sentenceCn": "我今天很开心。"
+      },
+      {
+        "x": 0.5,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "sad",
+        "phonetic": "/sæd/",
+        "chinese": "难过",
+        "sentence": "She feels sad after the movie.",
+        "sentenceCn": "看完电影她有点难过。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "angry",
+        "phonetic": "/ˈæŋɡri/",
+        "chinese": "生气",
+        "sentence": "He is angry about the news.",
+        "sentenceCn": "他为这个消息生气。"
+      },
+      {
+        "x": 0.2,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "surprised",
+        "phonetic": "/səˈpraɪzd/",
+        "chinese": "惊讶",
+        "sentence": "I am surprised by the gift.",
+        "sentenceCn": "这份礼物让我很惊讶。"
+      },
+      {
+        "x": 0.5,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "nervous",
+        "phonetic": "/ˈnɜːvəs/",
+        "chinese": "紧张",
+        "sentence": "I feel nervous before a test.",
+        "sentenceCn": "考试前我会紧张。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "worried",
+        "phonetic": "/ˈwʌrid/",
+        "chinese": "担心",
+        "sentence": "She looks a little worried.",
+        "sentenceCn": "她看起来有点担心。"
+      },
+      {
+        "x": 0.2,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "excited",
+        "phonetic": "/ɪkˈsaɪtɪd/",
+        "chinese": "兴奋",
+        "sentence": "We are excited about the trip.",
+        "sentenceCn": "我们对旅行感到兴奋。"
+      },
+      {
+        "x": 0.5,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "tired",
+        "phonetic": "/ˈtaɪəd/",
+        "chinese": "疲惫",
+        "sentence": "I am tired after work.",
+        "sentenceCn": "下班后我很累。"
+      },
+      {
+        "x": 0.8,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "calm",
+        "phonetic": "/kɑːm/",
+        "chinese": "平静",
+        "sentence": "I feel calm by the sea.",
+        "sentenceCn": "在海边我感到平静。"
+      }
+    ]
+  },
+  {
+    "id": "clothes",
+    "name": "衣服",
+    "icon": "👕",
+    "type": "category",
+    "imageName": "clothes",
+    "hotspots": [
+      {
+        "x": 0.16,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "T-shirt",
+        "phonetic": "/ˈtiː ʃɜːt/",
+        "chinese": "T恤",
+        "sentence": "I wear a blue T-shirt.",
+        "sentenceCn": "我穿一件蓝色T恤。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "dress",
+        "phonetic": "/dres/",
+        "chinese": "连衣裙",
+        "sentence": "She wears a pink dress.",
+        "sentenceCn": "她穿一条粉色连衣裙。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "sweater",
+        "phonetic": "/ˈswetə/",
+        "chinese": "毛衣",
+        "sentence": "I put on a warm sweater.",
+        "sentenceCn": "我穿上一件暖和的毛衣。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "jacket",
+        "phonetic": "/ˈdʒækɪt/",
+        "chinese": "夹克",
+        "sentence": "The green jacket has a zipper.",
+        "sentenceCn": "这件绿夹克有拉链。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "pants",
+        "phonetic": "/pænts/",
+        "chinese": "裤子",
+        "sentence": "These pants are comfortable.",
+        "sentenceCn": "这条裤子很舒服。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "shorts",
+        "phonetic": "/ʃɔːts/",
+        "chinese": "短裤",
+        "sentence": "He wears shorts in summer.",
+        "sentenceCn": "他夏天穿短裤。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "skirt",
+        "phonetic": "/skɜːt/",
+        "chinese": "裙子",
+        "sentence": "The purple skirt is new.",
+        "sentenceCn": "这条紫色裙子是新的。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "socks",
+        "phonetic": "/sɒks/",
+        "chinese": "袜子",
+        "sentence": "I wear clean socks every day.",
+        "sentenceCn": "我每天穿干净的袜子。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "shoes",
+        "phonetic": "/ʃuːz/",
+        "chinese": "鞋",
+        "sentence": "These red shoes fit well.",
+        "sentenceCn": "这双红鞋很合脚。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "hat",
+        "phonetic": "/hæt/",
+        "chinese": "帽子",
+        "sentence": "She wears a blue hat.",
+        "sentenceCn": "她戴一顶蓝色帽子。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "scarf",
+        "phonetic": "/skɑːf/",
+        "chinese": "围巾",
+        "sentence": "I wrap a scarf in winter.",
+        "sentenceCn": "冬天我围上围巾。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "gloves",
+        "phonetic": "/ɡlʌvz/",
+        "chinese": "手套",
+        "sentence": "The gloves keep my hands warm.",
+        "sentenceCn": "手套让我的手保持温暖。"
+      }
+    ]
+  },
+  {
+    "id": "furniture",
+    "name": "家具",
+    "icon": "🛋️",
+    "type": "category",
+    "imageName": "furniture",
+    "hotspots": [
+      {
+        "x": 0.16,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "sofa",
+        "phonetic": "/ˈsəʊfə/",
+        "chinese": "沙发",
+        "sentence": "I relax on the soft sofa.",
+        "sentenceCn": "我在柔软的沙发上休息。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "bed",
+        "phonetic": "/bed/",
+        "chinese": "床",
+        "sentence": "The bed has clean sheets.",
+        "sentenceCn": "床上有干净的床单。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "dining table",
+        "phonetic": "/ˈdaɪnɪŋ ˈteɪbl/",
+        "chinese": "餐桌",
+        "sentence": "We eat at the dining table.",
+        "sentenceCn": "我们在餐桌上吃饭。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "chair",
+        "phonetic": "/tʃeə/",
+        "chinese": "椅子",
+        "sentence": "Please take a chair.",
+        "sentenceCn": "请坐。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "wardrobe",
+        "phonetic": "/ˈwɔːdrəʊb/",
+        "chinese": "衣柜",
+        "sentence": "I keep clothes in the wardrobe.",
+        "sentenceCn": "我把衣服收在衣柜里。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "bookshelf",
+        "phonetic": "/ˈbʊkʃelf/",
+        "chinese": "书架",
+        "sentence": "The bookshelf is full of books.",
+        "sentenceCn": "书架上摆满了书。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "desk",
+        "phonetic": "/desk/",
+        "chinese": "书桌",
+        "sentence": "I study at the desk.",
+        "sentenceCn": "我在书桌上学习。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "dresser",
+        "phonetic": "/ˈdresə/",
+        "chinese": "抽屉柜",
+        "sentence": "The dresser has three drawers.",
+        "sentenceCn": "抽屉柜有三个抽屉。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "coffee table",
+        "phonetic": "/ˈkɒfi ˈteɪbl/",
+        "chinese": "茶几",
+        "sentence": "A cup sits on the coffee table.",
+        "sentenceCn": "茶几上放着杯子。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "nightstand",
+        "phonetic": "/ˈnaɪtstænd/",
+        "chinese": "床头柜",
+        "sentence": "The lamp is on the nightstand.",
+        "sentenceCn": "台灯在床头柜上。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "stool",
+        "phonetic": "/stuːl/",
+        "chinese": "凳子",
+        "sentence": "I sit on the wooden stool.",
+        "sentenceCn": "我坐在木凳上。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "cabinet",
+        "phonetic": "/ˈkæbɪnət/",
+        "chinese": "柜子",
+        "sentence": "The cabinet keeps dishes.",
+        "sentenceCn": "柜子里放着碗碟。"
+      }
+    ]
+  },
+  {
+    "id": "drinks",
+    "name": "饮品",
+    "icon": "🥤",
+    "type": "category",
+    "imageName": "drinks",
+    "hotspots": [
+      {
+        "x": 0.16,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "water",
+        "phonetic": "/ˈwɔːtə/",
+        "chinese": "水",
+        "sentence": "I drink a glass of water.",
+        "sentenceCn": "我喝一杯水。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "coffee",
+        "phonetic": "/ˈkɒfi/",
+        "chinese": "咖啡",
+        "sentence": "I need a cup of coffee.",
+        "sentenceCn": "我需要一杯咖啡。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "tea",
+        "phonetic": "/tiː/",
+        "chinese": "茶",
+        "sentence": "She likes warm tea.",
+        "sentenceCn": "她喜欢温热的茶。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "orange juice",
+        "phonetic": "/ˈɒrɪndʒ dʒuːs/",
+        "chinese": "橙汁",
+        "sentence": "I have orange juice for breakfast.",
+        "sentenceCn": "我早餐喝橙汁。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "milk",
+        "phonetic": "/mɪlk/",
+        "chinese": "牛奶",
+        "sentence": "I drink milk every morning.",
+        "sentenceCn": "我每天早上喝牛奶。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "soda",
+        "phonetic": "/ˈsəʊdə/",
+        "chinese": "汽水",
+        "sentence": "The soda has bubbles.",
+        "sentenceCn": "汽水有气泡。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "lemonade",
+        "phonetic": "/ˌleməˈneɪd/",
+        "chinese": "柠檬水",
+        "sentence": "Lemonade is refreshing in summer.",
+        "sentenceCn": "柠檬水夏天喝很清爽。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "hot chocolate",
+        "phonetic": "/hɒt ˈtʃɒklət/",
+        "chinese": "热巧克力",
+        "sentence": "Hot chocolate is sweet and warm.",
+        "sentenceCn": "热巧克力又甜又暖。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "iced tea",
+        "phonetic": "/aɪst tiː/",
+        "chinese": "冰茶",
+        "sentence": "I order iced tea in summer.",
+        "sentenceCn": "夏天我点冰茶。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "coconut drink",
+        "phonetic": "/ˈkəʊkənʌt drɪŋk/",
+        "chinese": "椰子饮品",
+        "sentence": "The coconut drink is tropical.",
+        "sentenceCn": "椰子饮品很热带风味。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "smoothie",
+        "phonetic": "/ˈsmuːði/",
+        "chinese": "果昔",
+        "sentence": "I make a fruit smoothie.",
+        "sentenceCn": "我做一杯水果果昔。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "wine",
+        "phonetic": "/waɪn/",
+        "chinese": "红酒",
+        "sentence": "The wine is red.",
+        "sentenceCn": "这红酒是红色的。"
+      }
+    ]
+  },
+  {
+    "id": "flowers",
+    "name": "花卉",
+    "icon": "🌸",
+    "type": "category",
+    "imageName": "flowers",
+    "hotspots": [
+      {
+        "x": 0.17,
+        "y": 0.22,
+        "radius": 0.035,
+        "word": "rose",
+        "phonetic": "/rəʊz/",
+        "chinese": "玫瑰",
+        "sentence": "I give her a red rose.",
+        "sentenceCn": "我送她一朵红玫瑰。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.22,
+        "radius": 0.035,
+        "word": "sunflower",
+        "phonetic": "/ˈsʌnflaʊə/",
+        "chinese": "向日葵",
+        "sentence": "The sunflower faces the sun.",
+        "sentenceCn": "向日葵朝着太阳。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.22,
+        "radius": 0.035,
+        "word": "lily",
+        "phonetic": "/ˈlɪli/",
+        "chinese": "百合",
+        "sentence": "The white lily smells sweet.",
+        "sentenceCn": "白百合闻起来很香。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.22,
+        "radius": 0.035,
+        "word": "tulip",
+        "phonetic": "/ˈtjuːlɪp/",
+        "chinese": "郁金香",
+        "sentence": "She plants tulips in spring.",
+        "sentenceCn": "她春天种郁金香。"
+      },
+      {
+        "x": 0.17,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "daisy",
+        "phonetic": "/ˈdeɪzi/",
+        "chinese": "雏菊",
+        "sentence": "A small daisy grows in the grass.",
+        "sentenceCn": "草地上长着一朵小雏菊。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "carnation",
+        "phonetic": "/kɑːˈneɪʃn/",
+        "chinese": "康乃馨",
+        "sentence": "I give Mom carnations on Mother's Day.",
+        "sentenceCn": "母亲节我送妈妈康乃馨。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "orchid",
+        "phonetic": "/ˈɔːkɪd/",
+        "chinese": "兰花",
+        "sentence": "The purple orchid is elegant.",
+        "sentenceCn": "这朵紫色兰花很优雅。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "lotus",
+        "phonetic": "/ˈləʊtəs/",
+        "chinese": "莲花",
+        "sentence": "The lotus blooms in the pond.",
+        "sentenceCn": "莲花在池塘里开放。"
+      },
+      {
+        "x": 0.17,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "jasmine",
+        "phonetic": "/ˈdʒæzmɪn/",
+        "chinese": "茉莉",
+        "sentence": "Jasmine tea is very fragrant.",
+        "sentenceCn": "茉莉花茶很香。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "lavender",
+        "phonetic": "/ˈlævəndə/",
+        "chinese": "薰衣草",
+        "sentence": "Lavender has a calming scent.",
+        "sentenceCn": "薰衣草有安神的味道。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "peony",
+        "phonetic": "/ˈpiːəni/",
+        "chinese": "牡丹",
+        "sentence": "The pink peony is in full bloom.",
+        "sentenceCn": "这朵粉牡丹盛开着。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.79,
+        "radius": 0.035,
+        "word": "chrysanthemum",
+        "phonetic": "/krɪˈsænθəməm/",
+        "chinese": "菊花",
+        "sentence": "Chrysanthemums bloom in autumn.",
+        "sentenceCn": "菊花在秋天开放。"
+      }
+    ]
+  },
+  {
+    "id": "insects",
+    "name": "昆虫",
+    "icon": "🐛",
+    "type": "category",
+    "imageName": "insects",
+    "hotspots": [
+      {
+        "x": 0.16,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "butterfly",
+        "phonetic": "/ˈbʌtəflaɪ/",
+        "chinese": "蝴蝶",
+        "sentence": "A colorful butterfly rests on the flower.",
+        "sentenceCn": "一只彩色的蝴蝶停在花上。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "bee",
+        "phonetic": "/biː/",
+        "chinese": "蜜蜂",
+        "sentence": "The bee collects nectar.",
+        "sentenceCn": "蜜蜂在采蜜。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "ant",
+        "phonetic": "/ænt/",
+        "chinese": "蚂蚁",
+        "sentence": "An ant carries a crumb.",
+        "sentenceCn": "一只蚂蚁搬着面包屑。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "ladybug",
+        "phonetic": "/ˈleɪdibʌɡ/",
+        "chinese": "瓢虫",
+        "sentence": "The ladybug has red spots.",
+        "sentenceCn": "这只瓢虫有红色斑点。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "dragonfly",
+        "phonetic": "/ˈdræɡənflaɪ/",
+        "chinese": "蜻蜓",
+        "sentence": "A dragonfly hovers over the water.",
+        "sentenceCn": "一只蜻蜓在水面上盘旋。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "grasshopper",
+        "phonetic": "/ˈɡrɑːshɒpə/",
+        "chinese": "蚱蜢",
+        "sentence": "The grasshopper jumps high.",
+        "sentenceCn": "蚱蜢跳得很高。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "beetle",
+        "phonetic": "/ˈbiːtl/",
+        "chinese": "甲虫",
+        "sentence": "The beetle has a shiny shell.",
+        "sentenceCn": "这只甲虫有闪亮的壳。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "caterpillar",
+        "phonetic": "/ˈkætəpɪlə/",
+        "chinese": "毛毛虫",
+        "sentence": "The green caterpillar crawls slowly.",
+        "sentenceCn": "绿色的毛毛虫慢慢爬。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "cricket",
+        "phonetic": "/ˈkrɪkɪt/",
+        "chinese": "蟋蟀",
+        "sentence": "The cricket sings at night.",
+        "sentenceCn": "蟋蟀在夜里鸣叫。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "firefly",
+        "phonetic": "/ˈfaɪəflaɪ/",
+        "chinese": "萤火虫",
+        "sentence": "Fireflies glow in the dark.",
+        "sentenceCn": "萤火虫在黑暗中发光。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "cicada",
+        "phonetic": "/sɪˈkɑːdə/",
+        "chinese": "蝉",
+        "sentence": "The cicada is loud in summer.",
+        "sentenceCn": "夏天蝉鸣很响。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "mantis",
+        "phonetic": "/ˈmæntɪs/",
+        "chinese": "螳螂",
+        "sentence": "The mantis has folded front legs.",
+        "sentenceCn": "螳螂的前肢折叠着。"
+      }
+    ]
+  },
+  {
+    "id": "sports",
+    "name": "运动用品",
+    "icon": "🏀",
+    "type": "category",
+    "imageName": "sports",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "basketball",
+        "phonetic": "/ˈbɑːskɪtbɔːl/",
+        "chinese": "篮球",
+        "sentence": "I play basketball after school.",
+        "sentenceCn": "我放学后打篮球。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "soccer ball",
+        "phonetic": "/ˈsɒkə bɔːl/",
+        "chinese": "足球",
+        "sentence": "The kids kick the soccer ball.",
+        "sentenceCn": "孩子们踢足球。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "tennis racket",
+        "phonetic": "/ˈtenɪs ˈrækɪt/",
+        "chinese": "网球拍",
+        "sentence": "She holds a tennis racket.",
+        "sentenceCn": "她拿着网球拍。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "badminton racket",
+        "phonetic": "/ˈbædmɪntən ˈrækɪt/",
+        "chinese": "羽毛球拍",
+        "sentence": "We play badminton with rackets.",
+        "sentenceCn": "我们用球拍打羽毛球。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "baseball bat",
+        "phonetic": "/ˈbeɪsbɔːl bæt/",
+        "chinese": "棒球棒",
+        "sentence": "He swings the baseball bat.",
+        "sentenceCn": "他挥动棒球棒。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "jump rope",
+        "phonetic": "/dʒʌmp rəʊp/",
+        "chinese": "跳绳",
+        "sentence": "I jump rope for exercise.",
+        "sentenceCn": "我跳绳锻炼身体。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "roller skates",
+        "phonetic": "/ˈrəʊlə skeɪts/",
+        "chinese": "轮滑鞋",
+        "sentence": "She glides on her roller skates.",
+        "sentenceCn": "她穿着轮滑鞋滑行。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "skateboard",
+        "phonetic": "/ˈskeɪtbɔːd/",
+        "chinese": "滑板",
+        "sentence": "He rides a skateboard.",
+        "sentenceCn": "他玩滑板。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "volleyball",
+        "phonetic": "/ˈvɒlibɔːl/",
+        "chinese": "排球",
+        "sentence": "We hit the volleyball over the net.",
+        "sentenceCn": "我们把排球打过网。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "golf club",
+        "phonetic": "/ɡɒlf klʌb/",
+        "chinese": "高尔夫球杆",
+        "sentence": "He carries a golf club.",
+        "sentenceCn": "他拿着高尔夫球杆。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "boxing gloves",
+        "phonetic": "/ˈbɒksɪŋ ɡlʌvz/",
+        "chinese": "拳击手套",
+        "sentence": "The boxing gloves are red.",
+        "sentenceCn": "拳击手套是红色的。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "yoga ball",
+        "phonetic": "/ˈjəʊɡə bɔːl/",
+        "chinese": "健身球",
+        "sentence": "I stretch with a yoga ball.",
+        "sentenceCn": "我用健身球做伸展。"
+      }
+    ]
+  },
+  {
+    "id": "desserts",
+    "name": "甜点",
+    "icon": "🍰",
+    "type": "category",
+    "imageName": "desserts",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "cake",
+        "phonetic": "/keɪk/",
+        "chinese": "蛋糕",
+        "sentence": "I have a slice of cake.",
+        "sentenceCn": "我吃了一块蛋糕。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "ice cream",
+        "phonetic": "/aɪs kriːm/",
+        "chinese": "冰淇淋",
+        "sentence": "She loves strawberry ice cream.",
+        "sentenceCn": "她喜欢草莓冰淇淋。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "cookie",
+        "phonetic": "/ˈkʊki/",
+        "chinese": "曲奇饼干",
+        "sentence": "The cookie is crunchy.",
+        "sentenceCn": "这曲奇很酥脆。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "chocolate",
+        "phonetic": "/ˈtʃɒklət/",
+        "chinese": "巧克力",
+        "sentence": "Dark chocolate is my favorite.",
+        "sentenceCn": "黑巧克力是我的最爱。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "donut",
+        "phonetic": "/ˈdəʊnʌt/",
+        "chinese": "甜甜圈",
+        "sentence": "The donut has pink icing.",
+        "sentenceCn": "这个甜甜圈有粉色糖霜。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "cupcake",
+        "phonetic": "/ˈkʌpkeɪk/",
+        "chinese": "纸杯蛋糕",
+        "sentence": "She baked cupcakes for the party.",
+        "sentenceCn": "她为聚会烤了纸杯蛋糕。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "macaron",
+        "phonetic": "/ˌmækəˈrɒ̃/",
+        "chinese": "马卡龙",
+        "sentence": "The macaron is purple.",
+        "sentenceCn": "这个马卡龙是紫色的。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "waffle",
+        "phonetic": "/ˈwɒfl/",
+        "chinese": "华夫饼",
+        "sentence": "I eat waffles with berries.",
+        "sentenceCn": "我吃华夫饼配浆果。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "pancake",
+        "phonetic": "/ˈpænkeɪk/",
+        "chinese": "薄煎饼",
+        "sentence": "We stack pancakes for breakfast.",
+        "sentenceCn": "我们早餐叠薄煎饼。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "pie",
+        "phonetic": "/paɪ/",
+        "chinese": "派",
+        "sentence": "The apple pie smells wonderful.",
+        "sentenceCn": "苹果派闻起来很香。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "candy",
+        "phonetic": "/ˈkændi/",
+        "chinese": "糖果",
+        "sentence": "The candy is sweet.",
+        "sentenceCn": "这颗糖很甜。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "pudding",
+        "phonetic": "/ˈpʊdɪŋ/",
+        "chinese": "布丁",
+        "sentence": "I like caramel pudding.",
+        "sentenceCn": "我喜欢焦糖布丁。"
+      }
+    ]
+  },
+  {
+    "id": "appliances",
+    "name": "家用电器",
+    "icon": "🔌",
+    "type": "category",
+    "imageName": "appliances",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "refrigerator",
+        "phonetic": "/rɪˈfrɪdʒəreɪtə/",
+        "chinese": "冰箱",
+        "sentence": "I keep milk in the refrigerator.",
+        "sentenceCn": "我把牛奶放在冰箱里。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "washing machine",
+        "phonetic": "/ˈwɒʃɪŋ məˈʃiːn/",
+        "chinese": "洗衣机",
+        "sentence": "The washing machine cleans my clothes.",
+        "sentenceCn": "洗衣机清洗我的衣服。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "air conditioner",
+        "phonetic": "/eə kənˈdɪʃənə/",
+        "chinese": "空调",
+        "sentence": "I turn on the air conditioner in summer.",
+        "sentenceCn": "夏天我打开空调。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "microwave",
+        "phonetic": "/ˈmaɪkrəweɪv/",
+        "chinese": "微波炉",
+        "sentence": "I heat leftovers in the microwave.",
+        "sentenceCn": "我用微波炉加热剩菜。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "television",
+        "phonetic": "/ˈtelɪvɪʒn/",
+        "chinese": "电视",
+        "sentence": "We watch television together.",
+        "sentenceCn": "我们一起看电视。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "hair dryer",
+        "phonetic": "/heə ˈdraɪə/",
+        "chinese": "吹风机",
+        "sentence": "I dry my hair with a hair dryer.",
+        "sentenceCn": "我用吹风机吹干头发。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "vacuum cleaner",
+        "phonetic": "/ˈvækjuːm ˈkliːnə/",
+        "chinese": "吸尘器",
+        "sentence": "She cleans the floor with a vacuum cleaner.",
+        "sentenceCn": "她用吸尘器清洁地板。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.49,
+        "radius": 0.035,
+        "word": "dishwasher",
+        "phonetic": "/ˈdɪʃwɒʃə/",
+        "chinese": "洗碗机",
+        "sentence": "The dishwasher washes the dishes.",
+        "sentenceCn": "洗碗机清洗碗碟。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "electric fan",
+        "phonetic": "/ɪˈlektrɪk fæn/",
+        "chinese": "电风扇",
+        "sentence": "The electric fan keeps me cool.",
+        "sentenceCn": "电风扇让我保持凉爽。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "rice cooker",
+        "phonetic": "/raɪs ˈkʊkə/",
+        "chinese": "电饭煲",
+        "sentence": "I cook rice in the rice cooker.",
+        "sentenceCn": "我用电饭煲煮饭。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "blender",
+        "phonetic": "/ˈblendə/",
+        "chinese": "搅拌机",
+        "sentence": "I make a smoothie with the blender.",
+        "sentenceCn": "我用搅拌机做果昔。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "iron",
+        "phonetic": "/ˈaɪən/",
+        "chinese": "熨斗",
+        "sentence": "I iron my shirt with a warm iron.",
+        "sentenceCn": "我用温热的熨斗熨衬衫。"
+      }
+    ]
+  },
+  {
+    "id": "kitchenware",
+    "name": "厨房用具",
+    "icon": "🍳",
+    "type": "category",
+    "imageName": "kitchenware",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "frying pan",
+        "phonetic": "/ˈfraɪɪŋ pæn/",
+        "chinese": "煎锅",
+        "sentence": "I fry eggs in the frying pan.",
+        "sentenceCn": "我用煎锅煎鸡蛋。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "cooking pot",
+        "phonetic": "/ˈkʊkɪŋ pɒt/",
+        "chinese": "汤锅",
+        "sentence": "The soup simmers in the cooking pot.",
+        "sentenceCn": "汤在锅里慢慢炖。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "kitchen knife",
+        "phonetic": "/ˈkɪtʃɪn naɪf/",
+        "chinese": "菜刀",
+        "sentence": "I cut vegetables with a kitchen knife.",
+        "sentenceCn": "我用菜刀切菜。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "spatula",
+        "phonetic": "/spəˈtʃʊlə/",
+        "chinese": "锅铲",
+        "sentence": "I flip pancakes with a spatula.",
+        "sentenceCn": "我用锅铲翻薄煎饼。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "wooden spoon",
+        "phonetic": "/ˈwʊdn spuːn/",
+        "chinese": "木勺",
+        "sentence": "She stirs the soup with a wooden spoon.",
+        "sentenceCn": "她用木勺搅动汤。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "cutting board",
+        "phonetic": "/ˈkʌtɪŋ bɔːd/",
+        "chinese": "砧板",
+        "sentence": "I chop onions on the cutting board.",
+        "sentenceCn": "我在砧板上切洋葱。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "bowl",
+        "phonetic": "/bəʊl/",
+        "chinese": "碗",
+        "sentence": "I eat cereal from a blue bowl.",
+        "sentenceCn": "我用蓝碗吃麦片。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "plate",
+        "phonetic": "/pleɪt/",
+        "chinese": "盘子",
+        "sentence": "The cake is on the plate.",
+        "sentenceCn": "蛋糕在盘子上。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "colander",
+        "phonetic": "/ˈkʌləndə/",
+        "chinese": "滤锅",
+        "sentence": "I drain pasta in the colander.",
+        "sentenceCn": "我用滤锅沥干意面。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "ladle",
+        "phonetic": "/ˈleɪdl/",
+        "chinese": "汤勺",
+        "sentence": "He serves soup with a ladle.",
+        "sentenceCn": "他用汤勺盛汤。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "oven mitt",
+        "phonetic": "/ˈʌvn mɪt/",
+        "chinese": "隔热手套",
+        "sentence": "I use an oven mitt to take out the tray.",
+        "sentenceCn": "我用隔热手套取出烤盘。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "rolling pin",
+        "phonetic": "/ˈrəʊlɪŋ pɪn/",
+        "chinese": "擀面杖",
+        "sentence": "She flattens dough with a rolling pin.",
+        "sentenceCn": "她用擀面杖把面团擀平。"
+      }
+    ]
+  },
+  {
+    "id": "electronics",
+    "name": "电子产品",
+    "icon": "📱",
+    "type": "category",
+    "imageName": "electronics",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "smartphone",
+        "phonetic": "/ˈsmɑːtfəʊn/",
+        "chinese": "智能手机",
+        "sentence": "I check messages on my smartphone.",
+        "sentenceCn": "我用手机查看消息。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "tablet",
+        "phonetic": "/ˈtæblət/",
+        "chinese": "平板电脑",
+        "sentence": "She reads e-books on a tablet.",
+        "sentenceCn": "她在平板上读电子书。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "laptop",
+        "phonetic": "/ˈlæptɒp/",
+        "chinese": "笔记本电脑",
+        "sentence": "I work on my laptop at home.",
+        "sentenceCn": "我在家用笔记本电脑工作。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "camera",
+        "phonetic": "/ˈkæmərə/",
+        "chinese": "相机",
+        "sentence": "I take photos with a digital camera.",
+        "sentenceCn": "我用数码相机拍照。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "headphones",
+        "phonetic": "/ˈhedfəʊnz/",
+        "chinese": "耳机",
+        "sentence": "I listen to music with headphones.",
+        "sentenceCn": "我戴着耳机听音乐。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "charger",
+        "phonetic": "/ˈtʃɑːdʒə/",
+        "chinese": "充电器",
+        "sentence": "I plug in the charger at night.",
+        "sentenceCn": "我晚上插上充电器。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "smart watch",
+        "phonetic": "/smɑːt wɒtʃ/",
+        "chinese": "智能手表",
+        "sentence": "My smart watch counts my steps.",
+        "sentenceCn": "我的智能手表记录步数。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "speaker",
+        "phonetic": "/ˈspiːkə/",
+        "chinese": "音箱",
+        "sentence": "The speaker plays loud music.",
+        "sentenceCn": "音箱播放着大声的音乐。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "mouse",
+        "phonetic": "/maʊs/",
+        "chinese": "鼠标",
+        "sentence": "I click with the computer mouse.",
+        "sentenceCn": "我用鼠标点击。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "USB drive",
+        "phonetic": "/ˌjuː es ˈbiː draɪv/",
+        "chinese": "U盘",
+        "sentence": "I save files on a USB drive.",
+        "sentenceCn": "我把文件存到U盘里。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "calculator",
+        "phonetic": "/ˈkælkjuleɪtə/",
+        "chinese": "计算器",
+        "sentence": "I add numbers with a calculator.",
+        "sentenceCn": "我用计算器算数。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "desk lamp",
+        "phonetic": "/desk læmp/",
+        "chinese": "台灯",
+        "sentence": "The desk lamp gives good light.",
+        "sentenceCn": "台灯光线很好。"
+      }
+    ]
+  },
+  {
+    "id": "toys",
+    "name": "玩具",
+    "icon": "🧸",
+    "type": "category",
+    "imageName": "toys",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "building blocks",
+        "phonetic": "/ˈbɪldɪŋ blɒks/",
+        "chinese": "积木",
+        "sentence": "I build a tower with blocks.",
+        "sentenceCn": "我用积木搭了一座塔。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "teddy bear",
+        "phonetic": "/ˈtedi beə/",
+        "chinese": "泰迪熊",
+        "sentence": "She hugs her teddy bear at night.",
+        "sentenceCn": "她晚上抱着泰迪熊。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "puzzle",
+        "phonetic": "/ˈpʌzl/",
+        "chinese": "拼图",
+        "sentence": "I finish the puzzle in ten minutes.",
+        "sentenceCn": "我十分钟就拼完了拼图。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "toy car",
+        "phonetic": "/tɔɪ kɑː/",
+        "chinese": "玩具车",
+        "sentence": "He drives the toy car on the floor.",
+        "sentenceCn": "他在地板上开玩具车。"
+      },
+      {
+        "x": 0.14,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "kite",
+        "phonetic": "/kaɪt/",
+        "chinese": "风筝",
+        "sentence": "We fly a kite in the park.",
+        "sentenceCn": "我们在公园放风筝。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "ball",
+        "phonetic": "/bɔːl/",
+        "chinese": "球",
+        "sentence": "The children play with a ball.",
+        "sentenceCn": "孩子们玩球。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "doll",
+        "phonetic": "/dɒl/",
+        "chinese": "洋娃娃",
+        "sentence": "She dresses her doll carefully.",
+        "sentenceCn": "她细心地给洋娃娃穿衣。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "toy train",
+        "phonetic": "/tɔɪ treɪn/",
+        "chinese": "玩具火车",
+        "sentence": "The toy train runs on tracks.",
+        "sentenceCn": "玩具火车在轨道上跑。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "spinning top",
+        "phonetic": "/ˈspɪnɪŋ tɒp/",
+        "chinese": "陀螺",
+        "sentence": "The spinning top turns fast.",
+        "sentenceCn": "陀螺转得很快。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "rubber duck",
+        "phonetic": "/ˈrʌbə dʌk/",
+        "chinese": "橡皮鸭",
+        "sentence": "The rubber duck floats in the bath.",
+        "sentenceCn": "橡皮鸭漂浮在浴缸里。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "robot",
+        "phonetic": "/ˈrəʊbɒt/",
+        "chinese": "机器人",
+        "sentence": "The toy robot walks and lights up.",
+        "sentenceCn": "玩具机器人会走路还会发光。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "marbles",
+        "phonetic": "/ˈmɑːblz/",
+        "chinese": "弹珠",
+        "sentence": "They play with colorful marbles.",
+        "sentenceCn": "他们玩彩色的弹珠。"
+      }
+    ]
+  },
+  {
+    "id": "birds",
+    "name": "鸟类",
+    "icon": "🐦",
+    "type": "category",
+    "imageName": "birds",
+    "hotspots": [
+      {
+        "x": 0.16,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "eagle",
+        "phonetic": "/ˈiːɡl/",
+        "chinese": "老鹰",
+        "sentence": "An eagle flies high in the sky.",
+        "sentenceCn": "老鹰在天空中高高飞翔。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "owl",
+        "phonetic": "/aʊl/",
+        "chinese": "猫头鹰",
+        "sentence": "The owl wakes up at night.",
+        "sentenceCn": "猫头鹰在夜里醒来。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "parrot",
+        "phonetic": "/ˈpærət/",
+        "chinese": "鹦鹉",
+        "sentence": "My parrot can say hello.",
+        "sentenceCn": "我的鹦鹉会说你好。"
+      },
+      {
+        "x": 0.84,
+        "y": 0.2,
+        "radius": 0.035,
+        "word": "penguin",
+        "phonetic": "/ˈpeŋɡwɪn/",
+        "chinese": "企鹅",
+        "sentence": "Penguins slide on the ice.",
+        "sentenceCn": "企鹅在冰面上滑行。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "flamingo",
+        "phonetic": "/fləˈmɪŋɡəʊ/",
+        "chinese": "火烈鸟",
+        "sentence": "The flamingo stands on one leg.",
+        "sentenceCn": "火烈鸟单腿站立。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "swan",
+        "phonetic": "/swɒn/",
+        "chinese": "天鹅",
+        "sentence": "A white swan swims in the lake.",
+        "sentenceCn": "一只白天鹅在湖里游。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "duck",
+        "phonetic": "/dʌk/",
+        "chinese": "鸭子",
+        "sentence": "The duck swims in the pond.",
+        "sentenceCn": "鸭子在池塘里游泳。"
+      },
+      {
+        "x": 0.84,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "chicken",
+        "phonetic": "/ˈtʃɪkɪn/",
+        "chinese": "母鸡",
+        "sentence": "The chicken lays an egg.",
+        "sentenceCn": "母鸡下了一个蛋。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "crow",
+        "phonetic": "/krəʊ/",
+        "chinese": "乌鸦",
+        "sentence": "A black crow sits on the branch.",
+        "sentenceCn": "一只黑乌鸦停在树枝上。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "sparrow",
+        "phonetic": "/ˈspærəʊ/",
+        "chinese": "麻雀",
+        "sentence": "A little sparrow sings in the tree.",
+        "sentenceCn": "一只小麻雀在树上唱歌。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "peacock",
+        "phonetic": "/ˈpiːkɒk/",
+        "chinese": "孔雀",
+        "sentence": "The peacock opens its colorful tail.",
+        "sentenceCn": "孔雀展开了五彩的尾巴。"
+      },
+      {
+        "x": 0.84,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "pigeon",
+        "phonetic": "/ˈpɪdʒɪn/",
+        "chinese": "鸽子",
+        "sentence": "A pigeon walks on the square.",
+        "sentenceCn": "一只鸽子在广场上散步。"
+      }
+    ]
+  },
+  {
+    "id": "sealife",
+    "name": "海洋生物",
+    "icon": "🐬",
+    "type": "category",
+    "imageName": "sealife",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "dolphin",
+        "phonetic": "/ˈdɒlfɪn/",
+        "chinese": "海豚",
+        "sentence": "The dolphin jumps out of the water.",
+        "sentenceCn": "海豚跃出水面。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "whale",
+        "phonetic": "/weɪl/",
+        "chinese": "鲸鱼",
+        "sentence": "A big whale swims in the ocean.",
+        "sentenceCn": "一头大鲸鱼在海洋里游。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "shark",
+        "phonetic": "/ʃɑːk/",
+        "chinese": "鲨鱼",
+        "sentence": "The shark has sharp teeth.",
+        "sentenceCn": "鲨鱼有锋利的牙齿。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "octopus",
+        "phonetic": "/ˈɒktəpəs/",
+        "chinese": "章鱼",
+        "sentence": "The octopus has eight arms.",
+        "sentenceCn": "章鱼有八条腕足。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "jellyfish",
+        "phonetic": "/ˈdʒelɪfɪʃ/",
+        "chinese": "水母",
+        "sentence": "The jellyfish floats in the sea.",
+        "sentenceCn": "水母在海里漂浮。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "turtle",
+        "phonetic": "/ˈtɜːtl/",
+        "chinese": "海龟",
+        "sentence": "The sea turtle swims slowly.",
+        "sentenceCn": "海龟游得很慢。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "crab",
+        "phonetic": "/kræb/",
+        "chinese": "螃蟹",
+        "sentence": "The crab walks on the sand.",
+        "sentenceCn": "螃蟹在沙滩上爬行。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "lobster",
+        "phonetic": "/ˈlɒbstə/",
+        "chinese": "龙虾",
+        "sentence": "We have lobster for dinner.",
+        "sentenceCn": "我们晚餐吃龙虾。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "starfish",
+        "phonetic": "/ˈstɑːfɪʃ/",
+        "chinese": "海星",
+        "sentence": "I find a starfish on the beach.",
+        "sentenceCn": "我在沙滩上发现一只海星。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "seahorse",
+        "phonetic": "/ˈsiːhɔːs/",
+        "chinese": "海马",
+        "sentence": "The seahorse is very small.",
+        "sentenceCn": "海马非常小。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "clownfish",
+        "phonetic": "/ˈklaʊnfɪʃ/",
+        "chinese": "小丑鱼",
+        "sentence": "The clownfish lives near the coral.",
+        "sentenceCn": "小丑鱼生活在珊瑚附近。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "seal",
+        "phonetic": "/siːl/",
+        "chinese": "海豹",
+        "sentence": "The seal rests on the rock.",
+        "sentenceCn": "海豹在岩石上休息。"
+      }
+    ]
+  },
+  {
+    "id": "bread",
+    "name": "面包",
+    "icon": "🍞",
+    "type": "category",
+    "imageName": "bread",
+    "hotspots": [
+      {
+        "x": 0.16,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "sliced bread",
+        "phonetic": "/slaɪst bred/",
+        "chinese": "切片面包",
+        "sentence": "I make toast with sliced bread.",
+        "sentenceCn": "我用切片面包做吐司。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "baguette",
+        "phonetic": "/bæˈɡet/",
+        "chinese": "法棍",
+        "sentence": "She buys a fresh baguette.",
+        "sentenceCn": "她买了一根新鲜法棍。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "croissant",
+        "phonetic": "/ˈkwæsɒ̃/",
+        "chinese": "可颂",
+        "sentence": "I have a croissant for breakfast.",
+        "sentenceCn": "我早餐吃一个可颂。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "donut",
+        "phonetic": "/ˈdəʊnʌt/",
+        "chinese": "甜甜圈",
+        "sentence": "This donut is sweet and soft.",
+        "sentenceCn": "这个甜甜圈又甜又软。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "pretzel",
+        "phonetic": "/ˈpretsl/",
+        "chinese": "椒盐卷饼",
+        "sentence": "The pretzel is salty and crunchy.",
+        "sentenceCn": "椒盐卷饼又咸又脆。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "muffin",
+        "phonetic": "/ˈmʌfɪn/",
+        "chinese": "玛芬",
+        "sentence": "I bake blueberry muffins.",
+        "sentenceCn": "我烤了蓝莓玛芬。"
+      },
+      {
+        "x": 0.61,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "bun",
+        "phonetic": "/bʌn/",
+        "chinese": "圆面包",
+        "sentence": "We put the burger in a bun.",
+        "sentenceCn": "我们把汉堡夹在圆面包里。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "flatbread",
+        "phonetic": "/ˈflætbred/",
+        "chinese": "薄饼面包",
+        "sentence": "The flatbread is warm and soft.",
+        "sentenceCn": "薄饼面包又热又软。"
+      },
+      {
+        "x": 0.16,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "sesame bun",
+        "phonetic": "/ˈsesəmi bʌn/",
+        "chinese": "芝麻面包",
+        "sentence": "I like the sesame bun best.",
+        "sentenceCn": "我最喜欢芝麻面包。"
+      },
+      {
+        "x": 0.39,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "scone",
+        "phonetic": "/skɒn/",
+        "chinese": "司康",
+        "sentence": "We have scones with afternoon tea.",
+        "sentenceCn": "我们下午茶配司康。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "rye bread",
+        "phonetic": "/raɪ bred/",
+        "chinese": "黑麦面包",
+        "sentence": "Rye bread has a rich flavor.",
+        "sentenceCn": "黑麦面包味道很浓郁。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "braided bread",
+        "phonetic": "/ˈbreɪdɪd bred/",
+        "chinese": "辫子面包",
+        "sentence": "The braided bread looks beautiful.",
+        "sentenceCn": "辫子面包看起来很漂亮。"
+      }
+    ]
+  },
+  {
+    "id": "farmanimals",
+    "name": "农场动物",
+    "icon": "🐄",
+    "type": "category",
+    "imageName": "farmanimals",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "cow",
+        "phonetic": "/kaʊ/",
+        "chinese": "奶牛",
+        "sentence": "The cow gives us fresh milk.",
+        "sentenceCn": "奶牛为我们提供新鲜牛奶。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "pig",
+        "phonetic": "/pɪɡ/",
+        "chinese": "猪",
+        "sentence": "The pig rolls in the mud.",
+        "sentenceCn": "小猪在泥里打滚。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "sheep",
+        "phonetic": "/ʃiːp/",
+        "chinese": "绵羊",
+        "sentence": "The sheep has soft wool.",
+        "sentenceCn": "绵羊有柔软的羊毛。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "horse",
+        "phonetic": "/hɔːs/",
+        "chinese": "马",
+        "sentence": "I ride the horse on the farm.",
+        "sentenceCn": "我在农场里骑马。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "hen",
+        "phonetic": "/hen/",
+        "chinese": "母鸡",
+        "sentence": "The hen lays an egg.",
+        "sentenceCn": "母鸡下了一个蛋。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "rooster",
+        "phonetic": "/ˈruːstə/",
+        "chinese": "公鸡",
+        "sentence": "The rooster crows at sunrise.",
+        "sentenceCn": "公鸡在日出时打鸣。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "duckling",
+        "phonetic": "/ˈdʌklɪŋ/",
+        "chinese": "小鸭",
+        "sentence": "The duckling follows its mother.",
+        "sentenceCn": "小鸭跟着妈妈。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "goat",
+        "phonetic": "/ɡəʊt/",
+        "chinese": "山羊",
+        "sentence": "The goat eats grass on the hill.",
+        "sentenceCn": "山羊在山坡上吃草。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "rabbit",
+        "phonetic": "/ˈræbɪt/",
+        "chinese": "兔子",
+        "sentence": "The rabbit has long ears.",
+        "sentenceCn": "兔子有长长的耳朵。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "dog",
+        "phonetic": "/dɒɡ/",
+        "chinese": "狗",
+        "sentence": "The dog runs in the field.",
+        "sentenceCn": "小狗在田野里奔跑。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "cat",
+        "phonetic": "/kæt/",
+        "chinese": "猫",
+        "sentence": "The cat sleeps in the sun.",
+        "sentenceCn": "猫咪在阳光下睡觉。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.8,
+        "radius": 0.035,
+        "word": "donkey",
+        "phonetic": "/ˈdɒŋki/",
+        "chinese": "驴",
+        "sentence": "The donkey carries the hay.",
+        "sentenceCn": "驴驮着干草。"
+      }
+    ]
+  },
+  {
+    "id": "shoes",
+    "name": "鞋子",
+    "icon": "👟",
+    "type": "category",
+    "imageName": "shoes",
+    "hotspots": [
+      {
+        "x": 0.13,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "sneakers",
+        "phonetic": "/ˈsniːkəz/",
+        "chinese": "运动鞋",
+        "sentence": "I wear sneakers to walk to school.",
+        "sentenceCn": "我穿运动鞋走路去学校。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "leather shoes",
+        "phonetic": "/ˈleðə ʃuːz/",
+        "chinese": "皮鞋",
+        "sentence": "I polish my leather shoes on Sunday.",
+        "sentenceCn": "我周日擦皮鞋。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "sandals",
+        "phonetic": "/ˈsændlz/",
+        "chinese": "凉鞋",
+        "sentence": "She wears sandals in summer.",
+        "sentenceCn": "她夏天穿凉鞋。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "boots",
+        "phonetic": "/buːts/",
+        "chinese": "靴子",
+        "sentence": "I put on boots when it rains.",
+        "sentenceCn": "下雨天我穿靴子。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "slippers",
+        "phonetic": "/ˈslɪpəz/",
+        "chinese": "拖鞋",
+        "sentence": "I change into slippers at home.",
+        "sentenceCn": "回家我换上拖鞋。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "high heels",
+        "phonetic": "/haɪ hiːlz/",
+        "chinese": "高跟鞋",
+        "sentence": "These high heels are comfortable.",
+        "sentenceCn": "这双高跟鞋很舒服。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "flats",
+        "phonetic": "/flæts/",
+        "chinese": "平底鞋",
+        "sentence": "I choose flats for a long walk.",
+        "sentenceCn": "走远路我选平底鞋。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "loafers",
+        "phonetic": "/ˈləʊfəz/",
+        "chinese": "乐福鞋",
+        "sentence": "Her loafers are easy to wear.",
+        "sentenceCn": "她的乐福鞋很好穿。"
+      },
+      {
+        "x": 0.14,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "running shoes",
+        "phonetic": "/ˈrʌnɪŋ ʃuːz/",
+        "chinese": "跑鞋",
+        "sentence": "I run in my new running shoes.",
+        "sentenceCn": "我穿着新跑鞋跑步。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "rain boots",
+        "phonetic": "/reɪn buːts/",
+        "chinese": "雨靴",
+        "sentence": "We wear rain boots in the rain.",
+        "sentenceCn": "下雨时我们穿雨靴。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "hiking boots",
+        "phonetic": "/ˈhaɪkɪŋ buːts/",
+        "chinese": "登山靴",
+        "sentence": "I need hiking boots for the trip.",
+        "sentenceCn": "这次旅行需要登山靴。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "canvas shoes",
+        "phonetic": "/ˈkænvəs ʃuːz/",
+        "chinese": "帆布鞋",
+        "sentence": "Canvas shoes go with everything.",
+        "sentenceCn": "帆布鞋很百搭。"
+      }
+    ]
+  },
+  {
+    "id": "jewelry",
+    "name": "首饰",
+    "icon": "💍",
+    "type": "category",
+    "imageName": "jewelry",
+    "hotspots": [
+      {
+        "x": 0.13,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "pearl necklace",
+        "phonetic": "/pɜːl ˈnekləs/",
+        "chinese": "珍珠项链",
+        "sentence": "She wears a pearl necklace to the party.",
+        "sentenceCn": "她戴珍珠项链去聚会。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "ring",
+        "phonetic": "/rɪŋ/",
+        "chinese": "戒指",
+        "sentence": "This gold ring is a gift.",
+        "sentenceCn": "这枚金戒指是礼物。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "earrings",
+        "phonetic": "/ˈɪərɪŋz/",
+        "chinese": "耳环",
+        "sentence": "I like these sparkling earrings.",
+        "sentenceCn": "我喜欢这对闪亮的耳环。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "bracelet",
+        "phonetic": "/ˈbreɪslət/",
+        "chinese": "手链",
+        "sentence": "She has a silver bracelet.",
+        "sentenceCn": "她有一条银手链。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "watch",
+        "phonetic": "/wɒtʃ/",
+        "chinese": "手表",
+        "sentence": "I check the time on my watch.",
+        "sentenceCn": "我看手表确认时间。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "brooch",
+        "phonetic": "/brəʊtʃ/",
+        "chinese": "胸针",
+        "sentence": "The blue brooch is beautiful.",
+        "sentenceCn": "这枚蓝色胸针很漂亮。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.48,
+        "radius": 0.035,
+        "word": "pendant",
+        "phonetic": "/ˈpendənt/",
+        "chinese": "吊坠",
+        "sentence": "Her pendant shines in the light.",
+        "sentenceCn": "她的吊坠在光下闪闪发亮。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "charm bracelet",
+        "phonetic": "/tʃɑːm ˈbreɪslət/",
+        "chinese": "吊饰手链",
+        "sentence": "I collect charms for my bracelet.",
+        "sentenceCn": "我为手链收集吊饰。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "hair clip",
+        "phonetic": "/heə klɪp/",
+        "chinese": "发夹",
+        "sentence": "She holds her hair with a clip.",
+        "sentenceCn": "她用发夹别住头发。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "bangles",
+        "phonetic": "/ˈbæŋɡlz/",
+        "chinese": "手镯",
+        "sentence": "These gold bangles look lovely.",
+        "sentenceCn": "这些金手镯很好看。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "tiara",
+        "phonetic": "/tiˈɑːrə/",
+        "chinese": "头冠",
+        "sentence": "The bride wears a silver tiara.",
+        "sentenceCn": "新娘戴着银色头冠。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "anklet",
+        "phonetic": "/ˈæŋklət/",
+        "chinese": "脚链",
+        "sentence": "She wears a tiny gold anklet.",
+        "sentenceCn": "她戴着一条细细的金脚链。"
+      }
+    ]
+  },
+  {
+    "id": "tableware",
+    "name": "餐具",
+    "icon": "🍽️",
+    "type": "category",
+    "imageName": "tableware",
+    "hotspots": [
+      {
+        "x": 0.13,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "bowl",
+        "phonetic": "/bəʊl/",
+        "chinese": "碗",
+        "sentence": "I eat rice from a bowl.",
+        "sentenceCn": "我用碗吃饭。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "plate",
+        "phonetic": "/pleɪt/",
+        "chinese": "盘子",
+        "sentence": "She puts the cake on a plate.",
+        "sentenceCn": "她把蛋糕放在盘子上。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "chopsticks",
+        "phonetic": "/ˈtʃɒpstɪks/",
+        "chinese": "筷子",
+        "sentence": "I use chopsticks for noodles.",
+        "sentenceCn": "我用筷子吃面。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "fork",
+        "phonetic": "/fɔːk/",
+        "chinese": "叉子",
+        "sentence": "We eat salad with a fork.",
+        "sentenceCn": "我们用叉子吃沙拉。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "spoon",
+        "phonetic": "/spuːn/",
+        "chinese": "勺子",
+        "sentence": "I stir my tea with a spoon.",
+        "sentenceCn": "我用勺子搅动茶。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "knife",
+        "phonetic": "/naɪf/",
+        "chinese": "刀",
+        "sentence": "Be careful with the knife.",
+        "sentenceCn": "用刀要小心。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "teacup",
+        "phonetic": "/ˈtiːkʌp/",
+        "chinese": "茶杯",
+        "sentence": "She drinks tea from a teacup.",
+        "sentenceCn": "她用茶杯喝茶。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "tray",
+        "phonetic": "/treɪ/",
+        "chinese": "托盘",
+        "sentence": "I carry the dishes on a tray.",
+        "sentenceCn": "我用托盘端菜。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "saucer",
+        "phonetic": "/ˈsɔːsə/",
+        "chinese": "茶碟",
+        "sentence": "The cup sits on a saucer.",
+        "sentenceCn": "茶杯放在茶碟上。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "mug",
+        "phonetic": "/mʌɡ/",
+        "chinese": "马克杯",
+        "sentence": "I drink coffee from my mug.",
+        "sentenceCn": "我用马克杯喝咖啡。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "wine glass",
+        "phonetic": "/waɪn ɡlɑːs/",
+        "chinese": "高脚杯",
+        "sentence": "She holds a wine glass.",
+        "sentenceCn": "她端着一只高脚杯。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "dish",
+        "phonetic": "/dɪʃ/",
+        "chinese": "小碟",
+        "sentence": "We serve fruit in a small dish.",
+        "sentenceCn": "我们用小碟装水果。"
+      }
+    ]
+  },
+  {
+    "id": "seasonings",
+    "name": "调味料",
+    "icon": "🧂",
+    "type": "category",
+    "imageName": "seasonings",
+    "hotspots": [
+      {
+        "x": 0.13,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "salt",
+        "phonetic": "/sɔːlt/",
+        "chinese": "盐",
+        "sentence": "I add a little salt to the soup.",
+        "sentenceCn": "我在汤里加了一点盐。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "sugar",
+        "phonetic": "/ˈʃʊɡə/",
+        "chinese": "糖",
+        "sentence": "She puts sugar in her tea.",
+        "sentenceCn": "她在茶里放糖。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "pepper",
+        "phonetic": "/ˈpepə/",
+        "chinese": "胡椒",
+        "sentence": "This pepper is freshly ground.",
+        "sentenceCn": "这胡椒是新磨的。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "soy sauce",
+        "phonetic": "/sɔɪ sɔːs/",
+        "chinese": "酱油",
+        "sentence": "I dip dumplings in soy sauce.",
+        "sentenceCn": "我蘸酱油吃饺子。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "vinegar",
+        "phonetic": "/ˈvɪnɪɡə/",
+        "chinese": "醋",
+        "sentence": "The salad has vinegar in it.",
+        "sentenceCn": "沙拉里放了醋。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "chili",
+        "phonetic": "/ˈtʃɪli/",
+        "chinese": "辣椒",
+        "sentence": "These red chilies are spicy.",
+        "sentenceCn": "这些红辣椒很辣。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "ginger",
+        "phonetic": "/ˈdʒɪndʒə/",
+        "chinese": "姜",
+        "sentence": "I use ginger in my cooking.",
+        "sentenceCn": "我做菜会用姜。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "cooking oil",
+        "phonetic": "/ˈkʊkɪŋ ɔɪl/",
+        "chinese": "食用油",
+        "sentence": "We fry eggs with a little oil.",
+        "sentenceCn": "我们放一点油煎蛋。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "garlic",
+        "phonetic": "/ˈɡɑːlɪk/",
+        "chinese": "大蒜",
+        "sentence": "She chops garlic for the sauce.",
+        "sentenceCn": "她切蒜做酱汁。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "mustard",
+        "phonetic": "/ˈmʌstəd/",
+        "chinese": "芥末酱",
+        "sentence": "I like mustard on my sandwich.",
+        "sentenceCn": "我喜欢在三明治里抹芥末。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "ketchup",
+        "phonetic": "/ˈketʃəp/",
+        "chinese": "番茄酱",
+        "sentence": "We put ketchup on the fries.",
+        "sentenceCn": "我们在薯条上挤番茄酱。"
+      },
+      {
+        "x": 0.87,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "curry powder",
+        "phonetic": "/ˈkʌri ˈpaʊdə/",
+        "chinese": "咖喱粉",
+        "sentence": "The curry powder smells wonderful.",
+        "sentenceCn": "咖喱粉闻起来很香。"
+      }
+    ]
+  },
+  {
+    "id": "materials",
+    "name": "材质",
+    "icon": "🧵",
+    "type": "category",
+    "imageName": "materials",
+    "hotspots": [
+      {
+        "x": 0.13,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "wood",
+        "phonetic": "/wʊd/",
+        "chinese": "木头",
+        "sentence": "This table is made of wood.",
+        "sentenceCn": "这张桌子是木头做的。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "metal",
+        "phonetic": "/ˈmetl/",
+        "chinese": "金属",
+        "sentence": "The pipe is made of metal.",
+        "sentenceCn": "这根管子是金属做的。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "plastic",
+        "phonetic": "/ˈplæstɪk/",
+        "chinese": "塑料",
+        "sentence": "I use a plastic box for lunch.",
+        "sentenceCn": "我用塑料盒装午餐。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "glass",
+        "phonetic": "/ɡlɑːs/",
+        "chinese": "玻璃",
+        "sentence": "The window is made of glass.",
+        "sentenceCn": "窗户是玻璃做的。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "fabric",
+        "phonetic": "/ˈfæbrɪk/",
+        "chinese": "布料",
+        "sentence": "She chooses a soft fabric.",
+        "sentenceCn": "她选了一块柔软的布料。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "paper",
+        "phonetic": "/ˈpeɪpə/",
+        "chinese": "纸",
+        "sentence": "I write on a piece of paper.",
+        "sentenceCn": "我在纸上写字。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "leather",
+        "phonetic": "/ˈleðə/",
+        "chinese": "皮革",
+        "sentence": "The bag is made of leather.",
+        "sentenceCn": "这个包是皮革做的。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "stone",
+        "phonetic": "/stəʊn/",
+        "chinese": "石头",
+        "sentence": "The floor is made of stone.",
+        "sentenceCn": "地面是石头铺的。"
+      },
+      {
+        "x": 0.13,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "rubber",
+        "phonetic": "/ˈrʌbə/",
+        "chinese": "橡胶",
+        "sentence": "The sole is made of rubber.",
+        "sentenceCn": "鞋底是橡胶做的。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "cotton",
+        "phonetic": "/ˈkɒtn/",
+        "chinese": "棉花",
+        "sentence": "My shirt is made of cotton.",
+        "sentenceCn": "我的衬衫是棉做的。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "ceramic",
+        "phonetic": "/səˈræmɪk/",
+        "chinese": "陶瓷",
+        "sentence": "The tile is made of ceramic.",
+        "sentenceCn": "这块瓷砖是陶瓷做的。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "silk",
+        "phonetic": "/sɪlk/",
+        "chinese": "丝绸",
+        "sentence": "She loves the feel of silk.",
+        "sentenceCn": "她喜欢丝绸的手感。"
+      }
+    ]
+  },
+  {
+    "id": "disasters",
+    "name": "自然灾害",
+    "icon": "⛈️",
+    "type": "category",
+    "imageName": "disasters",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "thunderstorm",
+        "phonetic": "/ˈθʌndəstɔːm/",
+        "chinese": "雷雨",
+        "sentence": "We stay inside during the thunderstorm.",
+        "sentenceCn": "雷雨天我们待在室内。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "blizzard",
+        "phonetic": "/ˈblɪzəd/",
+        "chinese": "暴风雪",
+        "sentence": "The blizzard covers the town with snow.",
+        "sentenceCn": "暴风雪把小镇覆盖在雪中。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "earthquake",
+        "phonetic": "/ˈɜːθkweɪk/",
+        "chinese": "地震",
+        "sentence": "The earthquake shakes the ground.",
+        "sentenceCn": "地震让地面摇晃。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "flood",
+        "phonetic": "/flʌd/",
+        "chinese": "洪水",
+        "sentence": "The flood fills the streets with water.",
+        "sentenceCn": "洪水淹没了街道。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "tornado",
+        "phonetic": "/tɔːˈneɪdəʊ/",
+        "chinese": "龙卷风",
+        "sentence": "The tornado spins across the field.",
+        "sentenceCn": "龙卷风在田野上旋转。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "volcano",
+        "phonetic": "/vɒlˈkeɪnəʊ/",
+        "chinese": "火山",
+        "sentence": "The volcano sends ash into the sky.",
+        "sentenceCn": "火山把灰烬喷向天空。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "hurricane",
+        "phonetic": "/ˈhʌrɪkən/",
+        "chinese": "飓风",
+        "sentence": "The hurricane brings strong winds.",
+        "sentenceCn": "飓风带来强风。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "wildfire",
+        "phonetic": "/ˈwaɪldfaɪə/",
+        "chinese": "野火",
+        "sentence": "The wildfire spreads through the forest.",
+        "sentenceCn": "野火在森林中蔓延。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "landslide",
+        "phonetic": "/ˈlændslaɪd/",
+        "chinese": "山体滑坡",
+        "sentence": "The landslide blocks the road.",
+        "sentenceCn": "山体滑坡阻断了道路。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "hail",
+        "phonetic": "/heɪl/",
+        "chinese": "冰雹",
+        "sentence": "Hail falls like small balls of ice.",
+        "sentenceCn": "冰雹像小冰球一样落下。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "tsunami",
+        "phonetic": "/tsuːˈnɑːmi/",
+        "chinese": "海啸",
+        "sentence": "The tsunami wave reaches the shore.",
+        "sentenceCn": "海啸的巨浪冲向岸边。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.81,
+        "radius": 0.035,
+        "word": "drought",
+        "phonetic": "/draʊt/",
+        "chinese": "干旱",
+        "sentence": "The drought dries up the land.",
+        "sentenceCn": "干旱让土地干裂。"
+      }
+    ]
+  },
+  {
+    "id": "hygiene",
+    "name": "洗漱用品",
+    "icon": "🪥",
+    "type": "category",
+    "imageName": "hygiene",
+    "hotspots": [
+      {
+        "x": 0.13,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "toothbrush",
+        "phonetic": "/ˈtuːθbrʌʃ/",
+        "chinese": "牙刷",
+        "sentence": "I brush my teeth with a soft toothbrush.",
+        "sentenceCn": "我用软毛牙刷刷牙。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "toothpaste",
+        "phonetic": "/ˈtuːθpeɪst/",
+        "chinese": "牙膏",
+        "sentence": "I squeeze toothpaste on the brush.",
+        "sentenceCn": "我把牙膏挤在牙刷上。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.17,
+        "radius": 0.035,
+        "word": "soap",
+        "phonetic": "/səʊp/",
+        "chinese": "香皂",
+        "sentence": "I wash my hands with soap.",
+        "sentenceCn": "我用香皂洗手。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "towel",
+        "phonetic": "/ˈtaʊəl/",
+        "chinese": "毛巾",
+        "sentence": "I dry my face with a towel.",
+        "sentenceCn": "我用毛巾擦干脸。"
+      },
+      {
+        "x": 0.12,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "shampoo",
+        "phonetic": "/ʃæmˈpuː/",
+        "chinese": "洗发水",
+        "sentence": "I use shampoo to wash my hair.",
+        "sentenceCn": "我用洗发水洗头。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "comb",
+        "phonetic": "/kəʊm/",
+        "chinese": "梳子",
+        "sentence": "I comb my hair with a comb.",
+        "sentenceCn": "我用梳子梳头。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.5,
+        "radius": 0.035,
+        "word": "lotion",
+        "phonetic": "/ˈləʊʃn/",
+        "chinese": "润肤乳",
+        "sentence": "I put lotion on my hands.",
+        "sentenceCn": "我在手上涂润肤乳。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "dental floss",
+        "phonetic": "/ˈdentl flɒs/",
+        "chinese": "牙线",
+        "sentence": "I use dental floss every night.",
+        "sentenceCn": "我每晚都用牙线。"
+      },
+      {
+        "x": 0.12,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "shower cap",
+        "phonetic": "/ˈʃaʊə kæp/",
+        "chinese": "浴帽",
+        "sentence": "I wear a shower cap in the shower.",
+        "sentenceCn": "我洗澡时戴浴帽。"
+      },
+      {
+        "x": 0.37,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "nail clippers",
+        "phonetic": "/ˈneɪl klɪpəz/",
+        "chinese": "指甲剪",
+        "sentence": "I trim my nails with clippers.",
+        "sentenceCn": "我用指甲剪修剪指甲。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "cotton pads",
+        "phonetic": "/ˈkɒtn pædz/",
+        "chinese": "化妆棉",
+        "sentence": "I clean my face with cotton pads.",
+        "sentenceCn": "我用化妆棉洁面。"
+      },
+      {
+        "x": 0.86,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "hand sanitizer",
+        "phonetic": "/hænd ˈsænɪtaɪzə/",
+        "chinese": "洗手液",
+        "sentence": "I carry hand sanitizer in my bag.",
+        "sentenceCn": "我包里带着洗手液。"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "name": "工具",
+    "icon": "🔧",
+    "type": "category",
+    "imageName": "tools",
+    "hotspots": [
+      {
+        "x": 0.15,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "hammer",
+        "phonetic": "/ˈhæmə/",
+        "chinese": "锤子",
+        "sentence": "I hit the nail with a hammer.",
+        "sentenceCn": "我用锤子敲钉子。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "screwdriver",
+        "phonetic": "/ˈskruːdraɪvə/",
+        "chinese": "螺丝刀",
+        "sentence": "I turn the screw with a screwdriver.",
+        "sentenceCn": "我用螺丝刀拧螺丝。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.19,
+        "radius": 0.035,
+        "word": "pliers",
+        "phonetic": "/ˈplaɪəz/",
+        "chinese": "钳子",
+        "sentence": "I hold the wire with pliers.",
+        "sentenceCn": "我用钳子夹住电线。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.18,
+        "radius": 0.035,
+        "word": "saw",
+        "phonetic": "/sɔː/",
+        "chinese": "锯子",
+        "sentence": "I cut the wood with a saw.",
+        "sentenceCn": "我用锯子锯木头。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "wrench",
+        "phonetic": "/rentʃ/",
+        "chinese": "扳手",
+        "sentence": "I loosen the bolt with a wrench.",
+        "sentenceCn": "我用扳手拧松螺栓。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "drill",
+        "phonetic": "/drɪl/",
+        "chinese": "电钻",
+        "sentence": "I make a hole with a drill.",
+        "sentenceCn": "我用电钻打孔。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "tape measure",
+        "phonetic": "/teɪp ˈmeʒə/",
+        "chinese": "卷尺",
+        "sentence": "I measure the desk with a tape measure.",
+        "sentenceCn": "我用卷尺量桌子。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.51,
+        "radius": 0.035,
+        "word": "chisel",
+        "phonetic": "/ˈtʃɪzl/",
+        "chinese": "凿子",
+        "sentence": "I carve the wood with a chisel.",
+        "sentenceCn": "我用凿子雕刻木头。"
+      },
+      {
+        "x": 0.15,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "level",
+        "phonetic": "/ˈlevl/",
+        "chinese": "水平仪",
+        "sentence": "I check if the shelf is straight with a level.",
+        "sentenceCn": "我用水平仪看架子是否平直。"
+      },
+      {
+        "x": 0.38,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "utility knife",
+        "phonetic": "/juːˈtɪləti naɪf/",
+        "chinese": "美工刀",
+        "sentence": "I open the box with a utility knife.",
+        "sentenceCn": "我用美工刀拆箱子。"
+      },
+      {
+        "x": 0.62,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "hacksaw",
+        "phonetic": "/ˈhæksɔː/",
+        "chinese": "钢锯",
+        "sentence": "I cut the pipe with a hacksaw.",
+        "sentenceCn": "我用钢锯锯断管子。"
+      },
+      {
+        "x": 0.85,
+        "y": 0.82,
+        "radius": 0.035,
+        "word": "socket set",
+        "phonetic": "/ˈsɒkɪt set/",
+        "chinese": "套筒扳手套装",
+        "sentence": "I use a socket set to fix the bike.",
+        "sentenceCn": "我用套筒扳手套装修自行车。"
+      }
+    ]
+  }
+]

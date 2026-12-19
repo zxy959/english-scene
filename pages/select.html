@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选择场景</title>
+    <link rel="stylesheet" href="../css/select.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>选择主题</h1>
+
+        <div class="tabs">
+            <button class="tab active" data-type="scene">🏞️ 场景</button>
+            <button class="tab" data-type="category">📦 类别</button>
+        </div>
+
+        <div class="scene-grid" id="sceneGrid"></div>
+
+        <div class="bottom-actions">
+            <button class="fav-btn" id="favBtn">⭐ 我的收藏 <span id="favCount"></span></button>
+            <button class="back-btn" id="backBtn">← 返回首页</button>
+        </div>
+    </div>
+
+    <script src="../js/core.js"></script>
+    <script src="../js/select.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,475 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    color: #ff6b6b;
+}
+
+.tip {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.scene-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+#sceneImage {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 可点击圆球 - 默认电脑大小 */
+.hotspot {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
+    pointer-events: auto;
+    z-index: 10;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+/* 鼠标移上去效果 */
+.hotspot:hover {
+    transform: scale(1.2);
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.hotspot:active {
+    transform: scale(0.95);
+}
+
+
+/* 手机屏幕宽度 ≤ 500px 时，圆球变小 */
+@media (max-width: 500px) {
+    .hotspot {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* 弹窗背景 - 完全透明，不遮挡背景 */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup.hidden {
+    display: none;
+}
+
+/* 弹窗内容 - 白色半透明，清晰可见 */
+.popup-content {
+    background-color: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(4px);
+    padding: 28px 36px;
+    border-radius: 24px;
+    text-align: center;
+    min-width: 280px;
+    max-width: 380px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    animation: fadeIn 0.2s ease;
+}
+
+/* 单词 + 音标 */
+.popup-content h3 {
+    margin: 0 0 8px 0;
+    color: #1576b2c1;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+/* 音标行 */
+.phonetic {
+    color: #3982a4ac;
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-family: monospace;
+}
+
+/* 词性 */
+.part-of-speech {
+    color: #3c537183;
+    font-size: 20px;
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+/* 中文释义 */
+.chinese-meaning {
+    color: #131413cb;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 12px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* 例句标签 */
+.example-label {
+    color: #474b539d;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+/* 例句内容 */
+.popup-content p {
+    margin: 8px 0;
+    font-size: 18px;
+    color: #333334ef;
+    line-height: 1.5;
+}
+
+/* 关闭按钮 */
+.popup-content button {
+    background-color: #e67d22aa;
+    color: white;
+    border: none;
+    padding: 8px 28px;
+    border-radius: 40px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: all 0.2s;
+}
+
+.popup-content button:hover {
+    background-color: #d35400;
+    transform: scale(1.02);
+}
+
+/* 返回按钮 */
+.back-btn {
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    color: #ff6b6b;
+    border-radius: 40px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: all 0.2s;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.back-btn:hover {
+    background: white;
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.back-btn:active {
+    transform: scale(0.98);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ============================================================
+   以下为新增功能样式（右上角按钮 / 单词列表 / 朗读 / 收藏）
+   淡蓝配色取自 Android 版：单词 #1576B2、音标 #3982A4
+   ============================================================ */
+
+/* 底部按钮行：仅返回按钮（收藏已移到右上角） */
+.bottom-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* 右上角功能按钮行（场景图片外）：横向排列、两按钮同尺寸 */
+.top-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.corner-btn {
+    box-sizing: border-box;
+    min-width: 116px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    padding: 0 14px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    border-radius: 30px;
+    cursor: pointer;
+    white-space: nowrap;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s;
+}
+
+.corner-btn:hover {
+    background: rgba(255, 255, 255, 0.85);
+    transform: scale(1.03);
+}
+
+/* 弹窗内：单词旁的朗读按钮 —— 与关闭按钮同色系（橙色） */
+.popup-content .speak-btn {
+    background-color: rgba(230, 125, 34, 0.12);
+    color: #e67d22;
+    border: 1px solid rgba(230, 125, 34, 0.3);
+    padding: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 0 0 8px 8px;
+    vertical-align: middle;
+    transition: all 0.2s;
+}
+
+.popup-content .speak-btn:hover {
+    background-color: rgba(230, 125, 34, 0.22);
+    transform: scale(1.06);
+}
+
+.word-line {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 弹窗内按钮行：仅关闭按钮 */
+.popup-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* 弹窗内：中文例句（浅灰，弱化） */
+.popup-content .sentence-cn {
+    color: #3c5371a3;
+    font-size: 14px;
+}
+
+/* 例句行：英文例句文字 + 旁边小喇叭 */
+.sentence-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+/* 例句文字（沿用原例句字号/颜色） */
+.sentence-line #popupSentence {
+    font-size: 18px;
+    color: #333334ef;
+    line-height: 1.5;
+}
+
+/* 弹窗内：例句旁小喇叭 —— 与关闭按钮同色系（橙色） */
+.popup-content .speak-sentence {
+    background-color: rgba(230, 125, 34, 0.12);
+    color: #e67d22;
+    border: 1px solid rgba(230, 125, 34, 0.3);
+    padding: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 13px;
+    cursor: pointer;
+    margin: 0;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+
+.popup-content .speak-sentence:hover {
+    background-color: rgba(230, 125, 34, 0.22);
+    transform: scale(1.06);
+}
+
+/* 弹窗内：单词左侧收藏星号 —— 无圆形、裸露符号，靠左并与单词拉开距离 */
+.popup-content .fav-star {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 26px;
+    line-height: 1;
+    color: #e67d22aa;
+    cursor: pointer;
+    margin: 0 26px 6px 0;
+    vertical-align: middle;
+    transition: all 0.2s;
+}
+
+.popup-content .fav-star:hover {
+    color: #e67d22;
+}
+
+/* 点击收藏后：星号由空心变实心橙，大小不变 */
+.popup-content .fav-star.is-fav {
+    color: #e67d22;
+}
+
+/* ===== 单词列表弹窗（贴合 Android dialog_word_list） ===== */
+.wordlist-content {
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(4px);
+    padding: 24px;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 420px;
+    max-height: 82vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    animation: fadeIn 0.2s ease;
+}
+
+.wordlist-content h3 {
+    margin: 0;
+    text-align: center;
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.wordlist-divider {
+    height: 1px;
+    background: rgba(0, 0, 0, 0.1);
+    margin: 12px 0 4px;
+}
+
+.wordlist-scroll {
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+}
+
+.wordlist-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 2px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.wl-word {
+    flex: 2;
+    color: #1576B2;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.wl-phonetic {
+    flex: 1;
+    color: #3982A4;
+    font-size: 13px;
+    font-family: monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wl-chinese {
+    color: #555;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.wl-speak {
+    background-color: rgba(21, 118, 178, 0.12);
+    color: #1576B2;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 15px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+
+.wl-speak:hover {
+    background-color: rgba(21, 118, 178, 0.24);
+}
+
+.wordlist-content > button {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 8px 28px;
+    border-radius: 40px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 16px auto 0;
+    display: block;
+    transition: all 0.2s;
+}
+
+.wordlist-content > button:hover {
+    background-color: #e55a5a;
+}
+
+/* 轻提示 */
+.toast {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s;
+    z-index: 2000;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}

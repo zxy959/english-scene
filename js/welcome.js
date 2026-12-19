@@ -23,10 +23,3 @@ if (startBtn) {
         window.location.href = 'pages/select.html';
     });
 }
-
-const favEntryBtn = document.getElementById('favEntryBtn');
-if (favEntryBtn) {
-    favEntryBtn.addEventListener('click', () => {
-        window.location.href = 'pages/favorites.html';
-    });
-}

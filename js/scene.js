@@ -1,6 +1,8 @@
 // ========== 场景详情页：圆点热区（原版样式）+ 发音 + 收藏 ==========
 const urlParams = new URLSearchParams(window.location.search);
 const sceneId = urlParams.get('id');
+// 从随机入口进入时带 from=random，返回按钮据此回首页；普通进入回选择页
+const fromRandom = urlParams.get('from') === 'random';
 let currentScene = null;
 let currentHotspot = null;
 
@@ -24,8 +26,11 @@ document.addEventListener('DOMContentLoaded', () => {
         alert('数据加载失败');
     });
 
-    document.getElementById('backToSelectBtn').addEventListener('click', () => {
-        window.location.href = 'select.html';
+    const backBtn = document.getElementById('backToSelectBtn');
+    // 随机进入时，返回按钮文案改为"返回首页"，与跳转目标一致
+    if (fromRandom) backBtn.textContent = '← 返回首页';
+    backBtn.addEventListener('click', () => {
+        window.location.href = fromRandom ? '../index.html' : 'select.html';
     });
     document.getElementById('favBtn').addEventListener('click', () => {
         window.location.href = 'favorites.html';

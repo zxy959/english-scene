@@ -34,7 +34,8 @@ if (randomBtn) {
             .then(scenes => {
                 if (scenes && scenes.length) {
                     const pick = scenes[Math.floor(Math.random() * scenes.length)];
-                    window.location.href = 'pages/scene.html?id=' + encodeURIComponent(pick.id);
+                    // 带 from=random 标记，场景页据此让"返回"回到首页
+                    window.location.href = 'pages/scene.html?id=' + encodeURIComponent(pick.id) + '&from=random';
                 } else {
                     randomBtn.disabled = false;
                 }

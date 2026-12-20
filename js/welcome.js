@@ -23,3 +23,22 @@ if (startBtn) {
         window.location.href = 'pages/select.html';
     });
 }
+
+// 随机按钮：随机取一个场景，直接跳到该场景学习页
+const randomBtn = document.getElementById('randomBtn');
+if (randomBtn) {
+    randomBtn.addEventListener('click', () => {
+        randomBtn.disabled = true;
+        fetch('data/scenes.json')
+            .then(r => r.json())
+            .then(scenes => {
+                if (scenes && scenes.length) {
+                    const pick = scenes[Math.floor(Math.random() * scenes.length)];
+                    window.location.href = 'pages/scene.html?id=' + encodeURIComponent(pick.id);
+                } else {
+                    randomBtn.disabled = false;
+                }
+            })
+            .catch(() => { randomBtn.disabled = false; });
+    });
+}

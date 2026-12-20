@@ -1338,8 +1338,8 @@
         "sentenceCn": "地球仪上显示所有大洲。"
       },
       {
-        "x": 0.525,
-        "y": 0.525,
+        "x": 0.522,
+        "y": 0.5833,
         "radius": 0.035,
         "word": "teacher's desk",
         "phonetic": "/ˈtiːtʃərz desk/",
@@ -1348,8 +1348,8 @@
         "sentenceCn": "讲台上放着一些书。"
       },
       {
-        "x": 0.35,
-        "y": 0.671,
+        "x": 0.5448,
+        "y": 0.9566,
         "radius": 0.035,
         "word": "desk",
         "phonetic": "/desk/",
@@ -1368,8 +1368,8 @@
         "sentenceCn": "请坐在椅子上。"
       },
       {
-        "x": 0.735,
-        "y": 0.765,
+        "x": 0.7449,
+        "y": 0.8171,
         "radius": 0.035,
         "word": "backpack",
         "phonetic": "/ˈbækpæk/",
@@ -1388,8 +1388,8 @@
         "sentenceCn": "我的铅笔在铅笔盒里。"
       },
       {
-        "x": 0.28,
-        "y": 0.671,
+        "x": 0.7264,
+        "y": 0.9647,
         "radius": 0.035,
         "word": "book",
         "phonetic": "/bʊk/",
@@ -1408,8 +1408,8 @@
         "sentenceCn": "我用铅笔做笔记。"
       },
       {
-        "x": 0.05,
-        "y": 0.3,
+        "x": 0.0228,
+        "y": 0.3657,
         "radius": 0.035,
         "word": "window",
         "phonetic": "/ˈwɪndoʊ/",
@@ -1446,155 +1446,16 @@
         "chinese": "盆栽",
         "sentence": "A small potted plant sits on the shelf.",
         "sentenceCn": "书架上放着一盆小盆栽。"
-      }
-    ]
-  },
-  {
-    "id": "library",
-    "name": "图书馆",
-    "icon": "📚",
-    "type": "scene",
-    "imageName": "library",
-    "hotspots": [
-      {
-        "x": 0.305,
-        "y": 0.425,
-        "radius": 0.035,
-        "word": "bookshelf",
-        "phonetic": "/ˈbʊkʃelf/",
-        "chinese": "书架",
-        "sentence": "The bookshelf is filled with books.",
-        "sentenceCn": "书架上摆满了书。"
       },
       {
-        "x": 0.47,
-        "y": 0.695,
+        "x": 0.1174,
+        "y": 0.2054,
         "radius": 0.035,
-        "word": "reading table",
-        "phonetic": "/ˈriːdɪŋ ˈteɪbl/",
-        "chinese": "阅览桌",
-        "sentence": "People read books at the reading table.",
-        "sentenceCn": "人们在阅览桌旁看书。"
-      },
-      {
-        "x": 0.255,
-        "y": 0.525,
-        "radius": 0.035,
-        "word": "desk lamp",
-        "phonetic": "/desk læmp/",
-        "chinese": "台灯",
-        "sentence": "I turn on the desk lamp to read.",
-        "sentenceCn": "我打开台灯看书。"
-      },
-      {
-        "x": 0.458,
-        "y": 0.7,
-        "radius": 0.035,
-        "word": "open book",
-        "phonetic": "/ˈoʊpən bʊk/",
-        "chinese": "翻开的书",
-        "sentence": "An open book lies on the table.",
-        "sentenceCn": "桌上摊开着一本书。"
-      },
-      {
-        "x": 0.61,
-        "y": 0.665,
-        "radius": 0.035,
-        "word": "stack of books",
-        "phonetic": "/stæk əv bʊks/",
-        "chinese": "一摞书",
-        "sentence": "A stack of books is on the desk.",
-        "sentenceCn": "桌上放着一摞书。"
-      },
-      {
-        "x": 0.54,
-        "y": 0.53,
-        "radius": 0.035,
-        "word": "information desk",
-        "phonetic": "/ˌɪnfərˈmeɪʃn desk/",
-        "chinese": "服务台",
-        "sentence": "Ask the librarian at the information desk.",
-        "sentenceCn": "去服务台问图书管理员。"
-      },
-      {
-        "x": 0.54,
-        "y": 0.477,
-        "radius": 0.035,
-        "word": "laptop",
-        "phonetic": "/ˈlæptɑːp/",
-        "chinese": "笔记本电脑",
-        "sentence": "A laptop sits on the counter.",
-        "sentenceCn": "柜台上放着一台笔记本电脑。"
-      },
-      {
-        "x": 0.72,
-        "y": 0.615,
-        "radius": 0.035,
-        "word": "globe",
-        "phonetic": "/ɡloʊb/",
-        "chinese": "地球仪",
-        "sentence": "The globe shows the whole world.",
-        "sentenceCn": "地球仪展示了整个世界。"
-      },
-      {
-        "x": 0.53,
-        "y": 0.2,
-        "radius": 0.035,
-        "word": "clock",
-        "phonetic": "/klɑːk/",
-        "chinese": "时钟",
-        "sentence": "The clock on the wall tells the time.",
-        "sentenceCn": "墙上的时钟显示时间。"
-      },
-      {
-        "x": 0.095,
-        "y": 0.56,
-        "radius": 0.035,
-        "word": "potted plant",
-        "phonetic": "/ˈpɑːtɪd plænt/",
-        "chinese": "盆栽",
-        "sentence": "A potted plant stands near the window.",
-        "sentenceCn": "窗边放着一盆盆栽。"
-      },
-      {
-        "x": 0.347,
-        "y": 0.65,
-        "radius": 0.035,
-        "word": "small pot",
-        "phonetic": "/smɔːl pɑːt/",
-        "chinese": "小盆栽",
-        "sentence": "There is a small pot on the table.",
-        "sentenceCn": "桌上有一个小盆栽。"
-      },
-      {
-        "x": 0.845,
-        "y": 0.59,
-        "radius": 0.035,
-        "word": "lamp",
-        "phonetic": "/læmp/",
-        "chinese": "灯",
-        "sentence": "The lamp gives light for reading.",
-        "sentenceCn": "这盏灯提供阅读用的光。"
-      },
-      {
-        "x": 0.305,
-        "y": 0.87,
-        "radius": 0.035,
-        "word": "chair",
-        "phonetic": "/tʃer/",
-        "chinese": "椅子",
-        "sentence": "Please take a chair and sit down.",
-        "sentenceCn": "请拿把椅子坐下。"
-      },
-      {
-        "x": 0.06,
-        "y": 0.33,
-        "radius": 0.035,
-        "word": "window",
-        "phonetic": "/ˈwɪndoʊ/",
-        "chinese": "窗户",
-        "sentence": "Sunlight comes through the window.",
-        "sentenceCn": "阳光透过窗户照进来。"
+        "word": "curtain",
+        "phonetic": "/ˈkɜːrtn/",
+        "chinese": "窗帘",
+        "sentence": "I open the curtain to let the sunlight in.",
+        "sentenceCn": "我拉开窗帘让阳光照进来。"
       }
     ]
   },
@@ -1606,8 +1467,8 @@
     "imageName": "hospital",
     "hotspots": [
       {
-        "x": 0.47,
-        "y": 0.66,
+        "x": 0.484,
+        "y": 0.7674,
         "radius": 0.035,
         "word": "hospital bed",
         "phonetic": "/ˈhɒspɪtl bed/",
@@ -1626,8 +1487,8 @@
         "sentenceCn": "我把头靠在枕头上。"
       },
       {
-        "x": 0.61,
-        "y": 0.52,
+        "x": 0.6144,
+        "y": 0.3501,
         "radius": 0.035,
         "word": "IV stand",
         "phonetic": "/ˌaɪ ˈviː stænd/",
@@ -1744,274 +1605,6 @@
         "chinese": "纸巾",
         "sentence": "There are tissues on the table.",
         "sentenceCn": "桌上放着纸巾。"
-      }
-    ]
-  },
-  {
-    "id": "gym",
-    "name": "健身房",
-    "icon": "🏋️",
-    "type": "scene",
-    "imageName": "gym",
-    "hotspots": [
-      {
-        "x": 0.135,
-        "y": 0.41,
-        "radius": 0.035,
-        "word": "punching bag",
-        "phonetic": "/ˈpʌntʃɪŋ bæɡ/",
-        "chinese": "沙袋",
-        "sentence": "Punching the bag is a great workout.",
-        "sentenceCn": "打沙袋是很棒的锻炼。"
-      },
-      {
-        "x": 0.095,
-        "y": 0.66,
-        "radius": 0.035,
-        "word": "exercise ball",
-        "phonetic": "/ˈeksəsaɪz bɔːl/",
-        "chinese": "健身球",
-        "sentence": "You can sit on the exercise ball.",
-        "sentenceCn": "你可以坐在健身球上。"
-      },
-      {
-        "x": 0.29,
-        "y": 0.55,
-        "radius": 0.035,
-        "word": "treadmill",
-        "phonetic": "/ˈtredmɪl/",
-        "chinese": "跑步机",
-        "sentence": "I run on the treadmill at the gym.",
-        "sentenceCn": "我在健身房跑步机上跑步。"
-      },
-      {
-        "x": 0.42,
-        "y": 0.55,
-        "radius": 0.035,
-        "word": "rowing machine",
-        "phonetic": "/ˈrəʊɪŋ məˈʃiːn/",
-        "chinese": "划船机",
-        "sentence": "The rowing machine works the whole body.",
-        "sentenceCn": "划船机能锻炼全身。"
-      },
-      {
-        "x": 0.56,
-        "y": 0.49,
-        "radius": 0.035,
-        "word": "elliptical",
-        "phonetic": "/ɪˈlɪptɪkl/",
-        "chinese": "椭圆机",
-        "sentence": "The elliptical is easy on the knees.",
-        "sentenceCn": "椭圆机对膝盖很友好。"
-      },
-      {
-        "x": 0.73,
-        "y": 0.49,
-        "radius": 0.035,
-        "word": "dumbbell",
-        "phonetic": "/ˈdʌmbel/",
-        "chinese": "哑铃",
-        "sentence": "I lift a small dumbbell to start.",
-        "sentenceCn": "我从举起小哑铃开始。"
-      },
-      {
-        "x": 0.71,
-        "y": 0.61,
-        "radius": 0.035,
-        "word": "barbell",
-        "phonetic": "/ˈbɑːbel/",
-        "chinese": "杠铃",
-        "sentence": "She lifts the barbell with good form.",
-        "sentenceCn": "她姿势标准地举起杠铃。"
-      },
-      {
-        "x": 0.78,
-        "y": 0.78,
-        "radius": 0.035,
-        "word": "weight bench",
-        "phonetic": "/weɪt bentʃ/",
-        "chinese": "卧推凳",
-        "sentence": "You can rest on the weight bench.",
-        "sentenceCn": "你可以在卧推凳上休息。"
-      },
-      {
-        "x": 0.92,
-        "y": 0.47,
-        "radius": 0.035,
-        "word": "weight machine",
-        "phonetic": "/weɪt məˈʃiːn/",
-        "chinese": "力量训练器",
-        "sentence": "The weight machine builds muscle.",
-        "sentenceCn": "力量训练器能锻炼肌肉。"
-      },
-      {
-        "x": 0.19,
-        "y": 0.79,
-        "radius": 0.035,
-        "word": "yoga mat",
-        "phonetic": "/ˈjəʊɡə mæt/",
-        "chinese": "瑜伽垫",
-        "sentence": "I roll out the yoga mat before class.",
-        "sentenceCn": "上课前我铺开瑜伽垫。"
-      },
-      {
-        "x": 0.29,
-        "y": 0.8,
-        "radius": 0.035,
-        "word": "water bottle",
-        "phonetic": "/ˈwɔːtə ˈbɒtl/",
-        "chinese": "水瓶",
-        "sentence": "I drink from my water bottle after exercise.",
-        "sentenceCn": "运动后我用水瓶喝水。"
-      },
-      {
-        "x": 0.35,
-        "y": 0.84,
-        "radius": 0.035,
-        "word": "towel",
-        "phonetic": "/ˈtaʊəl/",
-        "chinese": "毛巾",
-        "sentence": "I wipe sweat with a clean towel.",
-        "sentenceCn": "我用干净的毛巾擦汗。"
-      },
-      {
-        "x": 0.51,
-        "y": 0.8,
-        "radius": 0.035,
-        "word": "gym mat",
-        "phonetic": "/dʒɪm mæt/",
-        "chinese": "体操垫",
-        "sentence": "The gym mat is soft.",
-        "sentenceCn": "体操垫很柔软。"
-      }
-    ]
-  },
-  {
-    "id": "classroom2",
-    "name": "教室2",
-    "icon": "🏫",
-    "type": "scene",
-    "imageName": "classroom2",
-    "hotspots": [
-      {
-        "x": 0.14,
-        "y": 0.23,
-        "radius": 0.035,
-        "word": "window",
-        "phonetic": "/ˈwɪndoʊ/",
-        "chinese": "窗户",
-        "sentence": "Sunlight comes through the big window.",
-        "sentenceCn": "阳光透过大窗户照进来。"
-      },
-      {
-        "x": 0.465,
-        "y": 0.205,
-        "radius": 0.035,
-        "word": "clock",
-        "phonetic": "/klɒk/",
-        "chinese": "时钟",
-        "sentence": "The clock on the wall says nine.",
-        "sentenceCn": "墙上的时钟指向九点。"
-      },
-      {
-        "x": 0.75,
-        "y": 0.3,
-        "radius": 0.035,
-        "word": "whiteboard",
-        "phonetic": "/ˈwaɪtbɔːrd/",
-        "chinese": "白板",
-        "sentence": "The teacher writes on the whiteboard.",
-        "sentenceCn": "老师在白板上写字。"
-      },
-      {
-        "x": 0.52,
-        "y": 0.36,
-        "radius": 0.035,
-        "word": "bookshelf",
-        "phonetic": "/ˈbʊkʃelf/",
-        "chinese": "书架",
-        "sentence": "There are many books on the bookshelf.",
-        "sentenceCn": "书架上有很多书。"
-      },
-      {
-        "x": 0.552,
-        "y": 0.27,
-        "radius": 0.035,
-        "word": "book",
-        "phonetic": "/bʊk/",
-        "chinese": "书",
-        "sentence": "She is reading a book at her desk.",
-        "sentenceCn": "她正在书桌旁看书。"
-      },
-      {
-        "x": 0.52,
-        "y": 0.445,
-        "radius": 0.035,
-        "word": "teacher's desk",
-        "phonetic": "/ˈtiːtʃərz desk/",
-        "chinese": "讲台",
-        "sentence": "The teacher's desk is in front of the class.",
-        "sentenceCn": "讲台在教室前面。"
-      },
-      {
-        "x": 0.55,
-        "y": 0.565,
-        "radius": 0.035,
-        "word": "desk",
-        "phonetic": "/desk/",
-        "chinese": "课桌",
-        "sentence": "Every student has their own desk.",
-        "sentenceCn": "每个学生都有自己的课桌。"
-      },
-      {
-        "x": 0.48,
-        "y": 0.61,
-        "radius": 0.035,
-        "word": "chair",
-        "phonetic": "/tʃeə(r)/",
-        "chinese": "椅子",
-        "sentence": "Please sit down on your chair.",
-        "sentenceCn": "请坐在你的椅子上。"
-      },
-      {
-        "x": 0.63,
-        "y": 0.445,
-        "radius": 0.035,
-        "word": "backpack",
-        "phonetic": "/ˈbækpæk/",
-        "chinese": "书包",
-        "sentence": "Her backpack is under the desk.",
-        "sentenceCn": "她的书包在桌子下面。"
-      },
-      {
-        "x": 0.965,
-        "y": 0.075,
-        "radius": 0.035,
-        "word": "projector",
-        "phonetic": "/prəˈdʒektə(r)/",
-        "chinese": "投影仪",
-        "sentence": "The projector is on the ceiling.",
-        "sentenceCn": "投影仪装在天花板上。"
-      },
-      {
-        "x": 0.8,
-        "y": 0.145,
-        "radius": 0.035,
-        "word": "speaker",
-        "phonetic": "/ˈspiːkə(r)/",
-        "chinese": "音箱",
-        "sentence": "The speaker is mounted on the wall.",
-        "sentenceCn": "音箱安装在墙上。"
-      },
-      {
-        "x": 0.3,
-        "y": 0.42,
-        "radius": 0.035,
-        "word": "cabinet",
-        "phonetic": "/ˈkæbɪnət/",
-        "chinese": "储物柜",
-        "sentence": "We keep supplies in the cabinet.",
-        "sentenceCn": "我们把用品放在储物柜里。"
       }
     ]
   },
@@ -3891,18 +3484,8 @@
     "imageName": "bodyparts",
     "hotspots": [
       {
-        "x": 0.235,
-        "y": 0.17,
-        "radius": 0.035,
-        "word": "hair",
-        "phonetic": "/heə/",
-        "chinese": "头发",
-        "sentence": "I brush my hair every morning.",
-        "sentenceCn": "我每天早上梳头。"
-      },
-      {
-        "x": 0.235,
-        "y": 0.29,
+        "x": 0.2611,
+        "y": 0.1722,
         "radius": 0.035,
         "word": "head",
         "phonetic": "/hed/",
@@ -3911,8 +3494,18 @@
         "sentenceCn": "头是圆的。"
       },
       {
-        "x": 0.235,
-        "y": 0.43,
+        "x": 0.2589,
+        "y": 0.3067,
+        "radius": 0.035,
+        "word": "hair",
+        "phonetic": "/heə/",
+        "chinese": "头发",
+        "sentence": "I brush my hair every morning.",
+        "sentenceCn": "我每天早上梳头。"
+      },
+      {
+        "x": 0.2567,
+        "y": 0.4389,
         "radius": 0.035,
         "word": "eye",
         "phonetic": "/aɪ/",
@@ -3921,8 +3514,8 @@
         "sentenceCn": "我用眼睛看东西。"
       },
       {
-        "x": 0.235,
-        "y": 0.57,
+        "x": 0.2589,
+        "y": 0.5733,
         "radius": 0.035,
         "word": "ear",
         "phonetic": "/ɪə/",
@@ -3931,8 +3524,8 @@
         "sentenceCn": "我用耳朵听声音。"
       },
       {
-        "x": 0.235,
-        "y": 0.71,
+        "x": 0.2611,
+        "y": 0.7122,
         "radius": 0.035,
         "word": "nose",
         "phonetic": "/nəʊz/",
@@ -3941,8 +3534,8 @@
         "sentenceCn": "鼻子闻花香。"
       },
       {
-        "x": 0.235,
-        "y": 0.84,
+        "x": 0.2589,
+        "y": 0.8444,
         "radius": 0.035,
         "word": "mouth",
         "phonetic": "/maʊθ/",
@@ -3951,8 +3544,8 @@
         "sentenceCn": "我用嘴微笑。"
       },
       {
-        "x": 0.765,
-        "y": 0.17,
+        "x": 0.7567,
+        "y": 0.1733,
         "radius": 0.035,
         "word": "neck",
         "phonetic": "/nek/",
@@ -3961,8 +3554,8 @@
         "sentenceCn": "脖子支撑着头。"
       },
       {
-        "x": 0.765,
-        "y": 0.3,
+        "x": 0.7544,
+        "y": 0.3011,
         "radius": 0.035,
         "word": "arm",
         "phonetic": "/ɑːm/",
@@ -3971,8 +3564,8 @@
         "sentenceCn": "我举手提问。"
       },
       {
-        "x": 0.765,
-        "y": 0.44,
+        "x": 0.7522,
+        "y": 0.4456,
         "radius": 0.035,
         "word": "hand",
         "phonetic": "/hænd/",
@@ -3981,8 +3574,8 @@
         "sentenceCn": "我挥手打招呼。"
       },
       {
-        "x": 0.765,
-        "y": 0.57,
+        "x": 0.7567,
+        "y": 0.5722,
         "radius": 0.035,
         "word": "heart",
         "phonetic": "/hɑːt/",
@@ -3991,8 +3584,8 @@
         "sentenceCn": "心脏跳得很快。"
       },
       {
-        "x": 0.765,
-        "y": 0.71,
+        "x": 0.7544,
+        "y": 0.7033,
         "radius": 0.035,
         "word": "leg",
         "phonetic": "/leɡ/",
@@ -4001,8 +3594,8 @@
         "sentenceCn": "腿很强壮。"
       },
       {
-        "x": 0.765,
-        "y": 0.84,
+        "x": 0.7578,
+        "y": 0.8444,
         "radius": 0.035,
         "word": "foot",
         "phonetic": "/fʊt/",
@@ -4119,8 +3712,8 @@
     "imageName": "clothes",
     "hotspots": [
       {
-        "x": 0.16,
-        "y": 0.19,
+        "x": 0.1589,
+        "y": 0.203,
         "radius": 0.035,
         "word": "T-shirt",
         "phonetic": "/ˈtiː ʃɜːt/",
@@ -4129,8 +3722,8 @@
         "sentenceCn": "我穿一件蓝色T恤。"
       },
       {
-        "x": 0.38,
-        "y": 0.19,
+        "x": 0.3881,
+        "y": 0.203,
         "radius": 0.035,
         "word": "dress",
         "phonetic": "/dres/",
@@ -4139,8 +3732,8 @@
         "sentenceCn": "她穿一条粉色连衣裙。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.6169,
+        "y": 0.203,
         "radius": 0.035,
         "word": "sweater",
         "phonetic": "/ˈswetə/",
@@ -4149,8 +3742,8 @@
         "sentenceCn": "我穿上一件暖和的毛衣。"
       },
       {
-        "x": 0.86,
-        "y": 0.19,
+        "x": 0.8459,
+        "y": 0.203,
         "radius": 0.035,
         "word": "jacket",
         "phonetic": "/ˈdʒækɪt/",
@@ -4159,8 +3752,8 @@
         "sentenceCn": "这件绿夹克有拉链。"
       },
       {
-        "x": 0.16,
-        "y": 0.49,
+        "x": 0.1589,
+        "y": 0.5066,
         "radius": 0.035,
         "word": "pants",
         "phonetic": "/pænts/",
@@ -4169,8 +3762,8 @@
         "sentenceCn": "这条裤子很舒服。"
       },
       {
-        "x": 0.38,
-        "y": 0.49,
+        "x": 0.3881,
+        "y": 0.5066,
         "radius": 0.035,
         "word": "shorts",
         "phonetic": "/ʃɔːts/",
@@ -4179,8 +3772,8 @@
         "sentenceCn": "他夏天穿短裤。"
       },
       {
-        "x": 0.62,
-        "y": 0.49,
+        "x": 0.6169,
+        "y": 0.5066,
         "radius": 0.035,
         "word": "skirt",
         "phonetic": "/skɜːt/",
@@ -4189,8 +3782,8 @@
         "sentenceCn": "这条紫色裙子是新的。"
       },
       {
-        "x": 0.86,
-        "y": 0.49,
+        "x": 0.8459,
+        "y": 0.5066,
         "radius": 0.035,
         "word": "socks",
         "phonetic": "/sɒks/",
@@ -4199,8 +3792,8 @@
         "sentenceCn": "我每天穿干净的袜子。"
       },
       {
-        "x": 0.16,
-        "y": 0.8,
+        "x": 0.1589,
+        "y": 0.809,
         "radius": 0.035,
         "word": "shoes",
         "phonetic": "/ʃuːz/",
@@ -4209,8 +3802,8 @@
         "sentenceCn": "这双红鞋很合脚。"
       },
       {
-        "x": 0.38,
-        "y": 0.8,
+        "x": 0.3881,
+        "y": 0.809,
         "radius": 0.035,
         "word": "hat",
         "phonetic": "/hæt/",
@@ -4219,8 +3812,8 @@
         "sentenceCn": "她戴一顶蓝色帽子。"
       },
       {
-        "x": 0.62,
-        "y": 0.8,
+        "x": 0.6169,
+        "y": 0.809,
         "radius": 0.035,
         "word": "scarf",
         "phonetic": "/skɑːf/",
@@ -4229,8 +3822,8 @@
         "sentenceCn": "冬天我围上围巾。"
       },
       {
-        "x": 0.86,
-        "y": 0.8,
+        "x": 0.8459,
+        "y": 0.809,
         "radius": 0.035,
         "word": "gloves",
         "phonetic": "/ɡlʌvz/",
@@ -4248,8 +3841,8 @@
     "imageName": "furniture",
     "hotspots": [
       {
-        "x": 0.16,
-        "y": 0.19,
+        "x": 0.1626,
+        "y": 0.1817,
         "radius": 0.035,
         "word": "sofa",
         "phonetic": "/ˈsəʊfə/",
@@ -4258,8 +3851,8 @@
         "sentenceCn": "我在柔软的沙发上休息。"
       },
       {
-        "x": 0.38,
-        "y": 0.19,
+        "x": 0.4046,
+        "y": 0.1869,
         "radius": 0.035,
         "word": "bed",
         "phonetic": "/bed/",
@@ -4268,8 +3861,8 @@
         "sentenceCn": "床上有干净的床单。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.6356,
+        "y": 0.1615,
         "radius": 0.035,
         "word": "dining table",
         "phonetic": "/ˈdaɪnɪŋ ˈteɪbl/",
@@ -4278,8 +3871,8 @@
         "sentenceCn": "我们在餐桌上吃饭。"
       },
       {
-        "x": 0.86,
-        "y": 0.19,
+        "x": 0.8606,
+        "y": 0.1846,
         "radius": 0.035,
         "word": "chair",
         "phonetic": "/tʃeə/",
@@ -4288,8 +3881,8 @@
         "sentenceCn": "请坐。"
       },
       {
-        "x": 0.16,
-        "y": 0.49,
+        "x": 0.1512,
+        "y": 0.5017,
         "radius": 0.035,
         "word": "wardrobe",
         "phonetic": "/ˈwɔːdrəʊb/",
@@ -4298,8 +3891,8 @@
         "sentenceCn": "我把衣服收在衣柜里。"
       },
       {
-        "x": 0.38,
-        "y": 0.49,
+        "x": 0.3932,
+        "y": 0.5041,
         "radius": 0.035,
         "word": "bookshelf",
         "phonetic": "/ˈbʊkʃelf/",
@@ -4308,8 +3901,8 @@
         "sentenceCn": "书架上摆满了书。"
       },
       {
-        "x": 0.62,
-        "y": 0.49,
+        "x": 0.6356,
+        "y": 0.5093,
         "radius": 0.035,
         "word": "desk",
         "phonetic": "/desk/",
@@ -4318,8 +3911,8 @@
         "sentenceCn": "我在书桌上学习。"
       },
       {
-        "x": 0.86,
-        "y": 0.49,
+        "x": 0.853,
+        "y": 0.5174,
         "radius": 0.035,
         "word": "dresser",
         "phonetic": "/ˈdresə/",
@@ -4328,8 +3921,8 @@
         "sentenceCn": "抽屉柜有三个抽屉。"
       },
       {
-        "x": 0.16,
-        "y": 0.8,
+        "x": 0.1609,
+        "y": 0.8125,
         "radius": 0.035,
         "word": "coffee table",
         "phonetic": "/ˈkɒfi ˈteɪbl/",
@@ -4338,8 +3931,8 @@
         "sentenceCn": "茶几上放着杯子。"
       },
       {
-        "x": 0.38,
-        "y": 0.8,
+        "x": 0.3915,
+        "y": 0.8177,
         "radius": 0.035,
         "word": "nightstand",
         "phonetic": "/ˈnaɪtstænd/",
@@ -4348,8 +3941,8 @@
         "sentenceCn": "台灯在床头柜上。"
       },
       {
-        "x": 0.62,
-        "y": 0.8,
+        "x": 0.6334,
+        "y": 0.831,
         "radius": 0.035,
         "word": "stool",
         "phonetic": "/stuːl/",
@@ -4358,8 +3951,8 @@
         "sentenceCn": "我坐在木凳上。"
       },
       {
-        "x": 0.86,
-        "y": 0.8,
+        "x": 0.8585,
+        "y": 0.8125,
         "radius": 0.035,
         "word": "cabinet",
         "phonetic": "/ˈkæbɪnət/",
@@ -4377,8 +3970,8 @@
     "imageName": "drinks",
     "hotspots": [
       {
-        "x": 0.16,
-        "y": 0.19,
+        "x": 0.155,
+        "y": 0.2,
         "radius": 0.035,
         "word": "water",
         "phonetic": "/ˈwɔːtə/",
@@ -4387,8 +3980,8 @@
         "sentenceCn": "我喝一杯水。"
       },
       {
-        "x": 0.38,
-        "y": 0.19,
+        "x": 0.385,
+        "y": 0.2,
         "radius": 0.035,
         "word": "coffee",
         "phonetic": "/ˈkɒfi/",
@@ -4397,8 +3990,8 @@
         "sentenceCn": "我需要一杯咖啡。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.615,
+        "y": 0.2,
         "radius": 0.035,
         "word": "tea",
         "phonetic": "/tiː/",
@@ -4407,8 +4000,8 @@
         "sentenceCn": "她喜欢温热的茶。"
       },
       {
-        "x": 0.86,
-        "y": 0.19,
+        "x": 0.845,
+        "y": 0.2,
         "radius": 0.035,
         "word": "orange juice",
         "phonetic": "/ˈɒrɪndʒ dʒuːs/",
@@ -4417,8 +4010,8 @@
         "sentenceCn": "我早餐喝橙汁。"
       },
       {
-        "x": 0.16,
-        "y": 0.49,
+        "x": 0.155,
+        "y": 0.51,
         "radius": 0.035,
         "word": "milk",
         "phonetic": "/mɪlk/",
@@ -4427,8 +4020,8 @@
         "sentenceCn": "我每天早上喝牛奶。"
       },
       {
-        "x": 0.38,
-        "y": 0.49,
+        "x": 0.385,
+        "y": 0.51,
         "radius": 0.035,
         "word": "soda",
         "phonetic": "/ˈsəʊdə/",
@@ -4437,8 +4030,8 @@
         "sentenceCn": "汽水有气泡。"
       },
       {
-        "x": 0.62,
-        "y": 0.49,
+        "x": 0.615,
+        "y": 0.51,
         "radius": 0.035,
         "word": "lemonade",
         "phonetic": "/ˌleməˈneɪd/",
@@ -4447,8 +4040,8 @@
         "sentenceCn": "柠檬水夏天喝很清爽。"
       },
       {
-        "x": 0.86,
-        "y": 0.49,
+        "x": 0.845,
+        "y": 0.51,
         "radius": 0.035,
         "word": "hot chocolate",
         "phonetic": "/hɒt ˈtʃɒklət/",
@@ -4457,8 +4050,8 @@
         "sentenceCn": "热巧克力又甜又暖。"
       },
       {
-        "x": 0.16,
-        "y": 0.8,
+        "x": 0.155,
+        "y": 0.805,
         "radius": 0.035,
         "word": "iced tea",
         "phonetic": "/aɪst tiː/",
@@ -4467,8 +4060,8 @@
         "sentenceCn": "夏天我点冰茶。"
       },
       {
-        "x": 0.38,
-        "y": 0.8,
+        "x": 0.385,
+        "y": 0.805,
         "radius": 0.035,
         "word": "coconut drink",
         "phonetic": "/ˈkəʊkənʌt drɪŋk/",
@@ -4477,8 +4070,8 @@
         "sentenceCn": "椰子饮品很热带风味。"
       },
       {
-        "x": 0.62,
-        "y": 0.8,
+        "x": 0.615,
+        "y": 0.805,
         "radius": 0.035,
         "word": "smoothie",
         "phonetic": "/ˈsmuːði/",
@@ -4487,8 +4080,8 @@
         "sentenceCn": "我做一杯水果果昔。"
       },
       {
-        "x": 0.86,
-        "y": 0.8,
+        "x": 0.845,
+        "y": 0.805,
         "radius": 0.035,
         "word": "wine",
         "phonetic": "/waɪn/",
@@ -4507,7 +4100,7 @@
     "hotspots": [
       {
         "x": 0.17,
-        "y": 0.22,
+        "y": 0.23,
         "radius": 0.035,
         "word": "rose",
         "phonetic": "/rəʊz/",
@@ -4516,8 +4109,8 @@
         "sentenceCn": "我送她一朵红玫瑰。"
       },
       {
-        "x": 0.38,
-        "y": 0.22,
+        "x": 0.39,
+        "y": 0.23,
         "radius": 0.035,
         "word": "sunflower",
         "phonetic": "/ˈsʌnflaʊə/",
@@ -4526,8 +4119,8 @@
         "sentenceCn": "向日葵朝着太阳。"
       },
       {
-        "x": 0.62,
-        "y": 0.22,
+        "x": 0.61,
+        "y": 0.23,
         "radius": 0.035,
         "word": "lily",
         "phonetic": "/ˈlɪli/",
@@ -4536,8 +4129,8 @@
         "sentenceCn": "白百合闻起来很香。"
       },
       {
-        "x": 0.85,
-        "y": 0.22,
+        "x": 0.83,
+        "y": 0.23,
         "radius": 0.035,
         "word": "tulip",
         "phonetic": "/ˈtjuːlɪp/",
@@ -4556,7 +4149,7 @@
         "sentenceCn": "草地上长着一朵小雏菊。"
       },
       {
-        "x": 0.38,
+        "x": 0.39,
         "y": 0.51,
         "radius": 0.035,
         "word": "carnation",
@@ -4566,7 +4159,7 @@
         "sentenceCn": "母亲节我送妈妈康乃馨。"
       },
       {
-        "x": 0.62,
+        "x": 0.61,
         "y": 0.51,
         "radius": 0.035,
         "word": "orchid",
@@ -4576,7 +4169,7 @@
         "sentenceCn": "这朵紫色兰花很优雅。"
       },
       {
-        "x": 0.85,
+        "x": 0.83,
         "y": 0.51,
         "radius": 0.035,
         "word": "lotus",
@@ -4587,7 +4180,7 @@
       },
       {
         "x": 0.17,
-        "y": 0.79,
+        "y": 0.78,
         "radius": 0.035,
         "word": "jasmine",
         "phonetic": "/ˈdʒæzmɪn/",
@@ -4596,8 +4189,8 @@
         "sentenceCn": "茉莉花茶很香。"
       },
       {
-        "x": 0.38,
-        "y": 0.79,
+        "x": 0.39,
+        "y": 0.78,
         "radius": 0.035,
         "word": "lavender",
         "phonetic": "/ˈlævəndə/",
@@ -4606,8 +4199,8 @@
         "sentenceCn": "薰衣草有安神的味道。"
       },
       {
-        "x": 0.62,
-        "y": 0.79,
+        "x": 0.61,
+        "y": 0.78,
         "radius": 0.035,
         "word": "peony",
         "phonetic": "/ˈpiːəni/",
@@ -4616,8 +4209,8 @@
         "sentenceCn": "这朵粉牡丹盛开着。"
       },
       {
-        "x": 0.85,
-        "y": 0.79,
+        "x": 0.83,
+        "y": 0.78,
         "radius": 0.035,
         "word": "chrysanthemum",
         "phonetic": "/krɪˈsænθəməm/",
@@ -4635,8 +4228,8 @@
     "imageName": "insects",
     "hotspots": [
       {
-        "x": 0.16,
-        "y": 0.19,
+        "x": 0.1533,
+        "y": 0.195,
         "radius": 0.035,
         "word": "butterfly",
         "phonetic": "/ˈbʌtəflaɪ/",
@@ -4645,8 +4238,8 @@
         "sentenceCn": "一只彩色的蝴蝶停在花上。"
       },
       {
-        "x": 0.38,
-        "y": 0.19,
+        "x": 0.397,
+        "y": 0.195,
         "radius": 0.035,
         "word": "bee",
         "phonetic": "/biː/",
@@ -4655,8 +4248,8 @@
         "sentenceCn": "蜜蜂在采蜜。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.6334,
+        "y": 0.2025,
         "radius": 0.035,
         "word": "ant",
         "phonetic": "/ænt/",
@@ -4665,8 +4258,8 @@
         "sentenceCn": "一只蚂蚁搬着面包屑。"
       },
       {
-        "x": 0.85,
-        "y": 0.19,
+        "x": 0.8585,
+        "y": 0.1973,
         "radius": 0.035,
         "word": "ladybug",
         "phonetic": "/ˈleɪdibʌɡ/",
@@ -4675,8 +4268,8 @@
         "sentenceCn": "这只瓢虫有红色斑点。"
       },
       {
-        "x": 0.16,
-        "y": 0.49,
+        "x": 0.155,
+        "y": 0.4902,
         "radius": 0.035,
         "word": "dragonfly",
         "phonetic": "/ˈdræɡənflaɪ/",
@@ -4685,8 +4278,8 @@
         "sentenceCn": "一只蜻蜓在水面上盘旋。"
       },
       {
-        "x": 0.38,
-        "y": 0.49,
+        "x": 0.397,
+        "y": 0.511,
         "radius": 0.035,
         "word": "grasshopper",
         "phonetic": "/ˈɡrɑːshɒpə/",
@@ -4695,8 +4288,8 @@
         "sentenceCn": "蚱蜢跳得很高。"
       },
       {
-        "x": 0.62,
-        "y": 0.49,
+        "x": 0.6258,
+        "y": 0.5006,
         "radius": 0.035,
         "word": "beetle",
         "phonetic": "/ˈbiːtl/",
@@ -4705,8 +4298,8 @@
         "sentenceCn": "这只甲虫有闪亮的壳。"
       },
       {
-        "x": 0.85,
-        "y": 0.49,
+        "x": 0.8623,
+        "y": 0.5058,
         "radius": 0.035,
         "word": "caterpillar",
         "phonetic": "/ˈkætəpɪlə/",
@@ -4715,8 +4308,8 @@
         "sentenceCn": "绿色的毛毛虫慢慢爬。"
       },
       {
-        "x": 0.16,
-        "y": 0.82,
+        "x": 0.1457,
+        "y": 0.8351,
         "radius": 0.035,
         "word": "cricket",
         "phonetic": "/ˈkrɪkɪt/",
@@ -4725,8 +4318,8 @@
         "sentenceCn": "蟋蟀在夜里鸣叫。"
       },
       {
-        "x": 0.38,
-        "y": 0.82,
+        "x": 0.3898,
+        "y": 0.8171,
         "radius": 0.035,
         "word": "firefly",
         "phonetic": "/ˈfaɪəflaɪ/",
@@ -4735,8 +4328,8 @@
         "sentenceCn": "萤火虫在黑暗中发光。"
       },
       {
-        "x": 0.62,
-        "y": 0.82,
+        "x": 0.6242,
+        "y": 0.809,
         "radius": 0.035,
         "word": "cicada",
         "phonetic": "/sɪˈkɑːdə/",
@@ -4745,8 +4338,8 @@
         "sentenceCn": "夏天蝉鸣很响。"
       },
       {
-        "x": 0.85,
-        "y": 0.82,
+        "x": 0.8699,
+        "y": 0.8322,
         "radius": 0.035,
         "word": "mantis",
         "phonetic": "/ˈmæntɪs/",
@@ -5022,8 +4615,8 @@
     "imageName": "appliances",
     "hotspots": [
       {
-        "x": 0.15,
-        "y": 0.19,
+        "x": 0.1450,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "refrigerator",
         "phonetic": "/rɪˈfrɪdʒəreɪtə/",
@@ -5032,8 +4625,8 @@
         "sentenceCn": "我把牛奶放在冰箱里。"
       },
       {
-        "x": 0.38,
-        "y": 0.19,
+        "x": 0.3800,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "washing machine",
         "phonetic": "/ˈwɒʃɪŋ məˈʃiːn/",
@@ -5042,8 +4635,8 @@
         "sentenceCn": "洗衣机清洗我的衣服。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.6150,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "air conditioner",
         "phonetic": "/eə kənˈdɪʃənə/",
@@ -5052,8 +4645,8 @@
         "sentenceCn": "夏天我打开空调。"
       },
       {
-        "x": 0.85,
-        "y": 0.19,
+        "x": 0.8500,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "microwave",
         "phonetic": "/ˈmaɪkrəweɪv/",
@@ -5062,8 +4655,8 @@
         "sentenceCn": "我用微波炉加热剩菜。"
       },
       {
-        "x": 0.15,
-        "y": 0.49,
+        "x": 0.1450,
+        "y": 0.5050,
         "radius": 0.035,
         "word": "television",
         "phonetic": "/ˈtelɪvɪʒn/",
@@ -5072,8 +4665,8 @@
         "sentenceCn": "我们一起看电视。"
       },
       {
-        "x": 0.38,
-        "y": 0.49,
+        "x": 0.3800,
+        "y": 0.5050,
         "radius": 0.035,
         "word": "hair dryer",
         "phonetic": "/heə ˈdraɪə/",
@@ -5082,8 +4675,8 @@
         "sentenceCn": "我用吹风机吹干头发。"
       },
       {
-        "x": 0.62,
-        "y": 0.49,
+        "x": 0.6150,
+        "y": 0.5050,
         "radius": 0.035,
         "word": "vacuum cleaner",
         "phonetic": "/ˈvækjuːm ˈkliːnə/",
@@ -5092,8 +4685,8 @@
         "sentenceCn": "她用吸尘器清洁地板。"
       },
       {
-        "x": 0.85,
-        "y": 0.49,
+        "x": 0.8500,
+        "y": 0.5050,
         "radius": 0.035,
         "word": "dishwasher",
         "phonetic": "/ˈdɪʃwɒʃə/",
@@ -5102,8 +4695,8 @@
         "sentenceCn": "洗碗机清洗碗碟。"
       },
       {
-        "x": 0.15,
-        "y": 0.81,
+        "x": 0.1450,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "electric fan",
         "phonetic": "/ɪˈlektrɪk fæn/",
@@ -5112,8 +4705,8 @@
         "sentenceCn": "电风扇让我保持凉爽。"
       },
       {
-        "x": 0.38,
-        "y": 0.81,
+        "x": 0.3800,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "rice cooker",
         "phonetic": "/raɪs ˈkʊkə/",
@@ -5122,8 +4715,8 @@
         "sentenceCn": "我用电饭煲煮饭。"
       },
       {
-        "x": 0.62,
-        "y": 0.81,
+        "x": 0.6150,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "blender",
         "phonetic": "/ˈblendə/",
@@ -5132,8 +4725,8 @@
         "sentenceCn": "我用搅拌机做果昔。"
       },
       {
-        "x": 0.85,
-        "y": 0.81,
+        "x": 0.8500,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "iron",
         "phonetic": "/ˈaɪən/",
@@ -5280,8 +4873,8 @@
     "imageName": "electronics",
     "hotspots": [
       {
-        "x": 0.15,
-        "y": 0.19,
+        "x": 0.1398,
+        "y": 0.2002,
         "radius": 0.035,
         "word": "smartphone",
         "phonetic": "/ˈsmɑːtfəʊn/",
@@ -5290,8 +4883,8 @@
         "sentenceCn": "我用手机查看消息。"
       },
       {
-        "x": 0.38,
-        "y": 0.19,
+        "x": 0.3822,
+        "y": 0.1921,
         "radius": 0.035,
         "word": "tablet",
         "phonetic": "/ˈtæblət/",
@@ -5300,8 +4893,8 @@
         "sentenceCn": "她在平板上读电子书。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.622,
+        "y": 0.1921,
         "radius": 0.035,
         "word": "laptop",
         "phonetic": "/ˈlæptɒp/",
@@ -5310,8 +4903,8 @@
         "sentenceCn": "我在家用笔记本电脑工作。"
       },
       {
-        "x": 0.85,
-        "y": 0.19,
+        "x": 0.8699,
+        "y": 0.2078,
         "radius": 0.035,
         "word": "camera",
         "phonetic": "/ˈkæmərə/",
@@ -5320,8 +4913,8 @@
         "sentenceCn": "我用数码相机拍照。"
       },
       {
-        "x": 0.15,
-        "y": 0.5,
+        "x": 0.1398,
+        "y": 0.5139,
         "radius": 0.035,
         "word": "headphones",
         "phonetic": "/ˈhedfəʊnz/",
@@ -5330,8 +4923,8 @@
         "sentenceCn": "我戴着耳机听音乐。"
       },
       {
-        "x": 0.38,
-        "y": 0.5,
+        "x": 0.3763,
+        "y": 0.511,
         "radius": 0.035,
         "word": "charger",
         "phonetic": "/ˈtʃɑːdʒə/",
@@ -5340,8 +4933,8 @@
         "sentenceCn": "我晚上插上充电器。"
       },
       {
-        "x": 0.62,
-        "y": 0.5,
+        "x": 0.6242,
+        "y": 0.5035,
         "radius": 0.035,
         "word": "smart watch",
         "phonetic": "/smɑːt wɒtʃ/",
@@ -5350,8 +4943,8 @@
         "sentenceCn": "我的智能手表记录步数。"
       },
       {
-        "x": 0.85,
-        "y": 0.5,
+        "x": 0.8661,
+        "y": 0.511,
         "radius": 0.035,
         "word": "speaker",
         "phonetic": "/ˈspiːkə/",
@@ -5360,8 +4953,8 @@
         "sentenceCn": "音箱播放着大声的音乐。"
       },
       {
-        "x": 0.15,
-        "y": 0.8,
+        "x": 0.1419,
+        "y": 0.8038,
         "radius": 0.035,
         "word": "mouse",
         "phonetic": "/maʊs/",
@@ -5370,8 +4963,8 @@
         "sentenceCn": "我用鼠标点击。"
       },
       {
-        "x": 0.38,
-        "y": 0.8,
+        "x": 0.3784,
+        "y": 0.8218,
         "radius": 0.035,
         "word": "USB drive",
         "phonetic": "/ˌjuː es ˈbiː draɪv/",
@@ -5380,8 +4973,8 @@
         "sentenceCn": "我把文件存到U盘里。"
       },
       {
-        "x": 0.62,
-        "y": 0.8,
+        "x": 0.622,
+        "y": 0.8218,
         "radius": 0.035,
         "word": "calculator",
         "phonetic": "/ˈkælkjuleɪtə/",
@@ -5390,8 +4983,8 @@
         "sentenceCn": "我用计算器算数。"
       },
       {
-        "x": 0.85,
-        "y": 0.8,
+        "x": 0.8568,
+        "y": 0.8119,
         "radius": 0.035,
         "word": "desk lamp",
         "phonetic": "/desk læmp/",
@@ -5667,8 +5260,8 @@
     "imageName": "sealife",
     "hotspots": [
       {
-        "x": 0.15,
-        "y": 0.18,
+        "x": 0.1450,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "dolphin",
         "phonetic": "/ˈdɒlfɪn/",
@@ -5677,8 +5270,8 @@
         "sentenceCn": "海豚跃出水面。"
       },
       {
-        "x": 0.39,
-        "y": 0.19,
+        "x": 0.3850,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "whale",
         "phonetic": "/weɪl/",
@@ -5687,8 +5280,8 @@
         "sentenceCn": "一头大鲸鱼在海洋里游。"
       },
       {
-        "x": 0.62,
-        "y": 0.19,
+        "x": 0.6200,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "shark",
         "phonetic": "/ʃɑːk/",
@@ -5697,8 +5290,8 @@
         "sentenceCn": "鲨鱼有锋利的牙齿。"
       },
       {
-        "x": 0.85,
-        "y": 0.18,
+        "x": 0.8600,
+        "y": 0.1850,
         "radius": 0.035,
         "word": "octopus",
         "phonetic": "/ˈɒktəpəs/",
@@ -5707,8 +5300,8 @@
         "sentenceCn": "章鱼有八条腕足。"
       },
       {
-        "x": 0.15,
-        "y": 0.5,
+        "x": 0.1450,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "jellyfish",
         "phonetic": "/ˈdʒelɪfɪʃ/",
@@ -5717,8 +5310,8 @@
         "sentenceCn": "水母在海里漂浮。"
       },
       {
-        "x": 0.39,
-        "y": 0.51,
+        "x": 0.3850,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "turtle",
         "phonetic": "/ˈtɜːtl/",
@@ -5727,8 +5320,8 @@
         "sentenceCn": "海龟游得很慢。"
       },
       {
-        "x": 0.62,
-        "y": 0.51,
+        "x": 0.6200,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "crab",
         "phonetic": "/kræb/",
@@ -5737,8 +5330,8 @@
         "sentenceCn": "螃蟹在沙滩上爬行。"
       },
       {
-        "x": 0.85,
-        "y": 0.51,
+        "x": 0.8600,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "lobster",
         "phonetic": "/ˈlɒbstə/",
@@ -5747,8 +5340,8 @@
         "sentenceCn": "我们晚餐吃龙虾。"
       },
       {
-        "x": 0.15,
-        "y": 0.8,
+        "x": 0.1450,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "starfish",
         "phonetic": "/ˈstɑːfɪʃ/",
@@ -5757,8 +5350,8 @@
         "sentenceCn": "我在沙滩上发现一只海星。"
       },
       {
-        "x": 0.39,
-        "y": 0.81,
+        "x": 0.3850,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "seahorse",
         "phonetic": "/ˈsiːhɔːs/",
@@ -5767,8 +5360,8 @@
         "sentenceCn": "海马非常小。"
       },
       {
-        "x": 0.62,
-        "y": 0.81,
+        "x": 0.6200,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "clownfish",
         "phonetic": "/ˈklaʊnfɪʃ/",
@@ -5777,8 +5370,8 @@
         "sentenceCn": "小丑鱼生活在珊瑚附近。"
       },
       {
-        "x": 0.85,
-        "y": 0.81,
+        "x": 0.8600,
+        "y": 0.8150,
         "radius": 0.035,
         "word": "seal",
         "phonetic": "/siːl/",
@@ -6828,8 +6421,8 @@
     "imageName": "hygiene",
     "hotspots": [
       {
-        "x": 0.13,
-        "y": 0.18,
+        "x": 0.1250,
+        "y": 0.1667,
         "radius": 0.035,
         "word": "toothbrush",
         "phonetic": "/ˈtuːθbrʌʃ/",
@@ -6838,8 +6431,8 @@
         "sentenceCn": "我用软毛牙刷刷牙。"
       },
       {
-        "x": 0.37,
-        "y": 0.18,
+        "x": 0.3750,
+        "y": 0.1667,
         "radius": 0.035,
         "word": "toothpaste",
         "phonetic": "/ˈtuːθpeɪst/",
@@ -6848,8 +6441,8 @@
         "sentenceCn": "我把牙膏挤在牙刷上。"
       },
       {
-        "x": 0.62,
-        "y": 0.17,
+        "x": 0.6250,
+        "y": 0.1667,
         "radius": 0.035,
         "word": "soap",
         "phonetic": "/səʊp/",
@@ -6858,8 +6451,8 @@
         "sentenceCn": "我用香皂洗手。"
       },
       {
-        "x": 0.86,
-        "y": 0.18,
+        "x": 0.8750,
+        "y": 0.1667,
         "radius": 0.035,
         "word": "towel",
         "phonetic": "/ˈtaʊəl/",
@@ -6868,8 +6461,8 @@
         "sentenceCn": "我用毛巾擦干脸。"
       },
       {
-        "x": 0.12,
-        "y": 0.5,
+        "x": 0.1250,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "shampoo",
         "phonetic": "/ʃæmˈpuː/",
@@ -6878,8 +6471,8 @@
         "sentenceCn": "我用洗发水洗头。"
       },
       {
-        "x": 0.37,
-        "y": 0.5,
+        "x": 0.3750,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "comb",
         "phonetic": "/kəʊm/",
@@ -6888,8 +6481,8 @@
         "sentenceCn": "我用梳子梳头。"
       },
       {
-        "x": 0.62,
-        "y": 0.5,
+        "x": 0.6250,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "lotion",
         "phonetic": "/ˈləʊʃn/",
@@ -6898,8 +6491,8 @@
         "sentenceCn": "我在手上涂润肤乳。"
       },
       {
-        "x": 0.86,
-        "y": 0.51,
+        "x": 0.8750,
+        "y": 0.5000,
         "radius": 0.035,
         "word": "dental floss",
         "phonetic": "/ˈdentl flɒs/",
@@ -6908,8 +6501,8 @@
         "sentenceCn": "我每晚都用牙线。"
       },
       {
-        "x": 0.12,
-        "y": 0.82,
+        "x": 0.1250,
+        "y": 0.8333,
         "radius": 0.035,
         "word": "shower cap",
         "phonetic": "/ˈʃaʊə kæp/",
@@ -6918,8 +6511,8 @@
         "sentenceCn": "我洗澡时戴浴帽。"
       },
       {
-        "x": 0.37,
-        "y": 0.82,
+        "x": 0.3750,
+        "y": 0.8333,
         "radius": 0.035,
         "word": "nail clippers",
         "phonetic": "/ˈneɪl klɪpəz/",
@@ -6928,8 +6521,8 @@
         "sentenceCn": "我用指甲剪修剪指甲。"
       },
       {
-        "x": 0.62,
-        "y": 0.82,
+        "x": 0.6250,
+        "y": 0.8333,
         "radius": 0.035,
         "word": "cotton pads",
         "phonetic": "/ˈkɒtn pædz/",
@@ -6938,8 +6531,8 @@
         "sentenceCn": "我用化妆棉洁面。"
       },
       {
-        "x": 0.86,
-        "y": 0.82,
+        "x": 0.8750,
+        "y": 0.8333,
         "radius": 0.035,
         "word": "hand sanitizer",
         "phonetic": "/hænd ˈsænɪtaɪzə/",

@@ -99,6 +99,7 @@
       }
     ]
   },
+
   {
     "id": "livingroom",
     "name": "客厅",
@@ -218,6 +219,7 @@
       }
     ]
   },
+
   {
     "id": "bedroom",
     "name": "卧室",
@@ -337,6 +339,7 @@
       }
     ]
   },
+
   {
     "id": "bathroom",
     "name": "浴室",
@@ -496,6 +499,7 @@
       }
     ]
   },
+
   {
     "id": "supermarket",
     "name": "超市",
@@ -595,6 +599,7 @@
       }
     ]
   },
+
   {
     "id": "subway",
     "name": "地铁",
@@ -694,6 +699,7 @@
       }
     ]
   },
+
   {
     "id": "restaurant",
     "name": "餐厅",
@@ -873,6 +879,7 @@
       }
     ]
   },
+
   {
     "id": "park",
     "name": "公园",
@@ -1012,6 +1019,7 @@
       }
     ]
   },
+
   {
     "id": "dorm",
     "name": "寝室",
@@ -1201,6 +1209,7 @@
       }
     ]
   },
+
   {
     "id": "mall",
     "name": "商场",
@@ -1290,6 +1299,7 @@
       }
     ]
   },
+
   {
     "id": "classroom",
     "name": "教室",
@@ -1459,6 +1469,7 @@
       }
     ]
   },
+
   {
     "id": "hospital",
     "name": "病房",
@@ -1609,7 +1620,537 @@
     ]
   },
 
-{
+  {
+    "id": "library",
+    "name": "图书馆",
+    "icon": "📍",
+    "type": "scene",
+    "imageName": "library",
+    "hotspots": [
+      {
+        "x": 0.8902,
+        "y": 0.7385,
+        "radius": 0.035,
+        "word": "aisle",
+        "phonetic": "/aɪl/",
+        "chinese": "过道",
+        "sentence": "I found a quiet seat at the end of the aisle.",
+        "sentenceCn": "我在过道尽头找到了一个安静的座位。"
+      },
+      {
+        "x": 0.5616,
+        "y": 0.6875,
+        "radius": 0.035,
+        "word": "reader",
+        "phonetic": "/ˈriːdər/",
+        "chinese": "读者",
+        "sentence": "Every reader here seems lost in a good book.",
+        "sentenceCn": "这里的每位读者似乎都沉浸在好书里。"
+      },
+      {
+        "x": 0.0742,
+        "y": 0.2778,
+        "radius": 0.035,
+        "word": "bookshelf",
+        "phonetic": "/ˈbʊkʃelf/",
+        "chinese": "书架",
+        "sentence": "I love browsing the bookshelf on a rainy afternoon.",
+        "sentenceCn": "下雨的午后，我喜欢逛逛书架。"
+      },
+      {
+        "x": 0.3408,
+        "y": 0.1807,
+        "radius": 0.035,
+        "word": "reading lamp",
+        "phonetic": "/ˈriːdɪŋ læmp/",
+        "chinese": "阅读灯",
+        "sentence": "The warm reading lamp makes this corner feel cozy.",
+        "sentenceCn": "温暖的阅读灯让这个角落很惬意。"
+      },
+      {
+        "x": 0.657,
+        "y": 0.2678,
+        "radius": 0.035,
+        "word": "category sign",
+        "phonetic": "/ˈkætəɡəri saɪn/",
+        "chinese": "分类标识",
+        "sentence": "The category sign helps me find the books I need.",
+        "sentenceCn": "分类标识帮我找到需要的书。"
+      },
+      {
+        "x": 0.7957,
+        "y": 0.147,
+        "radius": 0.035,
+        "word": "label",
+        "phonetic": "/ˈleɪbəl/",
+        "chinese": "标签",
+        "sentence": "I check the label before picking up a book.",
+        "sentenceCn": "我拿起书前会先看看标签。"
+      },
+      {
+        "x": 0.3939,
+        "y": 0.7683,
+        "radius": 0.035,
+        "word": "bean bag",
+        "phonetic": "/ˈbiːn bæɡ/",
+        "chinese": "懒人沙发",
+        "sentence": "I sank into a soft bean bag and started reading.",
+        "sentenceCn": "我陷进柔软的懒人沙发里开始阅读。"
+      },
+      {
+        "x": 0.4647,
+        "y": 0.6004,
+        "radius": 0.035,
+        "word": "lounge area",
+        "phonetic": "/laʊndʒ ˈeəriə/",
+        "chinese": "休息区",
+        "sentence": "This lounge area is perfect for a quiet break.",
+        "sentenceCn": "这个休息区很适合安静地歇一会儿。"
+      },
+      {
+        "x": 0.1083,
+        "y": 0.487,
+        "radius": 0.035,
+        "word": "steps",
+        "phonetic": "/steps/",
+        "chinese": "台阶",
+        "sentence": "I sat on the steps and watched people pass by.",
+        "sentenceCn": "我坐在台阶上看人来人往。"
+      },
+      {
+        "x": 0.0105,
+        "y": 0.6563,
+        "radius": 0.035,
+        "word": "service desk",
+        "phonetic": "/ˈsɜːvɪs desk/",
+        "chinese": "服务台",
+        "sentence": "I asked the librarian at the service desk for help.",
+        "sentenceCn": "我向服务台的图书管理员求助。"
+      },
+      {
+        "x": 0.8298,
+        "y": 0.5355,
+        "radius": 0.035,
+        "word": "row",
+        "phonetic": "/roʊ/",
+        "chinese": "一排；排列",
+        "sentence": "The books are in neat rows on the shelf.",
+        "sentenceCn": "书在书架上一排排摆得很整齐。"
+      },
+      {
+        "x": 0.9486,
+        "y": 0.4221,
+        "radius": 0.035,
+        "word": "neat",
+        "phonetic": "/niːt/",
+        "chinese": "整洁的；平整的",
+        "sentence": "The shelves look so neat and easy to browse.",
+        "sentenceCn": "书架看起来很整洁，很容易浏览。"
+      },
+      {
+        "x": 0.2585,
+        "y": 0.5567,
+        "radius": 0.035,
+        "word": "plastic bag",
+        "phonetic": "/ˈplæstɪk bæɡ/",
+        "chinese": "塑料袋",
+        "sentence": "I carried my books home in a blue plastic bag.",
+        "sentenceCn": "我用一个蓝色塑料袋把书带回家。"
+      }
+    ]
+  },
+
+  {
+    "id": "street",
+    "name": "街道",
+    "icon": "🛣️",
+    "type": "scene",
+    "imageName": "street",
+    "hotspots": [
+      {
+        "x": 0.4699,
+        "y": 0.9031,
+        "radius": 0.035,
+        "word": "crosswalk",
+        "phonetic": "/ˈkrɒsɔːk/",
+        "chinese": "斑马线",
+        "sentence": "I waited at the crosswalk before stepping into the road.",
+        "sentenceCn": "我在斑马线旁等了一下才走上马路。"
+      },
+      {
+        "x": 0.9129,
+        "y": 0.6659,
+        "radius": 0.035,
+        "word": "traffic sign",
+        "phonetic": "/ˈtræfɪk saɪn/",
+        "chinese": "交通标志",
+        "sentence": "I slowed down when I saw the traffic sign ahead.",
+        "sentenceCn": "看到前面的交通标志我放慢了脚步。"
+      },
+      {
+        "x": 0.11,
+        "y": 0.8949,
+        "radius": 0.035,
+        "word": "railing",
+        "phonetic": "/ˈreɪlɪŋ/",
+        "chinese": "护栏",
+        "sentence": "I leaned on the railing and watched the busy street.",
+        "sentenceCn": "我靠着护栏看热闹的街道。"
+      },
+      {
+        "x": 0.5923,
+        "y": 0.7914,
+        "radius": 0.035,
+        "word": "truck",
+        "phonetic": "/trʌk/",
+        "chinese": "卡车",
+        "sentence": "A big truck stopped right beside the crossing.",
+        "sentenceCn": "一辆大卡车停在斑马线旁。"
+      },
+      {
+        "x": 0.857,
+        "y": 0.2086,
+        "radius": 0.035,
+        "word": "sign",
+        "phonetic": "/saɪn/",
+        "chinese": "招牌",
+        "sentence": "The bright sign helped me find the coffee shop.",
+        "sentenceCn": "明亮的招牌帮我找到了咖啡店。"
+      },
+      {
+        "x": 0.6945,
+        "y": 0.3239,
+        "radius": 0.035,
+        "word": "building",
+        "phonetic": "/ˈbɪldɪŋ/",
+        "chinese": "楼房",
+        "sentence": "That old building has thousands of tiny windows.",
+        "sentenceCn": "那栋老楼有许许多多的小窗户。"
+      },
+      {
+        "x": 0.3869,
+        "y": 0.4607,
+        "radius": 0.035,
+        "word": "vent",
+        "phonetic": "/vent/",
+        "chinese": "通风口",
+        "sentence": "A small vent was built into the yellow wall.",
+        "sentenceCn": "黄色的墙上装着一个小小的通风口。"
+      },
+      {
+        "x": 0.3756,
+        "y": 0.6863,
+        "radius": 0.035,
+        "word": "traffic light",
+        "phonetic": "/ˈtræfɪk laɪt/",
+        "chinese": "信号灯",
+        "sentence": "I waited for the traffic light to turn green before crossing.",
+        "sentenceCn": "我等信号灯变绿才过马路。"
+      },
+      {
+        "x": 0.0585,
+        "y": 0.5978,
+        "radius": 0.035,
+        "word": "bakery",
+        "phonetic": "/ˈbeɪkəri/",
+        "chinese": "面包店",
+        "sentence": "The smell from the bakery made me stop for a bun.",
+        "sentenceCn": "面包店的香味让我停下买了个小面包。"
+      },
+      {
+        "x": 0.4639,
+        "y": 0.1445,
+        "radius": 0.035,
+        "word": "air conditioner",
+        "phonetic": "/ˈeə kənˈdɪʃənər/",
+        "chinese": "空调外机",
+        "sentence": "Many air conditioners hang on the old building's wall.",
+        "sentenceCn": "老楼的墙上挂着许多空调外机。"
+      },
+      {
+        "x": 0.7572,
+        "y": 0.7966,
+        "radius": 0.035,
+        "word": "pedestrian",
+        "phonetic": "/pəˈdestriən/",
+        "chinese": "行人",
+        "sentence": "Every pedestrian here seemed to be in a hurry.",
+        "sentenceCn": "这里每个行人似乎都行色匆匆。"
+      },
+      {
+        "x": 0.4394,
+        "y": 0.8442,
+        "radius": 0.035,
+        "word": "motorcycle",
+        "phonetic": "/ˈmoʊtərsaɪkəl/",
+        "chinese": "摩托车",
+        "sentence": "Several motorcycles were parked along the curb.",
+        "sentenceCn": "几辆摩托车停在路边。"
+      },
+      {
+        "x": 0.2629,
+        "y": 0.6619,
+        "radius": 0.035,
+        "word": "no entry sign",
+        "phonetic": "/noʊ ˈentri saɪn/",
+        "chinese": "禁止驶入",
+        "sentence": "A red no entry sign kept the cars out of the lane.",
+        "sentenceCn": "红色的禁止驶入标志挡住了驶入的车。"
+      },
+      {
+        "x": 0.8002,
+        "y": 0.6645,
+        "radius": 0.035,
+        "word": "river",
+        "phonetic": "/ˈrɪvər/",
+        "chinese": "河",
+        "sentence": "A wide river lay quietly beyond the busy street.",
+        "sentenceCn": "繁忙街道的尽头，一条宽阔的河静静躺着。"
+      },
+      {
+        "x": 0.8238,
+        "y": 0.5978,
+        "radius": 0.035,
+        "word": "blurry",
+        "phonetic": "/ˈblɜːri/",
+        "chinese": "模糊的",
+        "sentence": "The distant harbor looked blurry through the haze.",
+        "sentenceCn": "远处的港口在薄雾中显得模糊不清。"
+      }
+    ]
+  },
+
+  {
+    "id": "bakery",
+    "name": "面包店",
+    "icon": "🥐",
+    "type": "scene",
+    "imageName": "bakery",
+    "hotspots": [
+      {
+        "x": 0.9373,
+        "y": 0.7042,
+        "radius": 0.035,
+        "word": "glass jar",
+        "phonetic": "/ɡlɑːs dʒɑːr/",
+        "chinese": "玻璃瓶",
+        "sentence": "I keep the cookies in a glass jar on the shelf.",
+        "sentenceCn": "我把饼干放在货架上的玻璃瓶里。"
+      },
+      {
+        "x": 0.2943,
+        "y": 0.95,
+        "radius": 0.035,
+        "word": "bread",
+        "phonetic": "/bred/",
+        "chinese": "面包",
+        "sentence": "I bought a fresh loaf of bread this morning.",
+        "sentenceCn": "今天早上我买了一条新鲜面包。"
+      },
+      {
+        "x": 0.3187,
+        "y": 0.3018,
+        "radius": 0.035,
+        "word": "pendant lamp",
+        "phonetic": "/ˈpendənt læmp/",
+        "chinese": "吊灯",
+        "sentence": "The warm pendant lamp makes the bakery feel cozy.",
+        "sentenceCn": "温暖的吊灯让面包店很有氛围。"
+      },
+      {
+        "x": 0.787,
+        "y": 0.2895,
+        "radius": 0.035,
+        "word": "shelf",
+        "phonetic": "/ʃelf/",
+        "chinese": "货架",
+        "sentence": "The top shelf is full of golden bread rolls.",
+        "sentenceCn": "货架最上层摆满了金黄的面包卷。"
+      },
+      {
+        "x": 0.5503,
+        "y": 0.3938,
+        "radius": 0.035,
+        "word": "wooden sign",
+        "phonetic": "/ˈwʊdən saɪn/",
+        "chinese": "木牌",
+        "sentence": "A wooden sign above the shelf says BUTTER.",
+        "sentenceCn": "货架上方的木牌写着 BUTTER。"
+      },
+      {
+        "x": 0.3425,
+        "y": 0.445,
+        "radius": 0.035,
+        "word": "basket",
+        "phonetic": "/ˈbæskɪt/",
+        "chinese": "竹篮",
+        "sentence": "A woven basket holds the day's freshly baked buns.",
+        "sentenceCn": "竹篮里装着当天新鲜烤的小面包。"
+      },
+      {
+        "x": 0.3635,
+        "y": 0.6413,
+        "radius": 0.035,
+        "word": "candle",
+        "phonetic": "/ˈkændəl/",
+        "chinese": "蜡烛",
+        "sentence": "A small candle flickers beside the pastries.",
+        "sentenceCn": "一支小蜡烛在点心里轻轻摇曳。"
+      },
+      {
+        "x": 0.2682,
+        "y": 0.6722,
+        "radius": 0.035,
+        "word": "rolling pin",
+        "phonetic": "/ˈroʊlɪŋ pɪn/",
+        "chinese": "擀面杖",
+        "sentence": "The wooden rolling pin rests on a stack of books.",
+        "sentenceCn": "木擀面杖搁在一摞书上。"
+      },
+      {
+        "x": 0.1345,
+        "y": 0.593,
+        "radius": 0.035,
+        "word": "glass cloche",
+        "phonetic": "/ɡlɑːs klɒʃ/",
+        "chinese": "玻璃罩",
+        "sentence": "A glass cloche keeps the cakes fresh and dusty-free.",
+        "sentenceCn": "玻璃罩让蛋糕保持新鲜、不沾灰尘。"
+      },
+      {
+        "x": 0.1275,
+        "y": 0.6843,
+        "radius": 0.035,
+        "word": "cake stand",
+        "phonetic": "/keɪk stænd/",
+        "chinese": "蛋糕托盘",
+        "sentence": "The cake stand holds a golden tart on the counter.",
+        "sentenceCn": "蛋糕托盘上放着一块金黄的挞。"
+      },
+      {
+        "x": 0.1187,
+        "y": 0.4573,
+        "radius": 0.035,
+        "word": "brick wall",
+        "phonetic": "/brɪk wɔːl/",
+        "chinese": "砖墙",
+        "sentence": "The old brick wall gives the shop a rustic charm.",
+        "sentenceCn": "斑驳的砖墙让这家店有种质朴的味道。"
+      },
+      {
+        "x": 0.5537,
+        "y": 0.2942,
+        "radius": 0.035,
+        "word": "hazy",
+        "phonetic": "/ˈheɪzi/",
+        "chinese": "朦胧的",
+        "sentence": "Through the hazy window, the trees looked soft and green.",
+        "sentenceCn": "透过朦胧的窗户，树影柔和又翠绿。"
+      },
+      {
+        "x": 0.3327,
+        "y": 0.0997,
+        "radius": 0.035,
+        "word": "cord",
+        "phonetic": "/kɔːrd/",
+        "chinese": "吊绳",
+        "sentence": "A thin cord hangs the lamp from the ceiling.",
+        "sentenceCn": "一根细吊绳把灯从天花板上垂下来。"
+      },
+      {
+        "x": 0.5537,
+        "y": 0.7583,
+        "radius": 0.035,
+        "word": "wooden",
+        "phonetic": "/ˈwʊdən/",
+        "chinese": "木制的",
+        "sentence": "The wooden counter has a warm, natural texture.",
+        "sentenceCn": "木制柜台有着温暖自然的纹理。"
+      },
+      {
+        "x": 0.8193,
+        "y": 0.4048,
+        "radius": 0.035,
+        "word": "soft",
+        "phonetic": "/sɔːft/",
+        "chinese": "松软的",
+        "sentence": "These bread rolls are so soft and fluffy.",
+        "sentenceCn": "这些面包卷又松又软。"
+      },
+      {
+        "x": 0.4998,
+        "y": 0.4363,
+        "radius": 0.035,
+        "word": "jar",
+        "phonetic": "/dʒɑːr/",
+        "chinese": "罐子",
+        "sentence": "A little glass jar sits beside the butter sign.",
+        "sentenceCn": "木牌旁放着一个小玻璃罐。"
+      },
+      {
+        "x": 0.6552,
+        "y": 0.6023,
+        "radius": 0.035,
+        "word": "wooden shelf",
+        "phonetic": "/ˈwʊdən ʃelf/",
+        "chinese": "木架",
+        "sentence": "A wooden shelf displays rows of fresh pastries.",
+        "sentenceCn": "木架上陈列着一排排新鲜点心。"
+      },
+      {
+        "x": 0.056,
+        "y": 0.9045,
+        "radius": 0.035,
+        "word": "plump",
+        "phonetic": "/plʌmp/",
+        "chinese": "饱满的",
+        "sentence": "The plump loaves look absolutely delicious.",
+        "sentenceCn": "那些饱满的面包看起来特别好吃。"
+      },
+      {
+        "x": 0.4672,
+        "y": 0.5092,
+        "radius": 0.035,
+        "word": "fresh",
+        "phonetic": "/freʃ/",
+        "chinese": "新鲜的",
+        "sentence": "I love the smell of fresh bread in the morning.",
+        "sentenceCn": "我喜欢早晨新鲜面包的香味。"
+      },
+      {
+        "x": 0.132,
+        "y": 0.643,
+        "radius": 0.035,
+        "word": "a piece",
+        "phonetic": "/ə piːs/",
+        "chinese": "一块",
+        "sentence": "I took a piece of tart and sat by the window.",
+        "sentenceCn": "我拿了一块挞，坐在窗边。"
+      },
+      {
+        "x": 0.0795,
+        "y": 0.9528,
+        "radius": 0.035,
+        "word": "price tag",
+        "phonetic": "/praɪs tæɡ/",
+        "chinese": "价签",
+        "sentence": "I checked the price tag before picking up a bun.",
+        "sentenceCn": "我拿起小面包前先看了看价签。"
+      },
+      {
+        "x": 0.8465,
+        "y": 0.9672,
+        "radius": 0.035,
+        "word": "display case",
+        "phonetic": "/dɪˈspleɪ keɪs/",
+        "chinese": "展示柜",
+        "sentence": "The display case is filled with little dessert cups.",
+        "sentenceCn": "展示柜里摆满了小杯甜品。"
+      }
+    ]
+  },
+
+  {
     "id": "zoo",
     "name": "动物2",
     "icon": "🦁",
@@ -1738,6 +2279,7 @@
       }
     ]
   },
+
   {
     "id": "fruits",
     "name": "水果",
@@ -1857,6 +2399,7 @@
       }
     ]
   },
+
   {
     "id": "animals",
     "name": "动物",
@@ -2026,6 +2569,7 @@
       }
     ]
   },
+
   {
     "id": "stationery",
     "name": "文具",
@@ -2135,6 +2679,7 @@
       }
     ]
   },
+
   {
     "id": "shape",
     "name": "形状",
@@ -2294,6 +2839,7 @@
       }
     ]
   },
+
   {
     "id": "instrument",
     "name": "乐器",
@@ -2373,6 +2919,7 @@
       }
     ]
   },
+
   {
     "id": "occupation",
     "name": "职业",
@@ -2492,6 +3039,7 @@
       }
     ]
   },
+
   {
     "id": "vegetable",
     "name": "蔬菜",
@@ -2651,6 +3199,7 @@
       }
     ]
   },
+
   {
     "id": "nuts",
     "name": "坚果",
@@ -2770,6 +3319,7 @@
       }
     ]
   },
+
   {
     "id": "food",
     "name": "食物",
@@ -3119,6 +3669,7 @@
       }
     ]
   },
+
   {
     "id": "colors",
     "name": "颜色",
@@ -3248,6 +3799,7 @@
       }
     ]
   },
+
   {
     "id": "weather",
     "name": "天气",
@@ -3347,6 +3899,7 @@
       }
     ]
   },
+
   {
     "id": "transport",
     "name": "交通工具",
@@ -3476,6 +4029,7 @@
       }
     ]
   },
+
   {
     "id": "bodyparts",
     "name": "身体部位",
@@ -3605,6 +4159,7 @@
       }
     ]
   },
+
   {
     "id": "emotions",
     "name": "情绪",
@@ -3704,6 +4259,7 @@
       }
     ]
   },
+
   {
     "id": "clothes",
     "name": "衣服",
@@ -3833,6 +4389,7 @@
       }
     ]
   },
+
   {
     "id": "furniture",
     "name": "家具",
@@ -3962,6 +4519,7 @@
       }
     ]
   },
+
   {
     "id": "drinks",
     "name": "饮品",
@@ -4091,6 +4649,7 @@
       }
     ]
   },
+
   {
     "id": "flowers",
     "name": "花卉",
@@ -4220,6 +4779,7 @@
       }
     ]
   },
+
   {
     "id": "insects",
     "name": "昆虫",
@@ -4349,6 +4909,7 @@
       }
     ]
   },
+
   {
     "id": "sports",
     "name": "运动用品",
@@ -4478,6 +5039,7 @@
       }
     ]
   },
+
   {
     "id": "desserts",
     "name": "甜点",
@@ -4607,6 +5169,7 @@
       }
     ]
   },
+
   {
     "id": "appliances",
     "name": "家用电器",
@@ -4615,8 +5178,8 @@
     "imageName": "appliances",
     "hotspots": [
       {
-        "x": 0.1450,
-        "y": 0.1850,
+        "x": 0.145,
+        "y": 0.185,
         "radius": 0.035,
         "word": "refrigerator",
         "phonetic": "/rɪˈfrɪdʒəreɪtə/",
@@ -4625,8 +5188,8 @@
         "sentenceCn": "我把牛奶放在冰箱里。"
       },
       {
-        "x": 0.3800,
-        "y": 0.1850,
+        "x": 0.38,
+        "y": 0.185,
         "radius": 0.035,
         "word": "washing machine",
         "phonetic": "/ˈwɒʃɪŋ məˈʃiːn/",
@@ -4635,8 +5198,8 @@
         "sentenceCn": "洗衣机清洗我的衣服。"
       },
       {
-        "x": 0.6150,
-        "y": 0.1850,
+        "x": 0.615,
+        "y": 0.185,
         "radius": 0.035,
         "word": "air conditioner",
         "phonetic": "/eə kənˈdɪʃənə/",
@@ -4645,8 +5208,8 @@
         "sentenceCn": "夏天我打开空调。"
       },
       {
-        "x": 0.8500,
-        "y": 0.1850,
+        "x": 0.85,
+        "y": 0.185,
         "radius": 0.035,
         "word": "microwave",
         "phonetic": "/ˈmaɪkrəweɪv/",
@@ -4655,8 +5218,8 @@
         "sentenceCn": "我用微波炉加热剩菜。"
       },
       {
-        "x": 0.1450,
-        "y": 0.5050,
+        "x": 0.145,
+        "y": 0.505,
         "radius": 0.035,
         "word": "television",
         "phonetic": "/ˈtelɪvɪʒn/",
@@ -4665,8 +5228,8 @@
         "sentenceCn": "我们一起看电视。"
       },
       {
-        "x": 0.3800,
-        "y": 0.5050,
+        "x": 0.38,
+        "y": 0.505,
         "radius": 0.035,
         "word": "hair dryer",
         "phonetic": "/heə ˈdraɪə/",
@@ -4675,8 +5238,8 @@
         "sentenceCn": "我用吹风机吹干头发。"
       },
       {
-        "x": 0.6150,
-        "y": 0.5050,
+        "x": 0.615,
+        "y": 0.505,
         "radius": 0.035,
         "word": "vacuum cleaner",
         "phonetic": "/ˈvækjuːm ˈkliːnə/",
@@ -4685,8 +5248,8 @@
         "sentenceCn": "她用吸尘器清洁地板。"
       },
       {
-        "x": 0.8500,
-        "y": 0.5050,
+        "x": 0.85,
+        "y": 0.505,
         "radius": 0.035,
         "word": "dishwasher",
         "phonetic": "/ˈdɪʃwɒʃə/",
@@ -4695,8 +5258,8 @@
         "sentenceCn": "洗碗机清洗碗碟。"
       },
       {
-        "x": 0.1450,
-        "y": 0.8150,
+        "x": 0.145,
+        "y": 0.815,
         "radius": 0.035,
         "word": "electric fan",
         "phonetic": "/ɪˈlektrɪk fæn/",
@@ -4705,8 +5268,8 @@
         "sentenceCn": "电风扇让我保持凉爽。"
       },
       {
-        "x": 0.3800,
-        "y": 0.8150,
+        "x": 0.38,
+        "y": 0.815,
         "radius": 0.035,
         "word": "rice cooker",
         "phonetic": "/raɪs ˈkʊkə/",
@@ -4715,8 +5278,8 @@
         "sentenceCn": "我用电饭煲煮饭。"
       },
       {
-        "x": 0.6150,
-        "y": 0.8150,
+        "x": 0.615,
+        "y": 0.815,
         "radius": 0.035,
         "word": "blender",
         "phonetic": "/ˈblendə/",
@@ -4725,8 +5288,8 @@
         "sentenceCn": "我用搅拌机做果昔。"
       },
       {
-        "x": 0.8500,
-        "y": 0.8150,
+        "x": 0.85,
+        "y": 0.815,
         "radius": 0.035,
         "word": "iron",
         "phonetic": "/ˈaɪən/",
@@ -4736,6 +5299,7 @@
       }
     ]
   },
+
   {
     "id": "kitchenware",
     "name": "厨房用具",
@@ -4865,6 +5429,7 @@
       }
     ]
   },
+
   {
     "id": "electronics",
     "name": "电子产品",
@@ -4994,6 +5559,7 @@
       }
     ]
   },
+
   {
     "id": "toys",
     "name": "玩具",
@@ -5123,6 +5689,7 @@
       }
     ]
   },
+
   {
     "id": "birds",
     "name": "鸟类",
@@ -5252,6 +5819,7 @@
       }
     ]
   },
+
   {
     "id": "sealife",
     "name": "海洋生物",
@@ -5260,8 +5828,8 @@
     "imageName": "sealife",
     "hotspots": [
       {
-        "x": 0.1450,
-        "y": 0.1850,
+        "x": 0.145,
+        "y": 0.185,
         "radius": 0.035,
         "word": "dolphin",
         "phonetic": "/ˈdɒlfɪn/",
@@ -5270,8 +5838,8 @@
         "sentenceCn": "海豚跃出水面。"
       },
       {
-        "x": 0.3850,
-        "y": 0.1850,
+        "x": 0.385,
+        "y": 0.185,
         "radius": 0.035,
         "word": "whale",
         "phonetic": "/weɪl/",
@@ -5280,8 +5848,8 @@
         "sentenceCn": "一头大鲸鱼在海洋里游。"
       },
       {
-        "x": 0.6200,
-        "y": 0.1850,
+        "x": 0.62,
+        "y": 0.185,
         "radius": 0.035,
         "word": "shark",
         "phonetic": "/ʃɑːk/",
@@ -5290,8 +5858,8 @@
         "sentenceCn": "鲨鱼有锋利的牙齿。"
       },
       {
-        "x": 0.8600,
-        "y": 0.1850,
+        "x": 0.86,
+        "y": 0.185,
         "radius": 0.035,
         "word": "octopus",
         "phonetic": "/ˈɒktəpəs/",
@@ -5300,8 +5868,8 @@
         "sentenceCn": "章鱼有八条腕足。"
       },
       {
-        "x": 0.1450,
-        "y": 0.5000,
+        "x": 0.145,
+        "y": 0.5,
         "radius": 0.035,
         "word": "jellyfish",
         "phonetic": "/ˈdʒelɪfɪʃ/",
@@ -5310,8 +5878,8 @@
         "sentenceCn": "水母在海里漂浮。"
       },
       {
-        "x": 0.3850,
-        "y": 0.5000,
+        "x": 0.385,
+        "y": 0.5,
         "radius": 0.035,
         "word": "turtle",
         "phonetic": "/ˈtɜːtl/",
@@ -5320,8 +5888,8 @@
         "sentenceCn": "海龟游得很慢。"
       },
       {
-        "x": 0.6200,
-        "y": 0.5000,
+        "x": 0.62,
+        "y": 0.5,
         "radius": 0.035,
         "word": "crab",
         "phonetic": "/kræb/",
@@ -5330,8 +5898,8 @@
         "sentenceCn": "螃蟹在沙滩上爬行。"
       },
       {
-        "x": 0.8600,
-        "y": 0.5000,
+        "x": 0.86,
+        "y": 0.5,
         "radius": 0.035,
         "word": "lobster",
         "phonetic": "/ˈlɒbstə/",
@@ -5340,8 +5908,8 @@
         "sentenceCn": "我们晚餐吃龙虾。"
       },
       {
-        "x": 0.1450,
-        "y": 0.8150,
+        "x": 0.145,
+        "y": 0.815,
         "radius": 0.035,
         "word": "starfish",
         "phonetic": "/ˈstɑːfɪʃ/",
@@ -5350,8 +5918,8 @@
         "sentenceCn": "我在沙滩上发现一只海星。"
       },
       {
-        "x": 0.3850,
-        "y": 0.8150,
+        "x": 0.385,
+        "y": 0.815,
         "radius": 0.035,
         "word": "seahorse",
         "phonetic": "/ˈsiːhɔːs/",
@@ -5360,8 +5928,8 @@
         "sentenceCn": "海马非常小。"
       },
       {
-        "x": 0.6200,
-        "y": 0.8150,
+        "x": 0.62,
+        "y": 0.815,
         "radius": 0.035,
         "word": "clownfish",
         "phonetic": "/ˈklaʊnfɪʃ/",
@@ -5370,8 +5938,8 @@
         "sentenceCn": "小丑鱼生活在珊瑚附近。"
       },
       {
-        "x": 0.8600,
-        "y": 0.8150,
+        "x": 0.86,
+        "y": 0.815,
         "radius": 0.035,
         "word": "seal",
         "phonetic": "/siːl/",
@@ -5381,6 +5949,7 @@
       }
     ]
   },
+
   {
     "id": "bread",
     "name": "面包",
@@ -5510,6 +6079,7 @@
       }
     ]
   },
+
   {
     "id": "farmanimals",
     "name": "农场动物",
@@ -5639,6 +6209,7 @@
       }
     ]
   },
+
   {
     "id": "shoes",
     "name": "鞋子",
@@ -5768,6 +6339,7 @@
       }
     ]
   },
+
   {
     "id": "jewelry",
     "name": "首饰",
@@ -5897,6 +6469,7 @@
       }
     ]
   },
+
   {
     "id": "tableware",
     "name": "餐具",
@@ -6026,6 +6599,7 @@
       }
     ]
   },
+
   {
     "id": "seasonings",
     "name": "调味料",
@@ -6155,6 +6729,7 @@
       }
     ]
   },
+
   {
     "id": "materials",
     "name": "材质",
@@ -6284,6 +6859,7 @@
       }
     ]
   },
+
   {
     "id": "disasters",
     "name": "自然灾害",
@@ -6413,6 +6989,7 @@
       }
     ]
   },
+
   {
     "id": "hygiene",
     "name": "洗漱用品",
@@ -6421,7 +6998,7 @@
     "imageName": "hygiene",
     "hotspots": [
       {
-        "x": 0.1250,
+        "x": 0.125,
         "y": 0.1667,
         "radius": 0.035,
         "word": "toothbrush",
@@ -6431,7 +7008,7 @@
         "sentenceCn": "我用软毛牙刷刷牙。"
       },
       {
-        "x": 0.3750,
+        "x": 0.375,
         "y": 0.1667,
         "radius": 0.035,
         "word": "toothpaste",
@@ -6441,7 +7018,7 @@
         "sentenceCn": "我把牙膏挤在牙刷上。"
       },
       {
-        "x": 0.6250,
+        "x": 0.625,
         "y": 0.1667,
         "radius": 0.035,
         "word": "soap",
@@ -6451,7 +7028,7 @@
         "sentenceCn": "我用香皂洗手。"
       },
       {
-        "x": 0.8750,
+        "x": 0.875,
         "y": 0.1667,
         "radius": 0.035,
         "word": "towel",
@@ -6461,8 +7038,8 @@
         "sentenceCn": "我用毛巾擦干脸。"
       },
       {
-        "x": 0.1250,
-        "y": 0.5000,
+        "x": 0.125,
+        "y": 0.5,
         "radius": 0.035,
         "word": "shampoo",
         "phonetic": "/ʃæmˈpuː/",
@@ -6471,8 +7048,8 @@
         "sentenceCn": "我用洗发水洗头。"
       },
       {
-        "x": 0.3750,
-        "y": 0.5000,
+        "x": 0.375,
+        "y": 0.5,
         "radius": 0.035,
         "word": "comb",
         "phonetic": "/kəʊm/",
@@ -6481,8 +7058,8 @@
         "sentenceCn": "我用梳子梳头。"
       },
       {
-        "x": 0.6250,
-        "y": 0.5000,
+        "x": 0.625,
+        "y": 0.5,
         "radius": 0.035,
         "word": "lotion",
         "phonetic": "/ˈləʊʃn/",
@@ -6491,8 +7068,8 @@
         "sentenceCn": "我在手上涂润肤乳。"
       },
       {
-        "x": 0.8750,
-        "y": 0.5000,
+        "x": 0.875,
+        "y": 0.5,
         "radius": 0.035,
         "word": "dental floss",
         "phonetic": "/ˈdentl flɒs/",
@@ -6501,7 +7078,7 @@
         "sentenceCn": "我每晚都用牙线。"
       },
       {
-        "x": 0.1250,
+        "x": 0.125,
         "y": 0.8333,
         "radius": 0.035,
         "word": "shower cap",
@@ -6511,7 +7088,7 @@
         "sentenceCn": "我洗澡时戴浴帽。"
       },
       {
-        "x": 0.3750,
+        "x": 0.375,
         "y": 0.8333,
         "radius": 0.035,
         "word": "nail clippers",
@@ -6521,7 +7098,7 @@
         "sentenceCn": "我用指甲剪修剪指甲。"
       },
       {
-        "x": 0.6250,
+        "x": 0.625,
         "y": 0.8333,
         "radius": 0.035,
         "word": "cotton pads",
@@ -6531,7 +7108,7 @@
         "sentenceCn": "我用化妆棉洁面。"
       },
       {
-        "x": 0.8750,
+        "x": 0.875,
         "y": 0.8333,
         "radius": 0.035,
         "word": "hand sanitizer",
@@ -6542,6 +7119,7 @@
       }
     ]
   },
+
   {
     "id": "tools",
     "name": "工具",

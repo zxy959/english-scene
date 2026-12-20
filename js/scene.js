@@ -81,9 +81,17 @@ function renderScene(scene) {
     document.getElementById('sceneTitle').textContent = `${scene.icon} 今日场景：${scene.name}`;
 
     const img = document.getElementById('sceneImage');
-    img.src = `../images/${scene.imageName}.webp`;
+    // 图片格式不再写死：依次尝试 jpg / jpeg / png / webp，命中哪个用哪个。
+    // 这样直接把 jpg/png 放进 images 就能显示，和 Android 端一样不挑格式。
+    const exts = ['jpg', 'jpeg', 'png', 'webp'];
+    let i = 0;
+    const tryNext = () => {
+        if (i >= exts.length) return; // 全部失败，保持空图
+        img.src = `../images/${scene.imageName}.${exts[i++]}`;
+    };
+    img.onerror = tryNext;
     img.onload = () => placeHotspots(scene);
-    if (img.complete) placeHotspots(scene);
+    tryNext();
 }
 
 // 归一化坐标 (0-1) → 图片实际显示尺寸；圆点保持原版固定大小（CSS 控制）
